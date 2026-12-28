@@ -65,8 +65,12 @@ with sqlite3.connect('forecast-register.sqlite') as con:
 print(collections.Counter(r['status'] for r in audit))
 from decisions13 import added13,audit13
 from decisions14 import added14
-history13=json.load(open('dataset.json'))['data']+added13+added14
+from expansion import added,claims
+history13=json.load(open('dataset.json'))['data']+added13+added14+added
 with sqlite3.connect('forecast-register.sqlite') as con:
+ con.execute('CREATE TABLE IF NOT EXISTS expanded_claims(speaker TEXT,kind TEXT,status TEXT,record TEXT)')
+ con.execute('DELETE FROM expanded_claims')
+ con.executemany('INSERT INTO expanded_claims VALUES(?,?,?,?)',[(r['name'],r['kind'],r['result'],json.dumps(r)) for r in claims])
  con.execute('CREATE TABLE IF NOT EXISTS targeted_review (uid TEXT PRIMARY KEY,decision TEXT,deadline TEXT,record TEXT)')
  con.executemany('INSERT OR REPLACE INTO targeted_review VALUES(?,?,?,?)',[(r['uid'],r['result'],r['deadline'],json.dumps(r)) for r in audit13])
  con.execute('CREATE TABLE IF NOT EXISTS history (speaker TEXT, made TEXT, outcome_year INTEGER, status TEXT, title TEXT, assessment TEXT, sources TEXT, evidence TEXT)')

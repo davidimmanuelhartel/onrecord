@@ -43,6 +43,9 @@ db['data']+=added13
 from decisions14 import added14
 assert added14[0]['candidate'] not in {d.get('candidate') for d in db['data']}
 db['data']+=added14
+from expansion import added,claims,speakers
+db['data']+=added
+db.update(claims=claims,speakers=speakers)
 db['testCases']=audit13
 (root/'ranked-current.json').write_text(json.dumps(db['data'],indent=1,ensure_ascii=False))
 db['coverage']={'run':q['run'],'reports':q['reports'],'counts':{k:[sum(v['person']==k and v['signal']==s for v in q['entries'].values()) for s in ['forecast','fact']] for k in db['views']}}

@@ -8,7 +8,7 @@ for(const mode of ['expanded','matched','signal','Captured','Cue']){await p.sele
 for(const [group,expected] of Object.entries({Combined:['87.5%','73.0%','64.6%'],Historical:['87.5%','85.7%','79.4%'],Open:['87.5%','33.3%','28.6%']})){
 await p.selectOption('#vgroup',group)
 assert.deepEqual(await p.locator('.vrow strong').allTextContents(),expected)
-assert.deepEqual(await p.locator('.score').allTextContents(),['96.6%','84%','30.8%'])
+assert.deepEqual(await p.locator('.score').allTextContents(),['96.6%','84%','66.7%','30.8%','0%'])
 assert(await p.evaluate(()=>document.body.scrollWidth<=innerWidth))
 }
 }}finally{await b.close()}})()

@@ -1,0 +1,366 @@
+[
+ {
+  "id": "D",
+  "name": "Dario Amodei",
+  "made": "2024-11-11",
+  "kind": "Forecast",
+  "forecast": "SWE-bench reaches 90% in another year",
+  "locator": "And I think in another year we’ll probably be at 90%.",
+  "result": "Miss",
+  "assessment": "At 00:19:28 Amodei anchors the prediction to updated Sonnet at roughly 50%, matching the 49% Verified score. We use the public Verified leaderboard through 11 Nov 2025. The best of 152 dated entries was 78.8%. This retrospective interpretation cannot rule out private runs or omitted results.",
+  "sources": [
+   "https://lexfridman.com/dario-amodei-transcript/"
+  ],
+  "evidence": [
+   "https://www.anthropic.com/news/3-5-models-and-computer-use",
+   "https://raw.githubusercontent.com/SWE-bench/swe-bench.github.io/3e09d1e57cdad5ac3aa2ff55bd38786d2e08ce4e/data/leaderboards.json"
+  ],
+  "year": 2025,
+  "category": "Capability",
+  "batch": "AI expansion"
+ },
+ {
+  "id": "D",
+  "name": "Dario Amodei",
+  "made": "2024-11-11",
+  "kind": "Fact",
+  "forecast": "Updated Claude 3.5 Sonnet scored about 50% on SWE-bench",
+  "locator": "it gets something like 50% on SWE-bench",
+  "result": "Supported",
+  "assessment": "At 00:19:28. Anthropic published 49.0% on Verified in October. This checks the reported result, not an independent replication.",
+  "sources": [
+   "https://lexfridman.com/dario-amodei-transcript/"
+  ],
+  "evidence": [
+   "https://www.anthropic.com/news/3-5-models-and-computer-use"
+  ],
+  "year": null,
+  "category": "Capability",
+  "batch": "AI expansion"
+ },
+ {
+  "id": "D",
+  "name": "Dario Amodei",
+  "made": "2024-11-11",
+  "kind": "Forecast",
+  "forecast": "Anthropic might reach ASL-3 in 2025",
+  "locator": "I would not be surprised at all if we hit ASL-3 next year.",
+  "result": "Unscored",
+  "assessment": "At 01:05:44 he leaves the timing open. Activating protections in May 2025 does not establish that the capability threshold had been crossed.",
+  "sources": [
+   "https://lexfridman.com/dario-amodei-transcript/"
+  ],
+  "evidence": [
+   "https://www.anthropic.com/news/activating-asl3-protections"
+  ],
+  "year": null,
+  "category": "Capability",
+  "batch": "AI expansion"
+ },
+ {
+  "id": "H",
+  "name": "Demis Hassabis",
+  "made": "2022-07-22",
+  "kind": "Plan",
+  "forecast": "Expand AlphaFold coverage beyond 100 million structures",
+  "locator": "In the coming months we plan to vastly expand the coverage",
+  "result": "Documented",
+  "assessment": "The page was updated in 2022 and already references the rollout. The later database exceeds 200 million entries. The numerical goal is documented but this edited page alone cannot establish the original timing or a binding promise.",
+  "sources": [
+   "https://deepmind.google/blog/putting-the-power-of-alphafold-into-the-worlds-hands/"
+  ],
+  "evidence": [
+   "https://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe/",
+   "https://alphafold.ebi.ac.uk/"
+  ],
+  "year": null,
+  "category": "Capability",
+  "batch": "AI expansion"
+ },
+ {
+  "id": "H",
+  "name": "Demis Hassabis",
+  "made": "2022-07-28",
+  "kind": "Fact",
+  "forecast": "The expanded AlphaFold database covers over 200 million structures",
+  "locator": "over 200 million structures",
+  "result": "Supported",
+  "assessment": "EMBL-EBI confirms the scale of the database. Counts refer to predictions, not experimentally determined structures.",
+  "sources": [
+   "https://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe/"
+  ],
+  "evidence": [
+   "https://alphafold.ebi.ac.uk/"
+  ],
+  "year": null,
+  "category": "Capability",
+  "batch": "AI expansion"
+ },
+ {
+  "id": "L",
+  "name": "Yann LeCun",
+  "made": "2024-03-08",
+  "kind": "Forecast",
+  "forecast": "Later Llama versions will be larger and multimodal",
+  "locator": "bigger, better, multimodal",
+  "result": "Unscored",
+  "assessment": "At 01:58:17. The family grew from 70B to 405B and later added vision models. No deadline or common definition of better was given.",
+  "sources": [
+   "https://lexfridman.com/yann-lecun-3-transcript/"
+  ],
+  "evidence": [
+   "https://arxiv.org/abs/2307.09288",
+   "https://arxiv.org/abs/2407.21783",
+   "https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices/"
+  ],
+  "year": null,
+  "category": "Capability",
+  "batch": "AI expansion"
+ },
+ {
+  "id": "Y",
+  "name": "Jensen Huang",
+  "made": "2024-05-22",
+  "kind": "Forecast",
+  "forecast": "Blackwell production shipments start in fiscal Q2 and ramp in Q3",
+  "locator": "our production shipments will start in Q2 and ramp in Q3",
+  "result": "Miss",
+  "assessment": "One schedule, counted once. The next call moved the production ramp to fiscal Q4 after a mask change. The Q3 report describes 13,000 samples. Huang later acknowledged a delay of a couple of months.",
+  "sources": [
+   "https://stockanalysis.com/stocks/nvda/transcripts/169207-q1-2025/"
+  ],
+  "evidence": [
+   "https://stockanalysis.com/stocks/nvda/transcripts/197211-q2-2025/",
+   "https://stockanalysis.com/stocks/nvda/transcripts/225518-q3-2025/",
+   "https://stockanalysis.com/stocks/nvda/transcripts/251681-q4-2025/"
+  ],
+  "year": 2024,
+  "category": "Delivery",
+  "batch": "AI expansion"
+ },
+ {
+  "id": "Y",
+  "name": "Jensen Huang",
+  "made": "2024-08-28",
+  "kind": "Forecast",
+  "forecast": "Data Center revenue grows significantly the following year",
+  "locator": "We expect to grow our data center business quite significantly next year.",
+  "result": "Hit",
+  "assessment": "Compare full fiscal years ending January 2025 and January 2026. Data Center revenue grew 68%, from $115.2B to $193.7B. Fiscal years are our interpretation of next year.",
+  "sources": [
+   "https://stockanalysis.com/stocks/nvda/transcripts/197211-q2-2025/"
+  ],
+  "evidence": [
+   "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2025",
+   "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026"
+  ],
+  "year": 2026,
+  "category": "Markets",
+  "batch": "AI expansion"
+ },
+ {
+  "id": "Y",
+  "name": "Jensen Huang",
+  "made": "2025-02-26",
+  "kind": "Forecast",
+  "forecast": "Blackwell Ultra enters production in the second half of 2025",
+  "locator": "Yes. Blackwell Ultra is second half.",
+  "result": "Hit",
+  "assessment": "Asked about the launch schedule, Huang confirmed the second half. We use the production ramp, not the announcement. NVIDIA reported factory conversions in late July and early August and full production by August 27.",
+  "sources": [
+   "https://stockanalysis.com/stocks/nvda/transcripts/251681-q4-2025/"
+  ],
+  "evidence": [
+   "https://stockanalysis.com/stocks/nvda/transcripts/351238-q2-2026/",
+   "https://stockanalysis.com/stocks/nvda/transcripts/379484-q3-2026/"
+  ],
+  "year": 2025,
+  "category": "Delivery",
+  "batch": "AI expansion"
+ },
+ {
+  "id": "Y",
+  "name": "Jensen Huang",
+  "made": "2024-11-20",
+  "kind": "Forecast",
+  "forecast": "Blackwell deliveries will exceed the internal estimate",
+  "locator": "we will deliver this quarter more Blackwells than we had previously estimated",
+  "result": "Unscored",
+  "assessment": "Reported revenue cannot verify a unit comparison without the original estimate.",
+  "sources": [
+   "https://stockanalysis.com/stocks/nvda/transcripts/225518-q3-2025/"
+  ],
+  "evidence": [
+   "https://stockanalysis.com/stocks/nvda/transcripts/251681-q4-2025/"
+  ],
+  "year": null,
+  "category": "Capability",
+  "batch": "AI expansion"
+ },
+ {
+  "id": "T",
+  "name": "Geoffrey Hinton",
+  "made": "2024-12-06",
+  "kind": "Forecast",
+  "forecast": "Roughly even odds of AI smarter than us within two decades",
+  "locator": "a 50% chance, we’ll get AI smarter than us",
+  "result": "Open",
+  "assessment": "The time window remains open and the threshold is unspecified. A single event would not establish calibration.",
+  "sources": [
+   "https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/"
+  ],
+  "evidence": [],
+  "year": null,
+  "category": "Capability",
+  "batch": "AI expansion"
+ },
+ {
+  "id": "T",
+  "name": "Geoffrey Hinton",
+  "made": "2024-12-06",
+  "kind": "Fact",
+  "forecast": "Hinton worked on Boltzmann machines in the 1980s",
+  "locator": "on this theory of Boltzmann machines",
+  "result": "Supported",
+  "assessment": "The 1985 paper lists Ackley, Hinton and Sejnowski. Only the collaboration is checked, not the division of credit.",
+  "sources": [
+   "https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/"
+  ],
+  "evidence": [
+   "https://www.cs.toronto.edu/~hinton/absps/cogscibm.pdf"
+  ],
+  "year": null,
+  "category": "Capability",
+  "batch": "AI expansion"
+ },
+ {
+  "id": "N",
+  "name": "Andrew Ng",
+  "made": "2020-12-30",
+  "kind": "Outlook",
+  "forecast": "Better understanding of the ML project lifecycle in 2021",
+  "locator": "In 2021, I hope we will get much better",
+  "result": "Unscored",
+  "assessment": "An aspiration with no performance test or commitment.",
+  "sources": [
+   "https://www.deeplearning.ai/the-batch/issue-72/"
+  ],
+  "evidence": [],
+  "year": null,
+  "category": "Capability",
+  "batch": "AI expansion"
+ },
+ {
+  "id": "N",
+  "name": "Andrew Ng",
+  "made": "2024-12-18",
+  "kind": "Fact",
+  "forecast": "Sutskever, Le and Vinyals coauthored the sequence-to-sequence paper",
+  "locator": "Ilya Sutskever and PhD student Quoc Le (with Oriol Vinyals)",
+  "result": "Supported",
+  "assessment": "The 2014 paper lists all three. This verifies authorship only, not the separate award claim.",
+  "sources": [
+   "https://www.deeplearning.ai/the-batch/issue-280/"
+  ],
+  "evidence": [
+   "https://arxiv.org/abs/1409.3215"
+  ],
+  "year": null,
+  "category": "Capability",
+  "batch": "AI expansion"
+ },
+ {
+  "id": "K",
+  "name": "Andrej Karpathy",
+  "made": "2015-02-14",
+  "kind": "Fact",
+  "forecast": "Multiple reported ImageNet results had beaten 5.1% top-5 error",
+  "locator": "several reported results that surpass my 5.1% error",
+  "result": "Supported",
+  "assessment": "Two February preprints report test errors of 4.94% and 4.8%. This checks the claim about published results, not universal human ability.",
+  "sources": [
+   "https://karpathy.github.io/2014/09/02/what-i-learned-from-competing-against-a-convnet-on-imagenet/"
+  ],
+  "evidence": [
+   "https://arxiv.org/abs/1502.01852",
+   "https://arxiv.org/abs/1502.03167"
+  ],
+  "year": null,
+  "category": "Capability",
+  "batch": "AI expansion"
+ },
+ {
+  "id": "F",
+  "name": "Fei-Fei Li",
+  "made": "2015-03",
+  "kind": "Fact",
+  "forecast": "ImageNet had roughly 22,000 categories",
+  "locator": "22,000 classes of objects and things",
+  "result": "Supported",
+  "assessment": "The ILSVRC paper documents 21,841 synsets in August 2014. This verifies the rounded class count only. Its 14.2 million image count predates the talk.",
+  "sources": [
+   "https://www.ted.com/talks/fei_fei_li_how_we_re_teaching_computers_to_understand_pictures/transcript"
+  ],
+  "evidence": [
+   "https://ar5iv.labs.arxiv.org/html/1409.0575"
+  ],
+  "year": null,
+  "category": "Capability",
+  "batch": "AI expansion"
+ },
+ {
+  "id": "F",
+  "name": "Fei-Fei Li",
+  "made": "2015-03",
+  "kind": "Forecast",
+  "forecast": "Computer vision will help clinicians diagnose patients",
+  "locator": "doctors and nurses will have extra pairs of tireless eyes",
+  "result": "Unscored",
+  "assessment": "No adoption threshold, clinical endpoint or deadline was specified.",
+  "sources": [
+   "https://www.ted.com/talks/fei_fei_li_how_we_re_teaching_computers_to_understand_pictures/transcript"
+  ],
+  "evidence": [],
+  "year": null,
+  "category": "Capability",
+  "batch": "AI expansion"
+ },
+ {
+  "id": "K",
+  "name": "Andrej Karpathy",
+  "made": "2015-05-21",
+  "kind": "Forecast",
+  "forecast": "Recurrent visual attention becomes pervasive",
+  "locator": "an RNN glance policy on top will become pervasive",
+  "result": "Unscored",
+  "assessment": "No adoption threshold, defined market or deadline.",
+  "sources": [
+   "https://karpathy.github.io/2015/05/21/rnn-effectiveness/"
+  ],
+  "evidence": [],
+  "year": null,
+  "category": "Capability",
+  "batch": "AI expansion"
+ },
+ {
+  "id": "H",
+  "name": "Demis Hassabis",
+  "made": "2022-07-22",
+  "kind": "Promise",
+  "forecast": "DeepMind pledged to share AlphaFold methods and provide broad access",
+  "locator": "At CASP , we pledged to share our methods and provide broad access to this body of knowledge.",
+  "result": "Kept",
+  "assessment": "Organizational pledge reported retrospectively by Hassabis. The displayed date is the updated account, not the original pledge. Public AlphaFold 2 code and an open EMBL-EBI database document delivery. No punctuality judgment or personal score.",
+  "sources": [
+   "https://deepmind.google/blog/putting-the-power-of-alphafold-into-the-worlds-hands/"
+  ],
+  "evidence": [
+   "https://deepmind.google/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology/",
+   "https://github.com/google-deepmind/alphafold",
+   "https://alphafold.ebi.ac.uk/"
+  ],
+  "year": null,
+  "category": "Capability",
+  "batch": "AI expansion"
+ }
+]

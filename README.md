@@ -15,3 +15,9 @@ Edit dashboard.html, register.html and register.js before rebuilding. decisions1
 The four *check.cjs scripts use Node, Playwright and Chromium at /usr/bin/chromium. Run each with Node after building.
 
 Keep this repository private pending a rights and privacy review. It includes third-party excerpts and research queues. No redistribution license is granted for those materials. Do not serve the repository root publicly.
+
+## AI expansion
+
+`python3 screen16.py` screens the 30 documents in sources16.json and writes source fingerprints and sentence counts to screen16.csv. Redirect standard output to a local file for the matching passages. The Batch is limited to opening letters, capped at 3,800 characters. Multi-speaker transcripts include questions and other participants. Automated matches are leads only. The sample includes twelve NVIDIA calls and ten Ng letters, with much less source coverage for the other speakers. Web pages can change.
+
+claims16.json contains separate editorial decisions from targeted reading, including statements outside the timing filter. Only four hit or miss records enter the historical leaderboard. The other categories are stored in the expanded_claims table alongside the reviewed forecasts. Run `python3 verify16.py` to reproduce the dated SWE-bench comparison from a pinned leaderboard snapshot. The deadline and benchmark variant are retrospective interpretations. Historical verification panels are unchanged.

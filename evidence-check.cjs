@@ -3,7 +3,15 @@ const {chromium}=require('playwright'),assert=require('assert')
 try{for(const width of [375,1280]){
 const p=await b.newPage({viewport:{width,height:820}})
 await p.setContent(require('fs').readFileSync('index.html','utf8'))
-assert.equal(await p.innerText('#shift'),'92 → 93 resolved forecasts')
+assert.equal(await p.innerText('#shift'),'93 → 97 resolved forecasts')
+assert.equal(await p.locator('#people16 button').count(),8)
+for(const person of await p.locator('#people16 button').all()){
+ await person.click()
+ assert(await p.locator('#panel article a').count())
+ await p.keyboard.press('Escape')
+}
+await p.selectOption('#stage','9')
+assert.deepEqual(await p.locator('.score').allTextContents(),['96.6%','84%','30.8%'])
 await p.click('text=460 source checks')
 assert((await p.innerText('#panel')).includes('28/29'))
 await p.keyboard.press('Escape')
