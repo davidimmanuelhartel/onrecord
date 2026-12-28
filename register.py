@@ -37,11 +37,11 @@ for i,r in rows.items():
  elif r['prior_flag']=='Context needed':status='Context needed';note=r['assessment']
  else:status='No confirmed deadline';note='No independently testable future deadline confirmed. '+r['assessment']
  audit.append(dict(index=i,uid=r['uid'],speaker=r['speaker'],made=r['date'],status=status,reason=note,linked_uid=plans[dup[i]]['uid'] if i in dup else '',excerpt=s,source=r['source'],locator=r['locator'],origin=r['archive_origin'],context=r['context']))
-latest=json.loads(Path('intake8.json').read_text())
-incoming=json.loads(Path('intake7.json').read_text())+latest
+latest=json.loads(Path('intake15.json').read_text())
+incoming=json.loads(Path('intake7.json').read_text())+json.loads(Path('intake8.json').read_text())+latest
 for r in plans.values():r.update(registered=asof,version='1')
 for r in incoming:
- assert r['test'] and r['proof'] and r['deadline']>r['registered']
+ assert r['test'] and r['proof'] and (r['deadline']>r['registered'] or (r['status']=='Needs protocol' and not r['deadline'] and not r['review']))
 assert len({r['uid'] for r in list(plans.values())+incoming})==len(plans)+len(incoming)
 records=sorted(list(plans.values())+incoming,key=lambda d:(d['deadline'],d['made']))
 def export(name,records):

@@ -9,14 +9,14 @@ function setView(m){
  regFlag.innerHTML='<option value="">All statuses</option>'+[...new Set((m===4?watch:m===3?watch.filter(r=>latestIds.includes(r.uid)):auditRows).map(r=>r.status))].sort().map(x=>'<option>'+regEsc(x)+'</option>').join('')
  regFlag.hidden=m!==2&&m!==3&&m!==4;regPage=0
  document.querySelectorAll('.metrics button').forEach((el,i)=>{el.classList.toggle('active',+el.dataset.view===m);el.setAttribute('aria-pressed',+el.dataset.view===m)})
- regHint.textContent=['Six deadlines fall on 31 December 2026. A missed deadline needs positive evidence before scoring.','These entries need a clearer test or a firmer commitment before scoring.','Original 1,154 excerpts. Screening labels are provisional.','10 selected leads from the expanded scan. One scheduled review and nine open questions. Dates for ambiguous statements are provisional checkpoints.','All 32 records, including the unconfirmed IPO report.'][m]
+ regHint.textContent=['Six deadlines fall on 31 December 2026. A missed deadline needs positive evidence before scoring.','These entries need a clearer test or a firmer commitment before scoring.','Original 1,154 excerpts. Screening labels are provisional.','Four new speakers. Three scheduled forecasts include two sides of the same wager. One claim needs clearer criteria.','All 36 records, including the unconfirmed IPO report.'][m]
  renderReg()
 }
 function renderReg(){
  filtered=(viewMode===4?watch:viewMode===2?auditRows:viewMode===3?watch.filter(r=>latestIds.includes(r.uid)):watch.filter(r=>r.status===(viewMode?'Needs protocol':'Scheduled'))).filter(r=>(!regPerson.value||regPerson.value===r.speaker)&&(!regFlag.value||regFlag.value===r.status)&&(!regYear.value||r.deadline?.startsWith(regYear.value))&&[r.speaker,r.title,r.excerpt,r.test,r.reason,r.status,r.index].join(' ').toLowerCase().includes(regSearch.value.trim().toLowerCase()))
  regCount.textContent=filtered.length.toLocaleString('en-US')+' records'
  registerList.innerHTML=filtered.slice(regPage*20,regPage*20+20).map(r=>`<details><summary><span>${r.deadline||'Undated'}<small>Deadline</small></span><span>${regEsc(r.speaker)}<small>${r.made}</small></span><b>${regEsc(r.title||r.excerpt)}</b><span class="badge">${regEsc(r.status)}</span></summary>
- ${r.test?'<p><b>Review from '+r.review+'</b> · Registered '+r.registered+' · v'+r.version+'</p><label>Decision rule</label><p>'+regEsc(r.test)+'</p><label>Evidence required</label><p>'+regEsc(r.proof)+'</p><small>Insufficient or conflicting evidence keeps this open. Only confirmed outcomes count.</small>':'<p>'+regEsc(r.reason)+'</p>'}
+ ${r.test?'<p><b>'+(r.review?'Review from '+r.review:'No deadline specified')+'</b> · Registered '+r.registered+' · v'+r.version+'</p><label>Decision rule</label><p>'+regEsc(r.test)+'</p><label>Evidence required</label><p>'+regEsc(r.proof)+'</p><small>Insufficient or conflicting evidence keeps this open. Only confirmed outcomes count.</small>':'<p>'+regEsc(r.reason)+'</p>'}
  <blockquote>${regEsc(r.excerpt)}</blockquote><small>Published ${r.made} · ${regEsc(r.locator)}${r.origin?' · Secondary extract, verify against the original before scoring':''}</small>
  ${links([r.origin,r.source].filter(Boolean))}</details>`).join('')||'<p>No matching records. Try another deadline or reset the filters.</p>'
  regPaging.hidden=filtered.length<=20;regPaging.style.display=filtered.length<=20?'none':'flex'
@@ -39,7 +39,11 @@ function routeReg(){
  for(const t of tabs){t.classList.toggle('on',t===active);if(t===active)t.setAttribute('aria-current','page');else t.removeAttribute('aria-current')}
  document.title=active.textContent+' | On Record'
  rankingsPage.hidden=page!=='rankings';registry.hidden=page!=='forecasts';reader.hidden=!rankingsPage.hidden||!registry.hidden
- if(!registry.hidden)setView(part==='latest'?3:0)
+ if(!registry.hidden){
+ const person=watch.find(r=>latestIds.includes(r.uid)&&r.speaker.toLowerCase().replaceAll(' ','-')===part)
+ setView(person?4:part==='latest'?3:0)
+ if(person){regPerson.value=person.speaker;renderReg();registerList.querySelector('details').open=true}
+ }
  if(!reader.hidden){
  renderingPage=true
  try{({history:()=>historyView(ids.includes(part)?part:''),methodology:method,coverage:coverageView,submit:submitView})[page]()}finally{renderingPage=false}
