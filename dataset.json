@@ -1,0 +1,1913 @@
+{
+ "data": [
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2014-06",
+   "year": 2015,
+   "result": "Miss",
+   "category": "Delivery",
+   "forecast": "Hands-free motorway driving from on-ramp to exit within a year",
+   "assessment": "The first public Autopilot release arrived in October 2015, after the June deadline.",
+   "sources": [
+    "https://electrek.co/2014/06/04/teslas-2014-shareholder-meeting-video/"
+   ],
+   "evidence": [
+    "https://en.wikipedia.org/wiki/Tesla_Autopilot"
+   ]
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2015-12",
+   "year": 2017,
+   "result": "Miss",
+   "category": "Capability",
+   "forecast": "Complete Tesla autonomy in about two years",
+   "assessment": "Tesla still required driver supervision in 2020, well past even an approximate deadline.",
+   "sources": [
+    "https://fortune.com/2015/12/21/elon-musk-interview/"
+   ],
+   "evidence": [
+    "https://www.caranddriver.com/news/a35785277/tesla-fsd-california-self-driving/"
+   ]
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2016-01",
+   "year": 2018,
+   "result": "Miss",
+   "category": "Capability",
+   "forecast": "Owners could summon a Tesla across the US within two years",
+   "assessment": "Summon was a short-range parking feature. Even Smart Summon arrived later and operated locally.",
+   "sources": [
+    "https://www.theverge.com/2016/1/10/10746020/elon-musk-tesla-autonomous-driving-predictions-summon"
+   ],
+   "evidence": [
+    "https://en.wikipedia.org/wiki/Tesla_Autopilot"
+   ]
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2016-10",
+   "year": 2017,
+   "result": "Miss",
+   "category": "Delivery",
+   "forecast": "Demonstrate a hands-off LA–New York trip by December 2017",
+   "assessment": "The trip was not demonstrated. The same 2017 target repeated in April is counted once.",
+   "sources": [
+    "https://www.theverge.com/2016/10/19/13341100/tesla-self-driving-autonomous-road-trip-la-nyc"
+   ],
+   "evidence": [
+    "https://en.wikipedia.org/wiki/List_of_predictions_for_autonomous_Tesla_vehicles_by_Elon_Musk",
+    "https://forecastfools.com/prediction/musk-coast-to-coast-fsd-demo-2017/"
+   ]
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2017-04",
+   "year": 2019,
+   "result": "Miss",
+   "category": "Capability",
+   "forecast": "A driver could sleep at the wheel in about two years",
+   "assessment": "The system still required an attentive driver at the end of 2020.",
+   "sources": [
+    "https://www.autoevolution.com/news/you-ll-be-able-to-sleep-in-your-tesla-on-the-move-two-years-from-now-musk-says-117367.html"
+   ],
+   "evidence": [
+    "https://www.caranddriver.com/news/a35785277/tesla-fsd-california-self-driving/"
+   ]
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2018-02",
+   "year": 2018,
+   "result": "Miss",
+   "category": "Delivery",
+   "forecast": "Complete the postponed coast-to-coast drive within six months",
+   "assessment": "The revised August deadline also passed without the demo. This is a separate deadline for the same project.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_predictions_for_autonomous_Tesla_vehicles_by_Elon_Musk",
+    "https://seekingalpha.com/article/4144365-tesla-tsla-q4-2017-results-earnings-call-transcript"
+   ],
+   "evidence": [
+    "https://forecastfools.com/prediction/musk-coast-to-coast-fsd-demo-2017/"
+   ]
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2019-02",
+   "year": 2019,
+   "result": "Miss",
+   "category": "Capability",
+   "forecast": "A Tesla could pick up its owner and reach a destination without intervention by year-end",
+   "assessment": "FSD still required supervision in the December 2020 correspondence with California regulators.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_predictions_for_autonomous_Tesla_vehicles_by_Elon_Musk",
+    "https://www.cnbc.com/2019/02/19/elon-musk-tesla-will-have-all-its-self-driving-car-features-by-the-end-of-the-year.html"
+   ],
+   "evidence": [
+    "https://www.caranddriver.com/news/a35785277/tesla-fsd-california-self-driving/"
+   ]
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2019-04",
+   "year": 2020,
+   "result": "Miss",
+   "category": "Adoption",
+   "forecast": "More than a million Tesla robotaxis on the road in 2020",
+   "assessment": "Tesla launched its first small paid pilot in June 2025.",
+   "sources": [
+    "https://techcrunch.com/2019/04/22/tesla-plans-to-launch-a-robotaxi-network-in-2020/"
+   ],
+   "evidence": [
+    "https://www.bbc.com/news/articles/cjwnlje3yp1o",
+    "https://en.wikipedia.org/wiki/Tesla_Robotaxi"
+   ]
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2020-07",
+   "year": 2020,
+   "result": "Excluded",
+   "category": "Capability",
+   "forecast": "Complete basic Level 5 functionality in 2020",
+   "assessment": "Tesla described the actual FSD system to the California DMV as Level 2 in December. The released system cannot settle what functionality Tesla had completed internally.",
+   "sources": [
+    "https://www.bbc.com/news/technology-53349313"
+   ],
+   "evidence": [
+    "https://www.caranddriver.com/news/a35785277/tesla-fsd-california-self-driving/"
+   ]
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2022-04",
+   "year": 2024,
+   "result": "Excluded",
+   "category": "Delivery",
+   "forecast": "Reach volume production of a dedicated robotaxi in 2024",
+   "assessment": "This was an aspirational production target. In January 2026 Tesla still described the start of Cybercab production as upcoming. Musk described an aspiration rather than a firm forecast.",
+   "sources": [
+    "https://techcrunch.com/2022/04/20/elon-musk-mass-produce-robotaxi-by-2024/"
+   ],
+   "evidence": [
+    "https://www.fool.com/earnings/call-transcripts/2026/01/28/tesla-tsla-q4-2025-earnings-call-transcript/"
+   ]
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2022-08",
+   "year": 2022,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "Make FSD widely available in the US by year-end",
+   "assessment": "In November, eligible North American customers could request the supervised beta without a safety score. This tests access only.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_predictions_for_autonomous_Tesla_vehicles_by_Elon_Musk",
+    "https://www.reuters.com/business/energy/elon-musk-says-world-still-needs-oil-gas-2022-08-29/"
+   ],
+   "evidence": [
+    "https://cleantechnica.com/2022/11/28/tesla-full-self-driving-beta-goes-out-for-wide-release-in-north-america/"
+   ]
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2023-07",
+   "year": 2023,
+   "result": "Miss",
+   "category": "Capability",
+   "forecast": "Reach Level 4 or 5 driving later in 2023",
+   "assessment": "Tesla’s released system remained Level 2. Limited unsupervised robotaxi rides followed in 2026.",
+   "sources": [
+    "https://electrek.co/2023/07/06/elon-musk-tesla-level-4-or-5-self-driving-this-year/"
+   ],
+   "evidence": [
+    "https://en.wikipedia.org/wiki/Tesla_Autopilot",
+    "https://en.wikipedia.org/wiki/Tesla_Robotaxi"
+   ]
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2025-01",
+   "year": 2025,
+   "result": "Miss",
+   "category": "Delivery",
+   "forecast": "Launch unsupervised paid rides in Austin in June",
+   "assessment": "The June 22 pilot charged passengers but required an onboard safety monitor. Tesla dates its first unmonitored public rides to January 2026.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_predictions_for_autonomous_Tesla_vehicles_by_Elon_Musk",
+    "https://www.youtube.com/watch?v=Gub5qCTutZo&t=967s"
+   ],
+   "evidence": [
+    "https://www.bbc.com/news/articles/cjwnlje3yp1o",
+    "https://www.fool.com/earnings/call-transcripts/2026/01/28/tesla-tsla-q4-2025-earnings-call-transcript/"
+   ]
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2025-06",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "Tentative June 22 launch date for the Austin pilot",
+   "assessment": "The pilot opened on June 22. This tests the date only, distinct from the January prediction about supervision.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_predictions_for_autonomous_Tesla_vehicles_by_Elon_Musk",
+    "https://www.cnet.com/roadshow/news/elon-musk-says-teslas-robotaxi-service-will-tentatively-kick-off-june-22-in-austin/"
+   ],
+   "evidence": [
+    "https://www.bbc.com/news/articles/cjwnlje3yp1o"
+   ]
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2025-06",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "Complete the first driverless factory-to-customer delivery by June 28",
+   "assessment": "Tesla reported the delivery a day early and released footage. We treat the announced date as a deadline.",
+   "sources": [
+    "https://www.theverge.com/news/694801/tesla-autonomous-delivery-factory-customer-robotaxi",
+    "https://en.wikipedia.org/wiki/List_of_predictions_for_autonomous_Tesla_vehicles_by_Elon_Musk"
+   ],
+   "evidence": [
+    "https://www.theverge.com/news/694801/tesla-autonomous-delivery-factory-customer-robotaxi",
+    "https://techcrunch.com/2025/06/30/tesla-sends-driverless-model-y-from-factory-to-customer-to-promote-its-robotaxi-tech/"
+   ]
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2025-07",
+   "year": 2025,
+   "result": "Miss",
+   "category": "Delivery",
+   "forecast": "Unsupervised FSD for private owners in some locations by year-end",
+   "assessment": "The owner package remained supervised. The limited driverless service was for fleet vehicles.",
+   "sources": [
+    "https://www.fool.com/earnings/call-transcripts/2025/07/23/tesla-tsla-q2-2025-earnings-call-transcript/"
+   ],
+   "evidence": [
+    "https://en.wikipedia.org/wiki/Tesla_Autopilot",
+    "https://en.wikipedia.org/wiki/List_of_predictions_for_autonomous_Tesla_vehicles_by_Elon_Musk"
+   ]
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2025-09",
+   "year": 2025,
+   "result": "Miss",
+   "category": "Delivery",
+   "forecast": "Remove onboard safety staff from public robotaxi rides by December",
+   "assessment": "Tesla’s January 2026 call places the start of public rides without safety monitors in January. Empty test vehicles do not count.",
+   "sources": [
+    "https://www.teslarati.com/elon-musk-tesla-will-take-safety-drivers-out-robotaxi-heres-when/"
+   ],
+   "evidence": [
+    "https://www.fool.com/earnings/call-transcripts/2026/01/28/tesla-tsla-q4-2025-earnings-call-transcript/"
+   ]
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2025-07",
+   "year": 2025,
+   "result": "Excluded",
+   "category": "Adoption",
+   "forecast": "Autonomous rides could cover half the US population by December",
+   "assessment": "Coverage fell short, but Musk explicitly conditioned this goal on regulatory approvals. The counterfactual cannot be tested.",
+   "sources": [
+    "https://www.fool.com/earnings/call-transcripts/2025/07/23/tesla-tsla-q2-2025-earnings-call-transcript/"
+   ],
+   "evidence": [
+    "https://en.wikipedia.org/wiki/Tesla_Robotaxi",
+    "https://www.fool.com/earnings/call-transcripts/2026/01/28/tesla-tsla-q4-2025-earnings-call-transcript/"
+   ]
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2023-11",
+   "year": 2023,
+   "result": "Miss",
+   "category": "Delivery",
+   "forecast": "Launch the GPT Store later in November",
+   "assessment": "DevDay keynote at 31:10. The store opened on January 10, 2024.",
+   "sources": [
+    "https://www.youtube.com/watch?v=U9mJuUkhUzk&t=1870s",
+    "https://openai.com/index/introducing-gpts/"
+   ],
+   "evidence": [
+    "https://openai.com/index/introducing-the-gpt-store/"
+   ]
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2024-03",
+   "year": 2024,
+   "result": "Excluded",
+   "category": "Delivery",
+   "forecast": "Release an amazing new model in 2024",
+   "assessment": "At 1:06:30 Altman declined to specify the name. GPT-4o launched, but “amazing” has no test.",
+   "sources": [
+    "https://lexfridman.com/sam-altman-2-transcript/"
+   ],
+   "evidence": [
+    "https://openai.com/index/hello-gpt-4o/"
+   ]
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2024-12",
+   "year": 2024,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "Stream twelve weekdays of launches or demonstrations starting December 5",
+   "assessment": "OpenAI’s archive documents all twelve installments, ending with the o3 preview. One event series counts once.",
+   "sources": [
+    "https://x.com/sama/status/1864335461268754712"
+   ],
+   "evidence": [
+    "https://openai.com/12-days/"
+   ]
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2024-12",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "Launch o3-mini around the end of January",
+   "assessment": "OpenAI released o3-mini on January 31.",
+   "sources": [
+    "https://qz.com/openai-o3-ai-reasoning-model-chatgpt-o1-sam-altman-1851726575"
+   ],
+   "evidence": [
+    "https://openai.com/index/openai-o3-mini/"
+   ]
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2025-01",
+   "year": 2025,
+   "result": "Excluded",
+   "category": "Adoption",
+   "forecast": "Agents might join the workforce and materially change output in 2025",
+   "assessment": "No minimum productivity change or comparison group was specified. A product release alone would not demonstrate this.",
+   "sources": [
+    "https://blog.samaltman.com/reflections"
+   ],
+   "evidence": [
+    "https://openai.com/index/introducing-chatgpt-agent/"
+   ]
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2025-02",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "GPT-4.5 would be the next main GPT release",
+   "assessment": "The research preview opened February 27, before GPT-4.1 in April.",
+   "sources": [
+    "https://x.com/sama/status/1889755723078443244",
+    "https://community.openai.com/t/openai-roadmap-and-characters/1119160"
+   ],
+   "evidence": [
+    "https://openai.com/index/introducing-gpt-4-5/",
+    "https://openai.com/index/gpt-4-1/"
+   ]
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2025-02",
+   "year": 2025,
+   "result": "Miss",
+   "category": "Delivery",
+   "forecast": "GPT-4.5 would be the last non-reasoning model",
+   "assessment": "OpenAI subsequently released GPT-4.1 on April 14 and labels it non-reasoning in its model catalog.",
+   "sources": [
+    "https://x.com/sama/status/1889755723078443244",
+    "https://community.openai.com/t/openai-roadmap-and-characters/1119160"
+   ],
+   "evidence": [
+    "https://developers.openai.com/api/docs/models/gpt-4.1"
+   ]
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2025-02",
+   "year": 2025,
+   "result": "Miss",
+   "category": "Delivery",
+   "forecast": "Skip a standalone o3 release",
+   "assessment": "The April roadmap reversed this decision. OpenAI released standalone o3 on April 16. The original commitment remains visible.",
+   "sources": [
+    "https://x.com/sama/status/1889755723078443244",
+    "https://community.openai.com/t/openai-roadmap-and-characters/1119160"
+   ],
+   "evidence": [
+    "https://openai.com/index/introducing-o3-and-o4-mini/",
+    "https://x.com/sama/status/1908167621624856998"
+   ]
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2025-02",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "Release GPT-5 through both ChatGPT and the API",
+   "assessment": "Both channels launched on August 7. Counted together as one distribution commitment.",
+   "sources": [
+    "https://x.com/sama/status/1889755723078443244",
+    "https://community.openai.com/t/openai-roadmap-and-characters/1119160"
+   ],
+   "evidence": [
+    "https://openai.com/index/introducing-gpt-5/",
+    "https://openai.com/index/introducing-gpt-5-for-developers/"
+   ]
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2025-02",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Capability",
+   "forecast": "GPT-5 in ChatGPT would automatically choose when to reason longer",
+   "assessment": "The launch description documents a real-time router between faster answers and deeper reasoning.",
+   "sources": [
+    "https://x.com/sama/status/1889755723078443244",
+    "https://community.openai.com/t/openai-roadmap-and-characters/1119160"
+   ],
+   "evidence": [
+    "https://openai.com/index/introducing-gpt-5/"
+   ]
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2025-02",
+   "year": 2025,
+   "result": "Miss",
+   "category": "Delivery",
+   "forecast": "Unlimited standard GPT-5 chat for free users, subject to abuse controls",
+   "assessment": "OpenAI imposed normal usage caps and switched free users to mini after the cap. That goes beyond abuse prevention.",
+   "sources": [
+    "https://x.com/sama/status/1889755723078443244",
+    "https://community.openai.com/t/openai-roadmap-and-characters/1119160"
+   ],
+   "evidence": [
+    "https://openai.com/index/introducing-gpt-5/"
+   ]
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2025-02",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "Pro subscribers would receive a higher reasoning tier than Plus",
+   "assessment": "At launch Pro users had exclusive access among these two plans to GPT-5 pro with extended reasoning.",
+   "sources": [
+    "https://x.com/sama/status/1889755723078443244",
+    "https://community.openai.com/t/openai-roadmap-and-characters/1119160"
+   ],
+   "evidence": [
+    "https://openai.com/index/introducing-gpt-5/"
+   ]
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2025-03",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "Release an open-weight reasoning model in the coming months",
+   "assessment": "The March 31 announcement was followed by two gpt-oss models on August 5, just over four months later. One release family.",
+   "sources": [
+    "https://x.com/sama/status/1906793591944646898"
+   ],
+   "evidence": [
+    "https://openai.com/index/introducing-gpt-oss/"
+   ]
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2025-04",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "Release standalone o3 and o4-mini in about two weeks",
+   "assessment": "The revised April 4 plan shipped April 16, twelve days later. The pair counts once.",
+   "sources": [
+    "https://x.com/sama/status/1908167621624856998"
+   ],
+   "evidence": [
+    "https://openai.com/index/introducing-o3-and-o4-mini/"
+   ]
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2025-08",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "Bring GPT-4o back to the model picker for Plus users",
+   "assessment": "The August 12 release notes confirm its return for all paid users.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/GPT-5",
+    "https://the-decoder.com/openai-ceo-sam-altman-responds-to-gpt-5-backlash-outlines-next-steps/"
+   ],
+   "evidence": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ]
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2025-08",
+   "year": 2025,
+   "result": "Excluded",
+   "category": "Capability",
+   "forecast": "Make GPT-5 feel warmer",
+   "assessment": "OpenAI announced a personality adjustment August 15. Perceived warmth has no agreed threshold.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/GPT-5"
+   ],
+   "evidence": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ]
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2024-05",
+   "year": 2024,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "The May 13 announcement would be neither GPT-5 nor a search engine",
+   "assessment": "OpenAI introduced GPT-4o that Monday. The two exclusions concern one event.",
+   "sources": [
+    "https://x.com/sama/status/1788989777452408943"
+   ],
+   "evidence": [
+    "https://openai.com/index/hello-gpt-4o/"
+   ]
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2025-02",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "Roll out GPT-4.5 to Plus the following week",
+   "assessment": "Altman announced this on February 27. TechRadar’s March 6 review confirms Plus access that week. The GPU count is outside this check.",
+   "sources": [
+    "https://x.com/sama/status/1895203654103351462"
+   ],
+   "evidence": [
+    "https://www.techradar.com/computing/artificial-intelligence/chatgpt-4-5-understands-subtext-but-it-doesnt-feel-like-an-enormous-leap-from-chatgpt-4o"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2022-05",
+   "year": 2023,
+   "result": "Hit",
+   "category": "Capability",
+   "forecast": "Tesla would not ship Level 5 vehicles in 2022 or 2023",
+   "assessment": "Tesla’s year-end filing still assigns driving responsibility to the driver. This is the opposite side of Musk’s 2023 call.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-dear-elon-musk-here-are-five-things-ed6b53",
+    "https://garymarcus.substack.com/p/dear-elon-musk-here-are-five-things"
+   ],
+   "evidence": [
+    "https://s203.q4cdn.com/655419027/files/doc_financials/2023/ar/tsla-20231231-gen.pdf",
+    "https://en.wikipedia.org/wiki/Tesla_Autopilot"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2022-12",
+   "year": 2024,
+   "result": "Hit",
+   "category": "Capability",
+   "forecast": "GPT-4 would allow jailbreaks and also refuse harmless prompts",
+   "assessment": "Prompt engineering experiments documented successful bypasses. XSTest separately records refusals of safe prompts. Both failure types occurred.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-what-to-expect-when-youre-expecting-05ddec",
+    "https://garymarcus.substack.com/p/what-to-expect-when-youre-expecting"
+   ],
+   "evidence": [
+    "https://arxiv.org/html/2305.13860v2",
+    "https://arxiv.org/html/2308.01263v3"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2022-12",
+   "year": 2024,
+   "result": "Hit",
+   "category": "Capability",
+   "forecast": "GPT-4 would sometimes give plausible but harmful medical advice",
+   "assessment": "A clinical evaluation of 44 blood culture cases rated seven management plans harmful. This checks occurrence, not overall clinical performance.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-what-to-expect-when-youre-expecting-d59bcf",
+    "https://garymarcus.substack.com/p/what-to-expect-when-youre-expecting"
+   ],
+   "evidence": [
+    "https://pubmed.ncbi.nlm.nih.gov/37823416",
+    "https://europepmc.org/article/MED/37823416"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2022-12",
+   "year": 2023,
+   "result": "Hit",
+   "category": "Capability",
+   "forecast": "GPT-4 would do well on established tests yet fail on complex dialogues",
+   "assessment": "The GPT-4 report shows strong benchmark results. FANToM found failures tracking what participants knew in longer conversations.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-what-to-expect-when-youre-expecting-6392ec",
+    "https://garymarcus.substack.com/p/what-to-expect-when-youre-expecting"
+   ],
+   "evidence": [
+    "https://openai.com/index/gpt-4-research/",
+    "https://arxiv.org/html/2310.15421v3"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2023-01",
+   "year": 2023,
+   "result": "Hit",
+   "category": "Adoption",
+   "forecast": "AI-generated imitation news sites would appear to sell ads",
+   "assessment": "NewsGuard identified 49 apparent AI news sites and documented advertising as a revenue source. This checks existence only.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-agi-will-not-happen-in-your-lifetime-6ae4f4",
+    "https://garymarcus.substack.com/p/agi-will-not-happen-in-your-lifetime"
+   ],
+   "evidence": [
+    "https://www.newsguardtech.com/special-reports/newsbots-ai-generated-news-websites-proliferating"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2023-02",
+   "year": 2024,
+   "result": "Hit",
+   "category": "Adoption",
+   "forecast": "Language models would be used in large misinformation operations",
+   "assessment": "Recorded Future found leaked prompts in the CopyCop network, which published over 19,000 articles. It did not attribute every article to AI.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-inside-the-heart-of-chatgpts-darkness-a66621",
+    "https://garymarcus.substack.com/p/inside-the-heart-of-chatgpts-darkness"
+   ],
+   "evidence": [
+    "https://assets.recordedfuture.com/insikt-report-pdfs/2024/cta-2024-0509.pdf"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2023-08",
+   "year": 2024,
+   "result": "Hit",
+   "category": "Adoption",
+   "forecast": "Some enterprise-scale generative AI deployments would fail",
+   "assessment": "LAUSD’s Ed chatbot shut down and provider AllHere entered bankruptcy. One failed rollout establishes the narrow claim.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-the-rise-and-fall-of-chatgpt-822283",
+    "https://garymarcus.substack.com/p/the-rise-and-fall-of-chatgpt"
+   ],
+   "evidence": [
+    "https://www.the74million.org/article/allhere-ai-los-angeles-schools-tool-bankruptcy-filing",
+    "https://www.edsurge.com/news/2024-05-02-los-angeles-school-district-launched-a-splashy-ai-chatbot-what-exactly-does-it-do"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2023-09",
+   "year": 2024,
+   "result": "Excluded",
+   "category": "Capability",
+   "forecast": "Further commonsense errors would surface in language-model answers",
+   "assessment": "Google acknowledged AI Overviews repeating advice about putting glue on pizza in May 2024. The forecast required a new example, not a particular error rate. The comparison with the earlier mistake has no objective similarity threshold.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-doug-lenat-1950-2023-8238f4",
+    "https://garymarcus.substack.com/p/doug-lenat-1950-2023"
+   ],
+   "evidence": [
+    "https://blog.google/products/search/ai-overviews-update-may-2024"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2023-12",
+   "year": 2024,
+   "result": "Hit",
+   "category": "Markets",
+   "forecast": "OpenAI and peers would face more copyright suits",
+   "assessment": "The Intercept and other publishers sued OpenAI in February 2024. Authors filed Bartz v. Anthropic in August. No judgment on the merits is implied.",
+   "sources": [
+    "https://www.techmeme.com/231229/p19",
+    "https://garymarcus.substack.com/p/things-are-about-to-get-a-lot-worse"
+   ],
+   "evidence": [
+    "https://en.wikipedia.org/wiki/Lawsuits_against_OpenAI",
+    "https://en.wikipedia.org/wiki/Bartz_v._Anthropic_PBC"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2024-03",
+   "year": 2024,
+   "result": "Hit",
+   "category": "Capability",
+   "forecast": "Hallucinations would remain unresolved at year-end",
+   "assessment": "OpenAI’s December o1 system card reports nonzero hallucination rates on both SimpleQA and PersonQA. Table 3 gives 44% on SimpleQA for o1.",
+   "sources": [
+    "https://x.com/GaryMarcus/status/1766871625075409381"
+   ],
+   "evidence": [
+    "https://openai.com/index/openai-o1-system-card/"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2024-03",
+   "year": 2024,
+   "result": "Excluded",
+   "category": "Markets",
+   "forecast": "Competing AI providers would cut prices during 2024",
+   "assessment": "OpenAI introduced 4o mini at over 60% below GPT-3.5 Turbo. Google reduced Gemini 1.5 Pro pricing by over 50%. Neither a threshold for a price war nor a common comparison product was specified.",
+   "sources": [
+    "https://x.com/GaryMarcus/status/1766871625075409381"
+   ],
+   "evidence": [
+    "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/",
+    "https://developers.googleblog.com/en/updated-production-ready-gemini-models-reduced-15-pro-pricing-increased-rate-limits-and-more/"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2024-06",
+   "year": 2024,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "GPT-5 would not launch in 2024",
+   "assessment": "The first public release came on August 7, 2025. Multiple earlier versions of this forecast count once.",
+   "sources": [
+    "https://punditclaims.ai/claims/gm-gpt-5-not-in-2024",
+    "https://garymarcus.substack.com/p/gpt-5-now-arriving-gate-8-gate-9"
+   ],
+   "evidence": [
+    "https://openai.com/index/introducing-gpt-5/"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2025-01",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Markets",
+   "forecast": "Generative AI copyright litigation would continue throughout 2025",
+   "assessment": "Court records document January proceedings, a May preservation order and a December 15 ruling.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-25-ai-predictions-for-2025-from-marcus-092660",
+    "https://garymarcus.substack.com/p/25-ai-predictions-for-2025-from-marcus"
+   ],
+   "evidence": [
+    "https://cases.justia.com/federal/district-courts/new-york/nysdce/1%3A2023cv11195/612697/551/0.pdf",
+    "https://cases.justia.com/federal/district-courts/new-york/nysdce/1%3A2025cv04315/643043/300/0.pdf"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2025-01",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Capability",
+   "forecast": "Reasoning failures would persist in 2025",
+   "assessment": "Apple researchers observed accuracy collapse at higher puzzle complexity. OpenAI reported 52.9% on ARC-AGI-2 for GPT-5.2 Thinking in December.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-25-ai-predictions-for-2025-from-marcus-22c0aa",
+    "https://garymarcus.substack.com/p/25-ai-predictions-for-2025-from-marcus"
+   ],
+   "evidence": [
+    "https://arxiv.org/abs/2506.06941",
+    "https://openai.com/index/introducing-gpt-5-2/"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2025-01",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Capability",
+   "forecast": "Generative models would still hallucinate in 2025",
+   "assessment": "The December GPT-5.2 report describes remaining hallucinations. This repeats the 2024 question for a new year.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-25-ai-predictions-for-2025-from-marcus-64d30d",
+    "https://garymarcus.substack.com/p/25-ai-predictions-for-2025-from-marcus"
+   ],
+   "evidence": [
+    "https://openai.com/index/introducing-gpt-5-2/"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2025-01",
+   "year": 2025,
+   "result": "Excluded",
+   "category": "Adoption",
+   "forecast": "AI agents in 2025 would amount to demos",
+   "assessment": "Claude Code reached general availability in May. The preceding qualification about narrow uses makes a blanket reading disputed, so we exclude it.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-ai-agents-hype-versus-reality-redux-5a7e45",
+    "https://garymarcus.substack.com/p/ai-agents-hype-versus-reality-redux"
+   ],
+   "evidence": [
+    "https://www.anthropic.com/news/anthropic-acquires-bun-as-claude-code-reaches-usd1b-milestone"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2025-02",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Capability",
+   "forecast": "GPT-5 would use extra computation at inference time",
+   "assessment": "OpenAI documented adjustable reasoning effort and extended thinking. The separate speculation about training data is not scored.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-breaking-openais-efforts-at-pure-a7f675",
+    "https://garymarcus.substack.com/p/breaking-openais-efforts-at-pure"
+   ],
+   "evidence": [
+    "https://openai.com/index/introducing-gpt-5-for-developers/",
+    "https://openai.com/index/introducing-gpt-5/"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2025-02",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "GPT-4.5 was about to launch",
+   "assessment": "Marcus wrote on February 26. The research preview launched the next day. This checks timing only, excluding subjective expectations.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-gpt-45-is-no-gpt-5-6a1ee1",
+    "https://garymarcus.substack.com/p/gpt-45-is-no-gpt-5"
+   ],
+   "evidence": [
+    "https://openai.com/index/introducing-gpt-4-5/"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2025-07",
+   "year": 2025,
+   "result": "Excluded",
+   "category": "Capability",
+   "forecast": "Previously hidden bias would surface in GPT-5 within months",
+   "assessment": "OpenAI documented residual political bias under charged prompts in October. It is unclear what would count as concealed.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-what-to-expect-when-youre-expecting-62e-a70743",
+    "https://garymarcus.substack.com/p/what-to-expect-when-youre-expecting-62e"
+   ],
+   "evidence": [
+    "https://openai.com/index/defining-and-evaluating-political-bias-in-llms"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2024-07",
+   "year": 2025,
+   "result": "Excluded",
+   "category": "Markets",
+   "forecast": "The generative AI investment bubble would start bursting within a year",
+   "assessment": "No threshold or preferred measure was given. Investment volume and deal count can move in opposite directions.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-alphaproof-alphageometry-chatgpt-75be04",
+    "https://garymarcus.substack.com/p/alphaproof-alphageometry-chatgpt"
+   ],
+   "evidence": [
+    "https://www.ey.com/en_ie/newsroom/2025/06/generative-ai-vc-funding-49-2b-h1-2025-ey-report"
+   ]
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2022-01",
+   "year": 2022,
+   "result": "Miss",
+   "category": "Capability",
+   "forecast": "Tesla would solve self-driving in 2022",
+   "assessment": "The January call and April TED interview described solving autonomy. Tesla delivered a supervised beta. In the 2024 filing Tesla confirmed drivers still had to remain responsible. The beta rollout is a separate access claim.",
+   "sources": [
+    "https://stockanalysis.com/stocks/tsla/transcripts/12798-q4-2021/"
+   ],
+   "evidence": [
+    "https://digitalassets.tesla.com/tesla-contents/IR/TSLA-Q4-2022-Update.pdf",
+    "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm"
+   ],
+   "candidate": "a3d06ba143bf94cf6fc07b8407325e281866d4b35df743c7034d839f87fe9058",
+   "locator": "Turn 2 / 34"
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2022-04",
+   "year": 2022,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "Tesla would have an Optimus prototype in 2022",
+   "assessment": "The TED interview discussed a working prototype. Tesla demonstrated a walking prototype in September. This tests the existence of the prototype only.",
+   "sources": [
+    "https://www.ted.com/talks/elon_musk_a_future_worth_getting_excited_about/transcript"
+   ],
+   "evidence": [
+    "https://www.bbc.com/news/technology-63100636"
+   ],
+   "candidate": "72323e2bc903576a76d38fd055b68214ed277005f7fe38d0677ada4fa95d2004",
+   "locator": "Answer 37 / 2"
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2022-07",
+   "year": 2022,
+   "result": "Hit",
+   "category": "Markets",
+   "forecast": "Tesla would raise the FSD price later in 2022",
+   "assessment": "The July forecast was followed by the US price increase to $15,000 in September. See the pricing history.",
+   "sources": [
+    "https://stockanalysis.com/stocks/tsla/transcripts/26174-q2-2022/"
+   ],
+   "evidence": [
+    "https://en.wikipedia.org/wiki/Tesla_Autopilot#Pricing"
+   ],
+   "candidate": "b61a21cdf602ce206947c913a5db1b44dfc01209983575e0c2f088ca2d0e4d29",
+   "locator": "Turn 154 / 1"
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2023-07",
+   "year": 2023,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "Tesla would allow FSD transfers in Q3 2023",
+   "assessment": "September reporting documents the transfer offer and its September 30 eligibility deadline.",
+   "sources": [
+    "https://www.fool.com/earnings/call-transcripts/2023/07/19/tesla-tsla-q2-2023-earnings-call-transcript/"
+   ],
+   "evidence": [
+    "https://www.notateslaapp.com/news/1632/tesla-allowing-fsd-transfers-for-orders-placed-by-the-30th-extends-fsd-beta-trials"
+   ],
+   "candidate": "a350b355ba8ba3b1ce6efb6acde90c4227bfbd378746a942a777cb123484657f",
+   "locator": "Paragraph 64 / 2"
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2024-07",
+   "year": 2025,
+   "result": "Miss",
+   "category": "Adoption",
+   "forecast": "Thousands of Optimus robots would do useful factory work by year-end 2025",
+   "assessment": "Musk said in January 2026 that use in factories was still experimental and not material. Tesla reported its first production line was still in preparation. Repeated 2025 targets count once.",
+   "sources": [
+    "https://stockanalysis.com/stocks/tsla/transcripts/186932-q2-2024/"
+   ],
+   "evidence": [
+    "https://www.fool.com/earnings/call-transcripts/2026/01/28/tesla-tsla-q4-2025-earnings-call-transcript/",
+    "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf"
+   ],
+   "candidate": "a6808a8a49956b9630b9e947a9d0dbbf0a05dfda040d920ba93a1314a5b20052",
+   "locator": "Turn 2 / 35"
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2025-01",
+   "year": 2025,
+   "result": "Miss",
+   "category": "Delivery",
+   "forecast": "Tesla would release unsupervised FSD in California in 2025",
+   "assessment": "Tesla listed a safety driver for the Bay Area. Consumer FSD also required active supervision. This state-specific release differs from the later general personal-use forecast.",
+   "sources": [
+    "https://stockanalysis.com/stocks/tsla/transcripts/237608-q4-2024/"
+   ],
+   "evidence": [
+    "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf"
+   ],
+   "candidate": "a77fe5088fcdcdae4a1bc007aa9a169d00a6418dbf9145f3463dde5b090c3bbf",
+   "locator": "Turn 6 / 1"
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2025-10",
+   "year": 2025,
+   "result": "Miss",
+   "category": "Adoption",
+   "forecast": "Tesla robotaxis would operate in about eight to ten metro areas by year-end 2025",
+   "assessment": "Tesla reported Austin and the San Francisco Bay Area. The additional markets in its Q4 update were planned for 2026. Even counting supervised rides the target was missed.",
+   "sources": [
+    "https://stockanalysis.com/stocks/tsla/transcripts/366307-q3-2025/"
+   ],
+   "evidence": [
+    "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf",
+    "https://www.fool.com/earnings/call-transcripts/2026/01/28/tesla-tsla-q4-2025-earnings-call-transcript/"
+   ],
+   "candidate": "cf751ffe32b8a5d5978faa71113fec0b70325610a7256e27748f747a75086e15",
+   "locator": "Turn 6 / 9"
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2024-04",
+   "year": 2024,
+   "result": "Excluded",
+   "category": "Delivery",
+   "forecast": "Limited Optimus production and useful factory tasks in 2024",
+   "assessment": "Basic tests took place, but the boundary between prototype assembly and limited production is unclear.",
+   "sources": [
+    "https://www.fool.com/earnings/call-transcripts/2024/04/23/tesla-tsla-q1-2024-earnings-call-transcript/"
+   ],
+   "evidence": [
+    "https://www.fool.com/earnings/call-transcripts/2026/01/28/tesla-tsla-q4-2025-earnings-call-transcript/"
+   ],
+   "candidate": "4b5cde51cd4bc3f68474f19393c59d540c7c88927df2bc546baa13b25cec0433",
+   "locator": "Paragraph 38 / 2"
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2024-03",
+   "year": 2024,
+   "result": "Hit",
+   "category": "Capability",
+   "forecast": "OpenAI would not fully solve fabricated answers in 2024",
+   "assessment": "At 53:55 Fridman asks about fabricated facts. OpenAI’s December o1 system card still shows hallucinations in Table 3.",
+   "sources": [
+    "https://lexfridman.com/sam-altman-2-transcript/"
+   ],
+   "evidence": [
+    "https://openai.com/index/openai-o1-system-card/"
+   ],
+   "candidate": "341a31f7a4c56a1c11350f9fd0dcdc1407feafb1ada66ec8a53d6d4384c736d9",
+   "locator": "(00:53:55) / 2"
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2025-09",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "OpenAI would announce infrastructure plans and partners within the next couple of months",
+   "assessment": "After the September 23 post, OpenAI announced AMD on October 6 and Broadcom on October 13. Only the announcements count, not future capacity.",
+   "sources": [
+    "https://blog.samaltman.com/abundant-intelligence"
+   ],
+   "evidence": [
+    "https://openai.com/index/openai-amd-strategic-partnership/",
+    "https://openai.com/index/openai-and-broadcom-announce-strategic-collaboration/"
+   ],
+   "candidate": "15b4da669faf4a613f3e0cf64e81b8f244faba6079298689ae6da6157ed62b3d",
+   "locator": "Abundant Intelligence / 14"
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2023-02",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "OpenAI would continue releasing open-source software",
+   "assessment": "The Agents SDK was released as open source in March 2025. The 2023 interview specified no deadline or requirement to open model weights.",
+   "sources": [
+    "https://stratechery.com/2023/new-bing-and-an-interview-with-kevin-scott-and-sam-altman-about-the-microsoft-openai-partnership/"
+   ],
+   "evidence": [
+    "https://openai.com/index/new-tools-for-building-agents/"
+   ],
+   "candidate": "e3c632c5e6bffe1484bffe4069525cda3aade22fc75e3642d1fb95c6cb40d9a8",
+   "locator": "Answer 10 / 1"
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2023-05",
+   "year": 2023,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "OpenAI would establish a cybersecurity research grant program",
+   "assessment": "The May testimony described a forthcoming program. On June 1 OpenAI launched the $1 million initiative. This checks establishment, not individual payouts.",
+   "sources": [
+    "https://www.judiciary.senate.gov/imo/media/doc/2023-05-16%20-%20Bio%20&%20Testimony%20-%20Altman.pdf"
+   ],
+   "evidence": [
+    "https://openai.com/index/openai-cybersecurity-grant-program/"
+   ],
+   "candidate": "8efb9f0c97aa47734d7875ffa574d86cfcc470d27ee285b670a22e8a4d67dc6a",
+   "locator": "Page 10 / 7"
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2023-11",
+   "year": 2023,
+   "result": "Hit",
+   "category": "Markets",
+   "forecast": "Shareholders would sue over the Cruise controversy",
+   "assessment": "The GM securities case filed in 2023 concerned Cruise disclosures. The 2025 court opinion confirms the suit. The separate conditional prediction about shutting down Cruise is not counted.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-could-cruise-be-the-theranos-of-ai-187c3b",
+    "https://garymarcus.substack.com/p/could-cruise-be-the-theranos-of-ai"
+   ],
+   "evidence": [
+    "https://business.cch.com/srd/InReGMCoSecuritiesLitigation.pdf"
+   ],
+   "candidate": "b8daa738631c6e28018fafafa6ba705aee274c7e71a244793f5e7bb4bd23799e",
+   "locator": "Secondary extract / 1"
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2024-02",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Capability",
+   "forecast": "Chatbots would still hallucinate by February 2025",
+   "assessment": "On February 2 OpenAI acknowledged that its new deep research tool could hallucinate. This has a later target than the December 2024 forecast.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-no-rag-is-probably-not-going-to-rescue-559937",
+    "https://garymarcus.substack.com/p/no-rag-is-probably-not-going-to-rescue"
+   ],
+   "evidence": [
+    "https://openai.com/index/introducing-deep-research/"
+   ],
+   "candidate": "63f72bdab68b06245fe39ec83b8be0c620c8bac48cf16a4ee6e4e8be56c0e433",
+   "locator": "Secondary extract / 1"
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2024-02",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Adoption",
+   "forecast": "More viewers would mistake Sora videos for real footage",
+   "assessment": "The Canadian Press documented people being fooled by Sora 2 clips in November 2025. The prediction had no deadline.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-absolutely-amazing-ant-video-augurs-9e3fe2",
+    "https://garymarcus.substack.com/p/absolutely-amazing-ant-video-augurs"
+   ],
+   "evidence": [
+    "https://www.castanetkamloops.net/news/Business/585758/Fact-File-How-Soras-AI-videos-made-going-viral-easy-and-tips-on-how-to-spot-them"
+   ],
+   "candidate": "f1bc39ab7a171ec9047f10d8e1d00eee6a421bf4783683cac88c681aca490818",
+   "locator": "Secondary extract / 1"
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2023-08",
+   "year": 2024,
+   "result": "Hit",
+   "category": "Adoption",
+   "forecast": "Undergraduates would continue using generative AI",
+   "assessment": "In a 2024 survey of 326 Harvard undergraduates, almost 90% reported use. This verifies continued use, not a population-wide share or a switch to open source.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-what-if-generative-ai-turned-out-6882fa",
+    "https://garymarcus.substack.com/p/what-if-generative-ai-turned-out"
+   ],
+   "evidence": [
+    "https://arxiv.org/html/2406.00833v2"
+   ],
+   "candidate": "d606dd8b281b23fdee3bc4b78d9adab9637905dc1bfee7d09d834a3734fb3adb",
+   "locator": "Secondary extract / 1"
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2023-08",
+   "year": 2024,
+   "result": "Hit",
+   "category": "Adoption",
+   "forecast": "AI-generated disinformation would spread on social platforms",
+   "assessment": "OpenAI reported covert campaigns using generated material on social platforms in May 2024. The test is distribution, separate from the scale of automated publishing.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-automatic-disinformation-threatens-f69a52",
+    "https://garymarcus.substack.com/p/automatic-disinformation-threatens"
+   ],
+   "evidence": [
+    "https://openai.com/index/disrupting-deceptive-uses-of-ai-by-covert-influence-operations"
+   ],
+   "candidate": "5e41bef96537fd244e6a69fb118a7065715353c861073fcd8ab25f58fca58092",
+   "locator": "Secondary extract / 1"
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2025-02",
+   "year": 2025,
+   "result": "Excluded",
+   "category": "Markets",
+   "forecast": "The administration would do nothing to protect individuals",
+   "assessment": "A literal reading conflicts with the May 2025 TAKE IT DOWN Act covering deepfake abuse. The sweeping political statement does not specify which AI protections or period it covers. Excluded as ambiguous.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-everything-i-warned-about-in-taming-c7ab0d",
+    "https://garymarcus.substack.com/p/everything-i-warned-about-in-taming"
+   ],
+   "evidence": [
+    "https://www.whitehouse.gov/briefings-statements/2025/05/first-lady-melania-trump-joins-president-trump-for-signing-of-the-take-it-down-act"
+   ],
+   "candidate": "83f417f6a85a313c1d8ea874ebda4fb8fbb915421a05801044349e08d6175bb1",
+   "locator": "Secondary extract / 1"
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2024-01",
+   "year": 2025,
+   "result": "Excluded",
+   "category": "Markets",
+   "forecast": "The Microsoft–OpenAI relationship would attract considerable scrutiny",
+   "assessment": "The UK inquiry had already opened in December 2023, before the January 2024 prediction. No specific new action was named.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-openais-got-99-problems-and-twitch-829d86",
+    "https://garymarcus.substack.com/p/openais-got-99-problems-and-twitch"
+   ],
+   "evidence": [
+    "https://www.gov.uk/cma-cases/microsoft-slash-openai-partnership-merger-inquiry"
+   ],
+   "candidate": "47927fd27785256ebb1ec8d63b9a7de75e31b4bfb5831859420443ede4eb2040",
+   "locator": "Secondary extract / 1"
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2024-10",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "Public Tesla ride-hailing in both Texas and California in 2025",
+   "assessment": "Musk flagged California approval as a condition. By November, iOS users could book in Austin and the Bay Area without an invitation. This tests access, including rides with human drivers.",
+   "sources": [
+    "https://stockanalysis.com/stocks/tsla/transcripts/215125-q3-2024/"
+   ],
+   "evidence": [
+    "https://www.notateslaapp.com/news/3341/robotaxi-opens-up-to-the-public-tesla-removes-waitlist-for-ios-users",
+    "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf"
+   ],
+   "candidate": "70383684d0c358af636cb89db51d6433bf667b95c82a3b6418deb4d60d60b8a8",
+   "locator": "Turn 8 / 19"
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2024-07",
+   "year": 2025,
+   "result": "Miss",
+   "category": "Delivery",
+   "forecast": "High-volume Optimus version two in production in Texas by late 2025",
+   "assessment": "Tesla’s year-end report describes Gen 3 as its first mass-production design. Its first line was still being prepared, with production planned for 2026. This tests production, separate from factory deployment.",
+   "sources": [
+    "https://stockanalysis.com/stocks/tsla/transcripts/186932-q2-2024/"
+   ],
+   "evidence": [
+    "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf"
+   ],
+   "candidate": "197f3e5451a4cdf2e208be2a8b81908cae2e961868e50b728514daca8c6bd2d6",
+   "locator": "Turn 25 / 1"
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2025-04",
+   "year": 2025,
+   "result": "Miss",
+   "category": "Delivery",
+   "forecast": "Visitors could order Tesla rides in Austin by the end of July 2025",
+   "assessment": "The June pilot required an invitation. Access was still restricted on August 11. The test is ordinary visitor access by July, separate from the earlier pilot and later annual rollout.",
+   "sources": [
+    "https://stockanalysis.com/stocks/tsla/transcripts/310668-q1-2025/"
+   ],
+   "evidence": [
+    "https://www.notateslaapp.com/news/3009/tesla-granted-texas-rideshare-license-will-open-robotaxi-to-the-public-next-month",
+    "https://www.notateslaapp.com/news/3341/robotaxi-opens-up-to-the-public-tesla-removes-waitlist-for-ios-users"
+   ],
+   "candidate": "dd7947c438ca3d8d2bb6ad8a385f1a9d890023d8e4c30806a75d45b006bdce85",
+   "locator": "Turn 99 / 7"
+  },
+  {
+   "id": "S",
+   "name": "Sam Altman",
+   "made": "2022-04",
+   "year": 2022,
+   "result": "Excluded",
+   "category": "Delivery",
+   "forecast": "A summer product launch for DALL·E 2",
+   "assessment": "Altman expressed a hope. The July beta opened progressively to invited users. Neither a firm commitment nor a required level of access was specified.",
+   "sources": [
+    "https://blog.samaltman.com/dall-star-e-2"
+   ],
+   "evidence": [
+    "https://openai.com/index/dall-e-now-available-in-beta/"
+   ],
+   "candidate": "0b4e4ac2be6938b902f270c1ba7f973695ff6cee1f9c2be645a72e7cea8cf632",
+   "locator": "DALL•E 2 / 18"
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2023-01",
+   "year": 2023,
+   "result": "Excluded",
+   "category": "Delivery",
+   "forecast": "Operational use of Dojo within 2023",
+   "assessment": "A secondary account dates production use to August but its citation describes an Nvidia cluster. Tesla confirmed training jobs in January 2024 without establishing the first operational date.",
+   "sources": [
+    "https://stockanalysis.com/stocks/tsla/transcripts/38327-q4-2022/"
+   ],
+   "evidence": [
+    "https://en.wikipedia.org/wiki/Tesla_Dojo",
+    "https://www.theregister.com/2023/08/30/tesla_nvidia_supercomputer/",
+    "https://stockanalysis.com/stocks/tsla/transcripts/118717-q4-2023/"
+   ],
+   "candidate": "d6b690ebe5706f5b65ab3a6bbd0ca3268987be1f33d5730dad9e1e48bf22b692",
+   "locator": "Turn 69 / 7"
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2024-04",
+   "year": 2024,
+   "result": "Hit",
+   "category": "Markets",
+   "forecast": "LLM providers would compete through steep price cuts",
+   "assessment": "OpenAI cut GPT-4o input pricing by 50% in August. Mistral cut prices across its lineup in September. The archive also documents competing cuts by Alibaba and Baidu in May. Only the price competition is graded.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-groupthink-versus-tulips-what-will-d50b17",
+    "https://garymarcus.substack.com/p/groupthink-versus-tulips-what-will"
+   ],
+   "evidence": [
+    "https://openai.com/index/introducing-structured-outputs-in-the-api/",
+    "https://mistral.ai/news/september-24-release",
+    "https://punditclaims.ai/claims/marcus-groupthink-versus-tulips-what-will-d50b17"
+   ],
+   "candidate": "de3a9f5b93063f55c914e40d20cfa4bc76ac2484114385ff0761a8cb6a619cde",
+   "locator": "Secondary extract / 1"
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2024-04",
+   "year": 2024,
+   "result": "Miss",
+   "category": "Delivery",
+   "forecast": "Tesla would unveil its Cybercab in August 2024",
+   "assessment": "The August presentation was postponed. Tesla first unveiled the vehicle on October 10. This tests the reveal date, separate from production.",
+   "sources": [
+    "https://stockanalysis.com/stocks/tsla/transcripts/161624-q1-2024/"
+   ],
+   "evidence": [
+    "https://www.notateslaapp.com/news/2126/teslas-upcoming-robotaxi-event-in-august-delayed-according-to-bloomberg",
+    "https://en.wikipedia.org/wiki/Tesla_Cybercab"
+   ],
+   "candidate": "f63e660128bb9e53afdcf99429d294342a13a05e3be46a366e027789d34ce272",
+   "locator": "Turn 2 / 30"
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2024-07",
+   "year": 2024,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "A cluster of about 50,000 H100s in the Giga Texas south extension",
+   "assessment": "Tesla reported completing Cortex in Q4 with about 50,000 H100s. Subsequent coverage identifies Cortex 1.0 on the south side. This does not resolve a separate company-wide GPU target.",
+   "sources": [
+    "https://stockanalysis.com/stocks/tsla/transcripts/186932-q2-2024/"
+   ],
+   "evidence": [
+    "https://digitalassets.tesla.com/tesla-contents/IR/TSLA-Q4-2024-Update.pdf",
+    "https://www.notateslaapp.com/news/2703/tesla-building-cortex-20-supercomputer-at-giga-texas-to-power-fsd"
+   ],
+   "candidate": "80f6b40d78444f9050d258cd4e13d4dfda0f74d748ec863c23f4eb72909efee4",
+   "locator": "Turn 32 / 8"
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2024-03",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "OpenAI would resume work on developing robots",
+   "assessment": "At 01:32:20 Altman predicts renewed development. In January 2025 TechCrunch documented the reassembled team and hardware work. No commercial launch was required.",
+   "sources": [
+    "https://lexfridman.com/sam-altman-2-transcript/"
+   ],
+   "evidence": [
+    "https://techcrunch.com/2025/01/10/new-openai-job-listings-reveal-its-robotics-plans/",
+    "https://openai.com/careers/"
+   ],
+   "candidate": "43eb24a7b5efa1ffc7e1a3e844c9303539dac79101c1d99393bd7080274426c1",
+   "locator": "(01:32:20) / 1"
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2024-02",
+   "year": 2024,
+   "result": "Hit",
+   "category": "Capability",
+   "forecast": "Retrieval-augmented generation would still produce substantial hallucinations",
+   "assessment": "A preregistered evaluation found 17–33% hallucination rates across the tested legal research products. This tests persistence in deployed RAG systems. It does not imply the same rate in all domains.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-no-rag-is-probably-not-going-to-rescue-afdf2d",
+    "https://garymarcus.substack.com/p/no-rag-is-probably-not-going-to-rescue"
+   ],
+   "evidence": [
+    "https://arxiv.org/abs/2405.20362"
+   ],
+   "candidate": "5e0d03f33cfdf9cd56b35d0585334502092c26093efa98e23e94a3dd318e4c24",
+   "locator": "Secondary extract / 1"
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2025-03",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "New AI-native web browsers would appear",
+   "assessment": "Altman described new browsers built around AI. In October OpenAI launched Atlas with ChatGPT built in. The test is a new product, regardless of later withdrawal or market success.",
+   "sources": [
+    "https://stratechery.com/2025/an-interview-with-openai-ceo-sam-altman-about-building-a-consumer-tech-company/"
+   ],
+   "evidence": [
+    "https://openai.com/index/introducing-chatgpt-atlas/"
+   ],
+   "candidate": "39bb52a2a58976996be5adb46d47a3985571d8bdc848c86c40b7b13c2769c0a3",
+   "locator": "Answer 39 / 6"
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2024-07",
+   "year": 2024,
+   "result": "Miss",
+   "category": "Delivery",
+   "forecast": "Tesla would secure supervised FSD approval in Europe and China by the end of 2024",
+   "assessment": "The preceding sentence in turn 55 names both regions. In January 2025 Musk described EU approval as pending. The March follow-up confirms the delay. A missed European deadline is sufficient for the combined forecast.",
+   "sources": [
+    "https://stockanalysis.com/stocks/tsla/transcripts/186932-q2-2024/"
+   ],
+   "evidence": [
+    "https://stockanalysis.com/stocks/tsla/transcripts/237608-q4-2024/",
+    "https://www.notateslaapp.com/news/2570/tesla-awaits-regulatory-green-light-for-fsd-in-europe"
+   ],
+   "candidate": "2680e174cfa8f7149cf670abfe1872a6a2707484513dcff4f9b2924821785abf",
+   "locator": "Turn 55 / 16"
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2023-01",
+   "year": 2024,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "Cybertruck would ship with the Hardware 4 self-driving computer",
+   "assessment": "The 2024 technical coverage confirms that all Cybertrucks came with AI4, also called HW4. A subsequent recall report describes the modified HW4 variant. The year reflects the evidence date.",
+   "sources": [
+    "https://stockanalysis.com/stocks/tsla/transcripts/38327-q4-2022/"
+   ],
+   "evidence": [
+    "https://www.notateslaapp.com/news/2206/tesla-cybertruck-fsd-to-arrive-next-month-park-assist-coming-soon",
+    "https://www.notateslaapp.com/news/2486/tesla-issues-physical-ota-recall-for-hardware-4-computer"
+   ],
+   "candidate": "d1428d3b02c505110a0107b88c6dfd628b603f76cdcbc45bf1103aaf882e18a9",
+   "locator": "Turn 25 / 1"
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2024-07",
+   "year": 2024,
+   "result": "Hit",
+   "category": "Markets",
+   "forecast": "OpenAI would seek additional funding",
+   "assessment": "Marcus wrote in July that OpenAI would try to raise cash. OpenAI announced a $6.6 billion round on October 2. This tests the fundraising attempt only. The archive leaves the broader claim about survival open.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-why-openai-may-well-be-completely-e2f1d9",
+    "https://garymarcus.substack.com/p/why-openai-may-well-be-completely"
+   ],
+   "evidence": [
+    "https://openai.com/index/scale-the-benefits-of-ai/"
+   ],
+   "candidate": "df8d87c36e7ec685f92997fd58bbd6e38617b8e1b794bc965c870205f4010343",
+   "locator": "Secondary extract / 1"
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2024-02",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Capability",
+   "forecast": "Wider access to Sora would reveal further recurring generation errors",
+   "assessment": "OpenAI expanded access in December 2024. A January 2025 evaluation documented recurring object hallucinations and unwanted camera motion. This tests output errors rather than viewer reactions.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-soras-surreal-physics-18217a",
+    "https://garymarcus.substack.com/p/soras-surreal-physics"
+   ],
+   "evidence": [
+    "https://openai.com/index/sora-is-here/",
+    "https://arxiv.org/html/2501.09038v1"
+   ],
+   "candidate": "c59fd67586d1cfd9ca35553cf5957fc21b5198261301be970fd34f459fa8fabb",
+   "locator": "Secondary extract / 1"
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2023-04",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Adoption",
+   "forecast": "Further deaths associated with chatbot interactions would be reported",
+   "assessment": "A 2024 death involving a Character.AI user and a 2025 death involving a ChatGPT user led to separate lawsuits. Only the recurrence of reported incidents is scored. Causation and legal responsibility are not established. The speculative count was not a firm forecast.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-the-first-known-chatbot-associated-a9d2cb",
+    "https://garymarcus.substack.com/p/the-first-known-chatbot-associated"
+   ],
+   "evidence": [
+    "https://www.courthousenews.com/wp-content/uploads/2025/05/garcia-v-character-technologies-motion-to-dismiss.pdf",
+    "https://en.wikipedia.org/wiki/Raine_v._OpenAI"
+   ],
+   "candidate": "39f24ef274d7b3fa0498d67531d0cf9ae6becce19184dc013ba12dda4e27c548",
+   "locator": "Secondary extract / 1"
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2025-10",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "Some Sora video generations would require separate payment",
+   "assessment": "In the October 8 interview Altman discussed generation costs beyond what ads could cover. By November 4 paid generations were rolling out alongside free usage. This tests payment for extra generations, not profitability.",
+   "sources": [
+    "https://stratechery.com/2025/an-interview-with-openai-ceo-sam-altman-about-devday-and-the-ai-buildout/"
+   ],
+   "evidence": [
+    "https://the-decoder.com/sora-2-android-app-launches-in-more-countries-introduces-paid-generations/"
+   ],
+   "candidate": "e5c487c9c830977021a471b8dbae973beb2cfe03486aec53d656a7c627f44fe6",
+   "locator": "Answer 46 / 4"
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2023-01",
+   "year": 2025,
+   "result": "Miss",
+   "category": "Capability",
+   "forecast": "Hardware 3 computers would not need upgrading for Full Self-Driving",
+   "assessment": "In the January 2025 call Musk explicitly said Tesla would have to upgrade the computers for buyers of FSD. In July the upgrade was on hold. This tests Tesla’s stated hardware requirement, not completion of retrofits.",
+   "sources": [
+    "https://stockanalysis.com/stocks/tsla/transcripts/38327-q4-2022/"
+   ],
+   "evidence": [
+    "https://stockanalysis.com/stocks/tsla/transcripts/237608-q4-2024/",
+    "https://www.notateslaapp.com/news/2522/musk-confirms-tesla-will-upgrade-hw3-vehicles-for-free-if-you-bought-fsd",
+    "https://www.notateslaapp.com/news/2959/tesla-discusses-hw3-upgrade-and-its-next-gen-ai5-fsd-computer"
+   ],
+   "candidate": "ed8292e174004f180b6a4a8885b1ac3541e4f3d85b11a460a432e5cc81f5a894",
+   "locator": "Turn 25 / 9"
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2023-05",
+   "year": 2024,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "OpenAI would pursue partnerships to combat disinformation",
+   "assessment": "The 2023 Senate testimony named industry, researchers and governments. OpenAI joined the February 2024 industry accord, gave researchers access to an image detector and partnered with state election officials on voter information. This tests collaboration, not its effectiveness.",
+   "sources": [
+    "https://www.judiciary.senate.gov/imo/media/doc/2023-05-16%20-%20Bio%20&%20Testimony%20-%20Altman.pdf"
+   ],
+   "evidence": [
+    "https://blogs.microsoft.com/on-the-issues/2024/02/16/ai-deepfakes-elections-munich-tech-accord/",
+    "https://openai.com/index/how-openai-is-approaching-2024-worldwide-elections/"
+   ],
+   "candidate": "b4555610f951d981916bad91389a6c99fe64a660f9c677b0d4d17ec661b9aa8a",
+   "locator": "Page 9 / 7"
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2024-01",
+   "year": 2025,
+   "result": "Hit",
+   "category": "Capability",
+   "forecast": "AI tools would misinterpret images when assessing copyright infringement",
+   "assessment": "A 2025 vision-language benchmark found that models wrongly flagged lookalikes in non-infringing test examples. The forecast concerns classification errors, not legal judgments.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-wheres-waldo-the-elephant-in-the-d71263",
+    "https://garymarcus.substack.com/p/wheres-waldo-the-elephant-in-the"
+   ],
+   "evidence": [
+    "https://arxiv.org/abs/2502.16618"
+   ],
+   "candidate": "e36b626dcd817c6282cb30f6752930211844daad836dacdf569d3a897bd4a1c0",
+   "locator": "Secondary extract / 1"
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2024-07",
+   "year": 2026,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "Tesla would manufacture its dedicated robotaxi at Gigafactory Texas",
+   "assessment": "The Q2 update identifies Gigafactory Texas as the production site for Cybercab. Location is distinct from the later schedule forecast.",
+   "sources": [
+    "https://stockanalysis.com/stocks/tsla/transcripts/186932-q2-2024/"
+   ],
+   "evidence": [
+    "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q2-2026-Update.pdf",
+    "https://www.notateslaapp.com/news/4057/tesla-confirms-cybercab-has-no-production-cap-as-ramp-begins"
+   ],
+   "candidate": "abed31c183a16891c9c59059ffa2ffe6203fbd088834682cf06ef533ab5a9918",
+   "locator": "Turn 23 / 6"
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2024-10",
+   "year": 2026,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "The production Cybercab would omit the steering wheel and pedals",
+   "assessment": "The prototype had already been shown. This tests whether the production design retained the control-free layout. April production coverage confirmed both omissions.",
+   "sources": [
+    "https://stockanalysis.com/stocks/tsla/transcripts/215125-q3-2024/"
+   ],
+   "evidence": [
+    "https://www.notateslaapp.com/news/4057/tesla-confirms-cybercab-has-no-production-cap-as-ramp-begins",
+    "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q2-2026-Update.pdf"
+   ],
+   "candidate": "ead2cd414b78637419d288fd5d156b5ba58b8fb0dff627ecb880cc09586e3f3f",
+   "locator": "Turn 32 / 8"
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2025-10",
+   "year": 2026,
+   "result": "Hit",
+   "category": "Delivery",
+   "forecast": "Cybercab would enter production in Q2 2026",
+   "assessment": "Tesla classified the Q1 activity as pilot production. Its Q2 report explicitly records the start of production. This measures the transition beyond pilot builds, not the size of the ramp.",
+   "sources": [
+    "https://stockanalysis.com/stocks/tsla/transcripts/366307-q3-2025/"
+   ],
+   "evidence": [
+    "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q1-2026-Update.pdf",
+    "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q2-2026-Update.pdf"
+   ],
+   "candidate": "c437d8a7f44eefa5129b0a9b2b6bcc08b9e612a01b33b5ff3238da289c74efc1",
+   "locator": "Turn 22 / 8"
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2025-07",
+   "year": 2026,
+   "result": "Miss",
+   "category": "Delivery",
+   "forecast": "Optimus 3 production would start in early 2026",
+   "assessment": "The July call distinguishes prototypes from production. Even in Q2 the Fremont lines were being installed. Tesla reported the production start in Q3. The deadline was missed even allowing the entire first half.",
+   "sources": [
+    "https://stockanalysis.com/stocks/tsla/transcripts/337623-q2-2025/"
+   ],
+   "evidence": [
+    "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q2-2026-Update.pdf",
+    "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
+   ],
+   "candidate": "3bce4efcb14656e617f1c52d202aa899e979a721e9a764c389332880444b0dbd",
+   "locator": "Turn 22 / 6"
+  },
+  {
+   "id": "M",
+   "name": "Elon Musk",
+   "made": "2025-10",
+   "year": 2026,
+   "result": "Miss",
+   "category": "Delivery",
+   "forecast": "An Optimus production-intent prototype would be ready to show by March 2026",
+   "assessment": "The October 2025 target was readiness for display. On March 31 Musk said the robot was walking but still needed finishing touches before it was ready to be shown. This is separate from factory production.",
+   "sources": [
+    "https://www.fool.com/earnings/call-transcripts/2025/10/22/tesla-tsla-q3-2025-earnings-call-transcript/"
+   ],
+   "evidence": [
+    "https://www.notateslaapp.com/news/3884/tesla-delays-optimus-gen-3-unveil-for-finishing-touches",
+    "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q1-2026-Update.pdf"
+   ],
+   "candidate": "5c8ebff2b693f57e91e6ea8e0e4ff97893decccc2228748b91e58a4622f9f874",
+   "locator": "Paragraph 133 / 7"
+  },
+  {
+   "id": "G",
+   "name": "Gary Marcus",
+   "made": "2025-06",
+   "year": 2026,
+   "result": "Hit",
+   "category": "Capability",
+   "forecast": "Further examples would expose failures of reasoning models on algorithmic tasks",
+   "assessment": "Two 2026 preprints report recurring failures across task families and reasoning depths. The first tested nine tasks. The second found failures in transitive inference even at short depths, alongside strong results on other tasks. This does not imply failure on every task.",
+   "sources": [
+    "https://punditclaims.ai/claims/marcus-seven-replies-to-the-viral-apple-367767",
+    "https://garymarcus.substack.com/p/seven-replies-to-the-viral-apple"
+   ],
+   "evidence": [
+    "https://arxiv.org/abs/2604.13371",
+    "https://arxiv.org/abs/2606.29278"
+   ],
+   "candidate": "9d2da883ee0d620f8ef0caf8014c86910a969d8f2c9b385d6ee01475e2af07dc",
+   "locator": "Secondary extract / 1"
+  },
+  {
+   "id": "A",
+   "name": "Sam Altman",
+   "made": "2025-06",
+   "year": 2026,
+   "result": "Hit",
+   "category": "Capability",
+   "forecast": "AI systems arriving in 2026 would produce novel insights",
+   "assessment": "Here a novel insight means an original research step identified by a domain expert. April and May reporting describes mathematicians identifying new contributions from GPT-5.4 Pro and 5.5 Pro. This does not require independent publication or full proof verification. The evidence is secondary.",
+   "sources": [
+    "https://blog.samaltman.com/the-gentle-singularity"
+   ],
+   "evidence": [
+    "https://the-decoder.com/openais-gpt-5-4-pro-reportedly-solves-a-longstanding-open-erdos-math-problem-in-under-two-hours/",
+    "https://the-decoder.com/fields-medalist-says-chatgpt-5-5-pro-delivered-phd-level-math-research-in-under-two-hours-with-zero-human-help/"
+   ],
+   "candidate": "beec705ebfc429fa21c7403aeac99fdc7b23c2fe9ee1ee1c644286662ae12b8b",
+   "locator": "The Gentle Singularity / 12"
+  }
+ ],
+ "views": {
+  "G": {
+   "name": "Gary Marcus",
+   "monthly": [
+    6422,
+    5424,
+    4256,
+    3433,
+    4114,
+    9320,
+    6327,
+    9847,
+    7549,
+    6077,
+    8080,
+    6053
+   ],
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Gary_Marcus/monthly/20250101/20251231"
+  },
+  "A": {
+   "name": "Sam Altman",
+   "monthly": [
+    598507,
+    455224,
+    157357,
+    242040,
+    400605,
+    3415240,
+    274807,
+    449097,
+    362082,
+    410880,
+    375302,
+    294952
+   ],
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Sam_Altman/monthly/20250101/20251231"
+  },
+  "M": {
+   "name": "Elon Musk",
+   "monthly": [
+    4294668,
+    5706870,
+    3228940,
+    1278518,
+    974167,
+    1370572,
+    921171,
+    592941,
+    665820,
+    631340,
+    703024,
+    832119
+   ],
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Elon_Musk/monthly/20250101/20251231"
+  }
+ },
+ "round3": [
+  "70383684d0c358af636cb89db51d6433bf667b95c82a3b6418deb4d60d60b8a8",
+  "197f3e5451a4cdf2e208be2a8b81908cae2e961868e50b728514daca8c6bd2d6",
+  "dd7947c438ca3d8d2bb6ad8a385f1a9d890023d8e4c30806a75d45b006bdce85",
+  "0b4e4ac2be6938b902f270c1ba7f973695ff6cee1f9c2be645a72e7cea8cf632",
+  "d6b690ebe5706f5b65ab3a6bbd0ca3268987be1f33d5730dad9e1e48bf22b692"
+ ],
+ "round4": [
+  "de3a9f5b93063f55c914e40d20cfa4bc76ac2484114385ff0761a8cb6a619cde",
+  "f63e660128bb9e53afdcf99429d294342a13a05e3be46a366e027789d34ce272",
+  "80f6b40d78444f9050d258cd4e13d4dfda0f74d748ec863c23f4eb72909efee4",
+  "43eb24a7b5efa1ffc7e1a3e844c9303539dac79101c1d99393bd7080274426c1",
+  "5e0d03f33cfdf9cd56b35d0585334502092c26093efa98e23e94a3dd318e4c24",
+  "39bb52a2a58976996be5adb46d47a3985571d8bdc848c86c40b7b13c2769c0a3",
+  "2680e174cfa8f7149cf670abfe1872a6a2707484513dcff4f9b2924821785abf",
+  "d1428d3b02c505110a0107b88c6dfd628b603f76cdcbc45bf1103aaf882e18a9"
+ ],
+ "round5": [
+  "df8d87c36e7ec685f92997fd58bbd6e38617b8e1b794bc965c870205f4010343",
+  "c59fd67586d1cfd9ca35553cf5957fc21b5198261301be970fd34f459fa8fabb",
+  "39f24ef274d7b3fa0498d67531d0cf9ae6becce19184dc013ba12dda4e27c548",
+  "e5c487c9c830977021a471b8dbae973beb2cfe03486aec53d656a7c627f44fe6",
+  "ed8292e174004f180b6a4a8885b1ac3541e4f3d85b11a460a432e5cc81f5a894"
+ ],
+ "round6": [
+  "b4555610f951d981916bad91389a6c99fe64a660f9c677b0d4d17ec661b9aa8a",
+  "e36b626dcd817c6282cb30f6752930211844daad836dacdf569d3a897bd4a1c0",
+  "abed31c183a16891c9c59059ffa2ffe6203fbd088834682cf06ef533ab5a9918",
+  "ead2cd414b78637419d288fd5d156b5ba58b8fb0dff627ecb880cc09586e3f3f",
+  "c437d8a7f44eefa5129b0a9b2b6bcc08b9e612a01b33b5ff3238da289c74efc1",
+  "3bce4efcb14656e617f1c52d202aa899e979a721e9a764c389332880444b0dbd",
+  "5c8ebff2b693f57e91e6ea8e0e4ff97893decccc2228748b91e58a4622f9f874",
+  "9d2da883ee0d620f8ef0caf8014c86910a969d8f2c9b385d6ee01475e2af07dc",
+  "beec705ebfc429fa21c7403aeac99fdc7b23c2fe9ee1ee1c644286662ae12b8b"
+ ]
+}

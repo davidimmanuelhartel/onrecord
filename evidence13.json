@@ -1,0 +1,227 @@
+[
+  {
+    "case": "75",
+    "uid": "5e1ea0d10193cf56dcf5ed7fafaff63385b80b65410c7c23608d594d25ae54b7",
+    "speaker": "Sam Altman",
+    "date": "2025-09-23",
+    "deadline": "2025-12-31",
+    "forecast": "Discuss how OpenAI will finance its compute expansion in 2025",
+    "result": "Hit",
+    "category": "Delivery",
+    "assessment": "On November 6, TechCrunch reported Altman discussing expected revenue, equity sales and borrowing to pay for compute. The September promise was to discuss financing. No completed financing or secured funds are inferred. Separate from announcing infrastructure partners. The X post was checked through reporting.",
+    "rule": "Public disclosure by Altman or OpenAI explaining how the compute buildout is financed. Announcing partners alone does not qualify.",
+    "excerpt": "Later this year, we’ll talk about how we are financing it; given how increasing compute is the literal key to increasing revenue, we have some interesting new ideas.",
+    "source": "https://blog.samaltman.com/abundant-intelligence",
+    "original_link": "",
+    "evidence": [
+      "https://techcrunch.com/2025/11/06/sam-altman-says-openai-has-20b-arr-and-about-1-4-trillion-in-data-center-commitments/",
+      "https://x.com/sama/status/1986514377470845007"
+    ],
+    "qualified": false
+  },
+  {
+    "case": "501",
+    "uid": "5c014a0976b5cb0dcf8510dae712da5959a165fae4e7ab0339cf9a05c3e70814",
+    "speaker": "Gary Marcus",
+    "date": "2023-12-29",
+    "deadline": "2024-01-07",
+    "forecast": "Publish the generative AI copyright report the following week",
+    "result": "Hit",
+    "category": "Delivery",
+    "assessment": "The December 29 extract points to January 1–7. On January 6, 2024, Marcus and Reid Southen published their Midjourney and DALL-E 3 experiments in IEEE Spectrum, linking back to the same Substack post. Only publication timing is graded. The forecast wording comes from the archive.",
+    "rule": "Publication of the promised generative AI report in the next calendar week, January 1–7. Check the original article and report identity before grading.",
+    "excerpt": "“We will publish a full report next week, but it is already clear that what we are finding poses serious challenges for generative AI.”",
+    "source": "https://punditclaims.ai/claims/marcus-things-are-about-to-get-a-lot-worse-c357cc",
+    "original_link": "https://garymarcus.substack.com/p/things-are-about-to-get-a-lot-worse",
+    "evidence": [
+      "https://spectrum.ieee.org/midjourney-copyright"
+    ],
+    "qualified": false
+  },
+  {
+    "case": "743",
+    "uid": "308ef2c711c8eb102cb26445495a3dcdd0afe9675cceefa0affca048a4a52d3d",
+    "speaker": "Elon Musk",
+    "date": "2024-04-23",
+    "deadline": "2024-12-31",
+    "forecast": "Sign an FSD licensing agreement with another automaker in 2024",
+    "result": "Miss",
+    "category": "Markets",
+    "assessment": "Musk said “good chance” in the context of OEM licensing. Electrek explicitly reported in November 2025 that the 2024 deal never happened and in September 2026 that there were still no licensees. Talks alone do not count. This grades the event, not the probability.",
+    "rule": "At least one signed Tesla FSD licensing deal with another automaker by year end. Discussions or later integration do not qualify. Confirm the contract date.",
+    "excerpt": "I think we have a good chance we do sign a deal this year, maybe more than one.",
+    "source": "https://www.fool.com/earnings/call-transcripts/2024/04/23/tesla-tsla-q1-2024-earnings-call-transcript/",
+    "original_link": "",
+    "evidence": [
+      "https://electrek.co/2025/11/24/elon-musk-admits-automakers-dont-want-license-tesla-full-self-driving/",
+      "https://electrek.co/2026/09/18/xpeng-license-self-driving-tech-automakers-tesla-fsd/",
+      "https://stockanalysis.com/stocks/tsla/transcripts/237608-q4-2024/"
+    ],
+    "qualified": true
+  },
+  {
+    "case": "773",
+    "uid": "3ea882954d30ac148e82bce8d6761e4036615e5c9be234347088cabc2744321b",
+    "speaker": "Elon Musk",
+    "date": "2024-01-24",
+    "deadline": "2025-12-31",
+    "forecast": "Start shipping Optimus to external recipients in 2025",
+    "result": "Miss",
+    "category": "Delivery",
+    "assessment": "Musk said “good chance” and stressed uncertainty. Tesla dates its first production-quality robots to Q3 2026. In October 2026 Musk still put the start of outside deliveries in late 2027. Internal testing and demonstration appearances do not count as customer shipments. The later target is a separate forecast.",
+    "rule": "At least one Optimus unit shipped to an outside recipient in 2025. Verify the interpretation of shipping against the call.",
+    "excerpt": "I think we've got a good chance of shipping some number of Optimus units next year.",
+    "source": "https://stockanalysis.com/stocks/tsla/transcripts/118717-q4-2023/",
+    "original_link": "",
+    "evidence": [
+      "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+      "https://stockanalysis.com/stocks/tsla/transcripts/712902-q3-2026/",
+      "https://electrek.co/2026/10/22/tesla-optimus-delivery-late-2027-hands-ai-problems/"
+    ],
+    "qualified": true
+  },
+  {
+    "case": "909",
+    "uid": "fe410ff5c33f03257b929e7a697d5d96bce240970cb881d74f1ce457b2d50c55",
+    "speaker": "Elon Musk",
+    "date": "2024-10-23",
+    "deadline": "2025-12-31",
+    "forecast": "Obtain unsupervised FSD approval in both California and Texas in 2025",
+    "result": "Miss",
+    "category": "Adoption",
+    "assessment": "Both states were required. California still listed Tesla only for testing with a driver in December 2026. Reporting on the first driverless testing application confirms Tesla had not applied for more as of February 2026. California alone settles the joint claim. Supervised ride access is a separate outcome.",
+    "rule": "Regulatory clearance for unsupervised FSD in both California and Texas in 2025. Establish the legal requirements in each state. Supervised rides do not qualify.",
+    "excerpt": "But I think we will get approval next year in California and Texas.",
+    "source": "https://stockanalysis.com/stocks/tsla/transcripts/215125-q3-2024/",
+    "original_link": "",
+    "evidence": [
+      "https://www.dmv.ca.gov/portal/vehicle-industry-services/autonomous-vehicles/autonomous-vehicle-testing-permit-holders/",
+      "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/",
+      "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf"
+    ],
+    "qualified": false
+  },
+  {
+    "case": "1057",
+    "uid": "3ce2a18c2a8a405f899088477e4f2e108e28a3ff9021e24a3267e3da0d682b20",
+    "speaker": "Elon Musk",
+    "date": "2025-07-23",
+    "deadline": "2025-12-31",
+    "forecast": "Make autonomous factory delivery the default in Greater Austin and the Bay Area in 2025",
+    "result": "Miss",
+    "category": "Delivery",
+    "assessment": "A June delivery in Austin demonstrated a single trip. California Vehicle Code §38750 requires approval for non-test autonomous operation on public roads. Tesla lacked driverless deployment authority in the Bay Area through the deadline. The default service in both regions therefore failed the test, regardless of Texas rollout. This is distinct from the first demo.",
+    "rule": "Factory-to-customer self-delivery becomes the default in Greater Austin and the Bay Area by year end. A one-off demonstration does not count.",
+    "excerpt": "I think we'll end up delivering cars in the Greater Austin area and the Bay Area by default from the factory by the end of this year.",
+    "source": "https://stockanalysis.com/stocks/tsla/transcripts/337623-q2-2025/",
+    "original_link": "",
+    "evidence": [
+      "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=38750.&lawCode=VEH",
+      "https://www.dmv.ca.gov/portal/vehicle-industry-services/autonomous-vehicles/autonomous-vehicle-testing-permit-holders/",
+      "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/",
+      "https://techcrunch.com/2025/06/30/tesla-sends-driverless-model-y-from-factory-to-customer-to-promote-its-robotaxi-tech/"
+    ],
+    "qualified": false
+  },
+  {
+    "case": "712",
+    "uid": "99d4b0ffe0c1def793ddf78206e7567f4823d208b47a250fd7183384970f5d53",
+    "speaker": "Elon Musk",
+    "date": "2023-07-19",
+    "deadline": "2024-12-31",
+    "forecast": "Spend more than $1 billion on Dojo through 2024",
+    "result": "Open",
+    "category": "Markets",
+    "assessment": "The call and contemporary reporting establish the spending plan. The 2024 Form 10-K gives broader spending totals. No project-level figures found establish cumulative Dojo spending over the specified window. Later technical progress does not settle the amount.",
+    "rule": "More than USD 1B spent on Dojo from the July 2023 call through 2024. Require project-level spending, excluding general AI spending.",
+    "excerpt": "But I mean, I think we will be spending, you know, certainly north of a billion over the next year on -- through -- through the end of next year.",
+    "source": "https://www.fool.com/earnings/call-transcripts/2023/07/19/tesla-tsla-q2-2023-earnings-call-transcript/",
+    "original_link": "",
+    "evidence": [
+      "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm",
+      "https://www.notateslaapp.com/news/1814/teslas-dojo-project-faces-leadership-shakeup",
+      "https://www.notateslaapp.com/news/2910/teslas-dojo-2-supercomputer-chip-enters-mass-production"
+    ],
+    "qualified": false
+  },
+  {
+    "case": "886",
+    "uid": "185fb5eec27503e2b739f10e2c3c3ca166778b83d15d1e466d2000fe61fab9b9",
+    "speaker": "Elon Musk",
+    "date": "2024-10-23",
+    "deadline": "2024-12-31",
+    "forecast": "Improve FSD miles per intervention at least 1,000-fold in 2024",
+    "result": "Open",
+    "category": "Capability",
+    "assessment": "The call separately compares v13 and v12.5. That is not the full-year baseline. The independent September test and community data do not establish matched January and December measurements with identical intervention definitions, routes and hardware.",
+    "rule": "At least 1000-fold improvement in FSD miles per intervention over 2024. Require comparable start and end data under the same intervention definition.",
+    "excerpt": "And actually, looking at the year as a whole, the improvement in miles between interventions, we think will be at least three orders of magnitude.",
+    "source": "https://stockanalysis.com/stocks/tsla/transcripts/215125-q3-2024/",
+    "original_link": "",
+    "evidence": [
+      "https://electrek.co/2024/09/26/tesla-full-self-driving-third-party-testing-13-miles-between-interventions/",
+      "https://teslafsdtracker.com/",
+      "https://stockanalysis.com/stocks/tsla/transcripts/237608-q4-2024/"
+    ],
+    "qualified": false
+  },
+  {
+    "case": "1053",
+    "uid": "e3e4ba041522236f8ac002ce38703409ca51b706077bc4db28afb6564da6fa38",
+    "speaker": "Elon Musk",
+    "date": "2025-07-23",
+    "deadline": "2025-12-31",
+    "forecast": "Build a working Optimus 3 prototype by the end of 2025",
+    "result": "Open",
+    "category": "Delivery",
+    "assessment": "Tesla identified the November display as version 2.5. Its Q4 update describes work on the Gen 3 design. A working robot was reported in March 2026. The public reveal and production start have separate tests. Neither dates the first internal prototype.",
+    "rule": "At least one working Optimus 3 prototype by year end. Separate from production start or readiness for public display.",
+    "excerpt": "There'll probably be prototypes of Optimus 3 into this year and then scale production next year.",
+    "source": "https://stockanalysis.com/stocks/tsla/transcripts/337623-q2-2025/",
+    "original_link": "",
+    "evidence": [
+      "https://stockanalysis.com/stocks/tsla/transcripts/387851-agm-2025/",
+      "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf",
+      "https://www.notateslaapp.com/news/3884/tesla-delays-optimus-gen-3-unveil-for-finishing-touches"
+    ],
+    "qualified": false
+  },
+  {
+    "case": "325",
+    "uid": "4b3f7dbe34082a5f69198fea62d07139547812678439a3c8ef6ab03755c7826d",
+    "speaker": "Gary Marcus",
+    "date": "2025-07-15",
+    "deadline": "2029-12-31",
+    "forecast": "Fewer than one billion Musk robots delivered by decade end",
+    "result": "Not due",
+    "category": "Delivery",
+    "assessment": "The archive attributes a near-zero probability to one billion robots. December 2029 is the editorial cutoff. Confirm the original wording, scope and cumulative shipments before grading.",
+    "rule": "Marcus expects fewer than one billion Musk robots delivered by decade end. Confirm the original forecast, unit scope and cumulative shipments.",
+    "excerpt": "“The chance Elon will get his billion robots out this decade is near zero. Not that much higher next decade.”",
+    "source": "https://punditclaims.ai/claims/marcus-why-my-pdoom-has-risen-dramatically-6a0e1a",
+    "original_link": "https://garymarcus.substack.com/p/why-my-pdoom-has-risen-dramatically",
+    "evidence": [
+      "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
+    ],
+    "qualified": false
+  },
+  {
+    "case": "1027",
+    "uid": "a1d7e4642e4adec3ad4ed9d765b0eb1e83ee32ad57b1eeb9afb2322246d20ffe",
+    "speaker": "Elon Musk",
+    "date": "2025-04-22",
+    "deadline": "2030-12-31",
+    "forecast": "Produce one million Optimus units per year by 2030",
+    "result": "Not due",
+    "category": "Delivery",
+    "assessment": "The Q1 2025 call gives an annual production target. Track actual annual production separately from announced capacity. The current production milestone does not resolve 2030.",
+    "rule": "Annual Optimus production reaches one million units by 2030. Verify annual output separately from extrapolated capacity.",
+    "excerpt": "By 2030, I feel confident in predicting a million Optimus units per year.",
+    "source": "https://stockanalysis.com/stocks/tsla/transcripts/310668-q1-2025/",
+    "original_link": "",
+    "evidence": [
+      "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
+    ],
+    "qualified": false
+  }
+]

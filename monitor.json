@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-28",
+  "counts": {
+    "A": 60,
+    "G": 58
+  },
+  "sources": 68,
+  "failed": [
+    "https://garymarcus.substack.com/feed",
+    "https://singjupost.com/why-toddlers-are-smarter-than-computers-gary-marcus-at-tedxcern-transcript/"
+  ]
+}

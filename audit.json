@@ -1,0 +1,52 @@
+{
+ "original": {
+  "total": 3791,
+  "similar": 80,
+  "compared": 1600,
+  "decisions": {
+   "no_verified_outcome": 3742,
+   "new_review": 19,
+   "pilot_overlap": 21,
+   "repeat": 6,
+   "fact_only": 3
+  },
+  "verdicts": {
+   "Hit": 16,
+   "Excluded": 3
+  }
+ },
+ "expanded": {
+  "total": 4078,
+  "similar": 576,
+  "compared": 1777,
+  "decisions": {
+   "no_verified_outcome": 4001,
+   "new_review": 27,
+   "repeat": 41,
+   "fact_only": 1,
+   "pilot_overlap": 8
+  },
+  "verdicts": {
+   "Hit": 14,
+   "Excluded": 2,
+   "Miss": 11
+  }
+ },
+ "all": {
+  "total": 7869,
+  "similar": 656,
+  "compared": 3377,
+  "decisions": {
+   "no_verified_outcome": 7743,
+   "new_review": 46,
+   "pilot_overlap": 29,
+   "repeat": 47,
+   "fact_only": 4
+  },
+  "verdicts": {
+   "Hit": 30,
+   "Excluded": 5,
+   "Miss": 11
+  }
+ }
+}
