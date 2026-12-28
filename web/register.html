@@ -1,0 +1,88 @@
+<main id="registry" hidden>
+  <label>AI / FORECAST DATABASE</label>
+  <h1>What comes due next?</h1>
+  <p>
+    Snapshot · 29 December 2026 &nbsp; / &nbsp; Outcomes in the ranking through
+    September 2026
+  </p>
+  <div class="metrics">
+    <button onclick="setView(0)"><strong>17</strong>Scheduled</button>
+    <button onclick="setView(1)"><strong>18</strong>Needs protocol</button>
+    <button onclick="setView(3)"><strong>4</strong>Latest intake</button>
+    <button onclick="setView(2)">
+      <strong>1,154</strong>Earlier screening
+    </button>
+  </div>
+  <section class="pad">
+    <div class="flex">
+      <input
+        type="search"
+        id="regSearch"
+        placeholder="Search forecasts"
+        aria-label="Search forecasts"
+      />
+      <select id="regPerson" aria-label="Speaker">
+        <option value="">All speakers</option>
+        <option>Elon Musk</option>
+        <option>Gary Marcus</option>
+        <option>Sam Altman</option>
+        <option>Ray Kurzweil</option>
+        <option>Mitchell Kapor</option>
+        <option>Rodney Brooks</option>
+        <option>Mark Zuckerberg</option>
+      </select>
+      <select id="regYear" aria-label="Deadline year">
+        <option value="">All deadlines</option>
+        <option>2026</option>
+        <option>2027</option>
+        <option>2028</option>
+        <option>2029</option>
+        <option>2030</option>
+        <option>2031</option>
+        <option>2032</option>
+        <option>2035</option>
+        <option>2036</option>
+      </select>
+      <button class="pill" onclick="setView(4)">All records</button
+      ><button class="pill" onclick="setView(viewMode)">Reset</button
+      ><button class="pill" onclick="exportView()">Export CSV ↓</button>
+    </div>
+    <p class="caption" id="regHint"></p>
+    <div class="flex">
+      <b id="regCount" aria-live="polite"></b
+      ><select hidden id="regFlag" aria-label="Screening status"></select>
+    </div>
+    <div id="registerList"></div>
+    <div class="flex" id="regPaging">
+      <button
+        class="pill"
+        id="prevReg"
+        onclick="
+          regPage--;
+          renderReg();
+        "
+      >
+        ← Previous</button
+      ><span id="regPages"></span
+      ><button
+        class="pill"
+        id="nextReg"
+        onclick="
+          regPage++;
+          renderReg();
+        "
+      >
+        Next →
+      </button>
+    </div>
+  </section>
+  <p>
+    One vote per resolved outcome. Pending records have no effect on rank. A
+    deadline is the end of the prediction window. Review opens the following day
+    and stays pending until evidence is sufficient. Tests are editorial
+    interpretations, not the speakers’ own rules.
+  </p>
+  <button class="pill" onclick="location.hash = 'history'">
+    View scored history and exclusions ↗
+  </button>
+</main>

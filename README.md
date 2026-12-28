@@ -1,23 +1,58 @@
 # OnRecord
 
-Explore AI forecasts by Gary Marcus, Sam Altman and Elon Musk. Open index.html locally or run `python3 build.py` from this directory to rebuild the dashboard and SQLite register from the included research snapshots. The build uses the Python standard library. The hosted submission service and upstream collection pipeline are outside this snapshot.
+OnRecord compares public AI forecasts and keeps factual claims, plans and promises separate. Each resolved forecast counts once. The sample is selective and small for some speakers.
 
-## Reading the results
+## Run locally
 
-Every resolved call has equal weight. The score is hits divided by hits plus misses. Scope, evidence coverage and sample sizes vary. This is a selected historical sample and cannot establish general trustworthiness.
+Use Python 3.10+ and the standard library. The build works offline.
 
-The latest stage adds a single directional miss for Marcus. Case 506 in source-review.csv is documented by a public quote receipt. Direct access to the original blog was blocked. The reported tender agreement is the decision point. A probability cannot be falsified by one outcome. Select the preceding review stage to omit this call. The verifiability analysis is a separate earlier snapshot.
+```sh
+python3 build.py
+```
 
-## Audit and development
+Open `dist/index.html` directly. This self-contained file includes third-party research excerpts. Keep the deployment access controlled. Serve only `dist/`. The standalone submission form exports JSON locally.
 
-Edit dashboard.html, register.html and register.js before rebuilding. decisions14.py imports the reviewed CSV. fetch14.py is an optional network-dependent recheck using curl, with editorial decisions recorded in code. Normalized offsets are zero-based in the cleaned lowercase ASCII alphanumeric text. They identify the first match. Repeated matches may need manual disambiguation.
+## Project map
 
-The four *check.cjs scripts use Node, Playwright and Chromium at /usr/bin/chromium. Run each with Node after building.
+| Path | Responsibility |
+| --- | --- |
+| `data/` | Versioned research inputs, source metadata, decisions and protocols |
+| `onrecord/pipeline.py` | Load inputs, calculate historical statistics, apply later reviews and produce outputs |
+| `onrecord/registry.py` | Combine upcoming forecasts with the original screening queue |
+| `onrecord/population.py` | Analyze selection, timing and verifiability in the original sample |
+| `onrecord/reviews.py` | Assign historical review rounds and select resolved forecasts |
+| `onrecord/database.py` | Write SQLite in one transaction and enforce protocol versions |
+| `onrecord/render.py` | Assemble templates, styles, data and scripts into one file |
+| `web/` | Page templates and CSS. Feature scripts live in `web/js/` |
+| `research/` | Optional network-dependent source checks, separate from the build |
+| `tests/` | Python data checks and browser tests at 375 and 1280 pixels |
 
-Keep this repository private pending a rights and privacy review. It includes third-party excerpts and research queues. No redistribution license is granted for those materials. Do not serve the repository root publicly.
+The browser scripts share one classic script scope for inline handlers and offline use. The load order is explicit in `render.py`. The ranking model defines batch order and baseline comparisons. Navigation runs last.
 
-## AI expansion
+## Development
 
-`python3 screen16.py` screens the 30 documents in sources16.json and writes source fingerprints and sentence counts to screen16.csv. Redirect standard output to a local file for the matching passages. The Batch is limited to opening letters, capped at 3,800 characters. Multi-speaker transcripts include questions and other participants. Automated matches are leads only. The sample includes twelve NVIDIA calls and ten Ng letters, with much less source coverage for the other speakers. Web pages can change.
+Use Node 22+ for browser tests. Set CHROMIUM to a system Chromium executable or install the bundled browser if /usr/bin/chromium is unavailable.
 
-claims16.json contains separate editorial decisions from targeted reading, including statements outside the timing filter. Only four hit or miss records enter the historical leaderboard. The other categories are stored in the expanded_claims table alongside the reviewed forecasts. Run `python3 verify16.py` to reproduce the dated SWE-bench comparison from a pinned leaderboard snapshot. The deadline and benchmark variant are retrospective interpretations. Historical verification panels are unchanged.
+```sh
+npm ci
+npx playwright install chromium
+npm test
+```
+
+The test command rebuilds the site, checks SQLite and JSON consistency, and runs all five browser suites. For Python checks alone, run `python3 -m unittest discover -s tests` after building. Use `npm run format` for frontend files and `ruff format onrecord research tests build.py` for Python.
+
+## Data changes
+
+Edit inputs in `data/` and rebuild. The numbered intake and evidence files identify original research rounds. The baseline intentionally precedes later review batches. The AI expansion uses `claims16.json`. Only forecast hits and misses enter the ranking. Keep speaker IDs stable and update the historical tests when adding a new review round.
+
+Generated CSVs, ranked JSON and the SQLite register live in `artifacts/`. Keep the database across builds to retain protocol history. Increment the protocol version when changing registered rules. Neither generated directory is committed. A Git push alone does not deploy this site.
+
+## Reproduce research checks
+
+Run these optional commands from the repository root. Inspect generated reports before promoting any changes into the versioned inputs.
+
+- `python3 -m research.screen_sources` screens the 30 sources listed in sources16.json. It writes fingerprints and counts to artifacts/screen16.csv and prints matching passages. The Batch is limited to opening letters capped at 3,800 characters. Interview matches include other speakers. Web pages can change.
+- `python3 -m research.verify_benchmark` checks the pinned SWE-bench leaderboard. The benchmark variant and anniversary cutoff are retrospective interpretations.
+- `python3 -m research.review_archive` uses curl to check 460 passages against linked sources. Normalized offsets identify the first match. Repeated matches may need manual review.
+
+The collection pipeline and hosted submission service are outside this repository. No redistribution rights for third-party material are implied.

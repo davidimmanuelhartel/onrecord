@@ -5,11 +5,6 @@ node_modules/
 *.log
 *.zip
 .DS_Store
-new-forecasts.csv
-population-audit.csv
-ranked-current.json
-selection.csv
-targeted-review.csv
-timing.csv
-verifiability.csv
-watchlist.csv
+dist/
+artifacts/
+.ruff_cache/

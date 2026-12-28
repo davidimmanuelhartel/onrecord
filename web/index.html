@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>On Record | AI forecast accuracy</title>
+    <!-- STYLES -->
+  </head>
+  <body>
+    <header>
+      <div class="spaces" role="group" aria-label="Spaces">
+        <button class="brand" onclick="goPage('rankings')">
+          <i></i>OnRecord</button
+        ><span class="spaceLabel">SPACES</span
+        ><button class="space active" onclick="goPage('rankings')">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M5 5h14v14H5z M9 9h6v6H9z M9 1v4m6-4v4M9 19v4m6-4v4M1 9h4m-4 6h4m14-6h4m-4 6h4"
+            /></svg
+          >AI</button
+        ><button class="space" onclick="planned('Politics')">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linejoin="round"
+          >
+            <path d="M2 9l10-6 10 6z M5 11v8m5-8v8m4-8v8m5-8v8M2 21h20" /></svg
+          >Politics<em>Planned</em></button
+        ><button class="space" onclick="planned('Business')">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linejoin="round"
+          >
+            <path d="M3 20V4m0 16h19M6 15l5-6 4 3 6-8m-6 0h6v6" /></svg
+          >Business<em>Planned</em>
+        </button>
+      </div>
+      <div class="navbg">
+        <nav aria-label="AI space">
+          <button data-page="rankings">Rankings</button
+          ><button data-page="forecasts" id="regNav">Forecasts</button
+          ><button data-page="history">History</button
+          ><button data-page="methodology">Methodology</button
+          ><button data-page="coverage">Coverage</button
+          ><button data-page="submit">Submit</button>
+        </nav>
+      </div>
+    </header>
+    <main id="rankingsPage">
+      <div class="flex intro">
+        <div>
+          <h1>AI forecast rankings</h1>
+          <p>Each forecast counts once. Outcomes through September 2026.</p>
+        </div>
+        <div>
+          <select id="topic" aria-label="Forecast type" onchange="draw()">
+            <option value="">All types</option>
+            <option>Delivery</option>
+            <option>Capability</option>
+            <option>Adoption</option>
+            <option>Markets</option>
+          </select>
+          <select id="period" aria-label="Outcome years" onchange="draw()">
+            <option value="2015">All outcomes</option>
+            <option value="2023">Since 2023</option>
+            <option value="2025">2025 only</option>
+            <option value="2026">2026 through Q3</option>
+          </select>
+        </div>
+      </div>
+
+      <section>
+        <div class="flex pad">
+          <h3>Forecast accuracy</h3>
+          <span id="count" class="badge"></span
+          ><button class="pill" onclick="historyView()">View history →</button>
+        </div>
+        <div class="scroll"><table id="board"></table></div>
+        <div class="pad caption" id="sampleNote">
+          Huang and Amodei have only 3 and 1 scored forecasts respectively.
+          These early rates are unstable.
+        </div>
+        <div class="nextUp">
+          <button onclick="goPage('forecasts')">
+            <b>17 scheduled</b> · 6 due Dec 31, 2026</button
+          ><button onclick="goPage('forecasts/latest')">
+            Explore 4 pending speakers →
+          </button>
+        </div>
+      </section>
+      <section class="pad" style="margin-top: 18px" id="expanded">
+        <div class="flex">
+          <h3>AI statement tracker</h3>
+          <span class="badge">8 new speakers</span>
+        </div>
+        <p>
+          19 statements reviewed · 4 forecasts scored · 6 facts supported · 1
+          team pledge kept. Select a speaker for sources and decisions.
+        </p>
+        <div id="people16"></div>
+      </section>
+      <section class="pad" style="margin-top: 18px">
+        <h3>Upcoming forecasts</h3>
+        <p>
+          Four additional speakers · No scored outcomes yet. Open a name to see
+          the source and scoring rule.
+        </p>
+        <div
+          id="newPeople"
+          style="display: flex; gap: 10px; flex-wrap: wrap"
+        ></div>
+      </section>
+      <div class="plots">
+        <section class="pad">
+          <h3>Accuracy over time</h3>
+          <p class="caption">
+            Cumulative hit rate by outcome year · dots mark new results
+          </p>
+          <div id="trend"></div>
+          <div class="legend" id="keyline"></div>
+        </section>
+        <section class="pad">
+          <h3>Attention vs. accuracy</h3>
+          <p class="caption">
+            2025 Wikipedia views · original three only · log scale
+          </p>
+          <div id="quad"></div>
+          <div class="legend">
+            <button onclick="attention()">Explore monthly pageviews →</button>
+          </div>
+        </section>
+      </div>
+      <section class="pad" id="verify">
+        <div class="flex">
+          <h3>Forecast verifiability</h3>
+          <select
+            id="vgroup"
+            aria-label="Verifiability sample"
+            onchange="showVerification()"
+          >
+            <option value="second">Second review · 1,212 cases</option>
+            <option value="expanded">AI review · expanded</option>
+            <option value="matched">AI review · excerpt only</option>
+            <option value="signal">Model only · event and timing</option>
+            <option value="Captured">All captured candidates</option>
+            <option value="Cue">Narrower candidate pool</option>
+            <option value="Combined">Curated forecasts</option>
+            <option value="Historical">Historical only</option>
+            <option value="Open">Open only</option>
+          </select>
+        </div>
+        <p id="vdefinition"></p>
+        <div id="vresults" aria-live="polite"></div>
+        <p class="caption">
+          Pre-review snapshot · Independent of ranking filters and scores.
+          Sources and sample sizes differ.
+          <button onclick="goPage('methodology')">How we count →</button>
+        </p>
+      </section>
+      <section id="reviews">
+        <div class="flex pad">
+          <h3>Review history</h3>
+          <select aria-label="Review stage" id="stage" onchange="draw()">
+            <option value="10">Latest · 97 scored</option>
+            <option value="9">Before expansion · 93 scored</option>
+            <option value="8">Before source check · 92 scored</option>
+            <option value="7">Before targeted review · 86 scored</option>
+            <option value="6">Revised · through 2025</option>
+            <option value="5">Previous · 77 scored</option>
+            <option value="4">Forecast review</option>
+            <option value="3">Evidence review</option>
+            <option value="2">Expanded sources</option>
+            <option value="1">Pilot + original queue</option>
+            <option value="0">Original pilot</option></select
+          ><b id="shift"></b
+          ><button class="pill" onclick="auditView()">Review progress ↗</button>
+        </div>
+        <div class="flex pad">
+          <button class="pill" onclick="sourceReview()">
+            460 source checks · 1 new result →
+          </button>
+          <button class="pill" onclick="reviewCases()">
+            Earlier review · 6 of 9 due resolved →
+          </button>
+        </div>
+      </section>
+      <footer>
+        Ranked by hit rate. Small samples and repeated projects can distort the
+        order. The sample covers different topics and time horizons. Wikipedia
+        views include interest unrelated to AI.
+        <button onclick="method()"><u>How to read these numbers</u></button>
+      </footer>
+    </main>
+    <!-- REGISTER -->
+    <main id="reader" hidden></main>
+    <dialog id="panel">
+      <button id="close" onclick="panel.close()" aria-label="Close">×</button>
+      <div id="content"></div>
+    </dialog>
+    <template id="research-notes"><!-- METHODOLOGY --></template>
+    <!-- SCRIPTS -->
+  </body>
+</html>

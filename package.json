@@ -1,0 +1,13 @@
+{
+  "name": "onrecord",
+  "private": true,
+  "scripts": {
+    "build": "python3 build.py",
+    "test": "npm run build && python3 -m unittest discover -s tests && node --test --test-concurrency=2 tests/*-check.cjs",
+    "format": "prettier --write web tests/*.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1",
+    "prettier": "3.10.3"
+  }
+}

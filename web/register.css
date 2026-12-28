@@ -1,0 +1,101 @@
+#registry {
+  padding-block: 30px;
+}
+#registry h1 {
+  margin: 6px 0 12px;
+}
+#registry .flex {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+#registry .metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin: 20px 0;
+}
+#registry .metrics button {
+  text-align: left;
+  padding: 16px;
+  background: white;
+  border: 1px solid #d7dfed;
+  border-radius: 12px;
+  color: #425675;
+}
+#registry .metrics button.active {
+  border-color: #2861d9;
+  background: #edf4ff;
+}
+#registry strong {
+  display: block;
+  color: #172948;
+  font-size: 26px;
+}
+#registerList summary {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 110px 120px 1fr 128px 16px;
+  align-items: center;
+  font-weight: 600;
+  cursor: pointer;
+}
+#registerList summary:after {
+  content: "+";
+  color: #2861d9;
+  font-size: 20px;
+}
+#registerList details[open] summary:after {
+  content: "−";
+}
+#registerList blockquote {
+  margin: 14px 0;
+  padding: 12px 16px;
+  background: #f2f5fa;
+  border-left: 3px solid #2861d9;
+  font-weight: 400;
+}
+#registerList section {
+  overflow-wrap: anywhere;
+}
+#registerList small {
+  font-weight: 400;
+}
+#registry input {
+  flex: 1;
+  min-width: 145px;
+}
+#registry .badge {
+  white-space: normal;
+}
+#registry button:disabled {
+  opacity: 0.4;
+}
+#registry .pad {
+  padding: 18px;
+}
+#registry .flex > * {
+  max-width: 100%;
+}
+@media (max-width: 720px) {
+  #registerList summary {
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+  }
+  #registerList summary b {
+    grid-column: 1/-1;
+  }
+  #registerList summary:after {
+    text-align: right;
+  }
+  #registry .metrics {
+    gap: 5px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  #registry .metrics button {
+    padding: 9px;
+    font-size: 12px;
+  }
+  #registry .pad {
+    padding: 12px;
+  }
+}
