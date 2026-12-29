@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "python3 build.py && python3 -m unittest discover -s tests",
+  "outputDirectory": "dist",
+  "ignoreCommand": "test -n \"$VERCEL_GIT_COMMIT_REF\" && test \"$VERCEL_GIT_COMMIT_REF\" != main"
+}
