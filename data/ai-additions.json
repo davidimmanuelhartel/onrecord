@@ -1,0 +1,216 @@
+[
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2023-02-06",
+    "kind": "Fact",
+    "forecast": "Bard uses Google's LaMDA model",
+    "locator": "an experimental conversational AI service, powered by LaMDA, that we’re calling Bard",
+    "result": "Supported",
+    "assessment": "Google's March 21, 2023 launch post identified the model powering the initial Bard release as a lightweight, optimized version of LaMDA.",
+    "sources": [
+      "https://blog.google/technology/ai/bard-google-ai-search-updates/"
+    ],
+    "evidence": [
+      "https://blog.google/technology/ai/try-bard/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2025-02-04",
+    "kind": "Fact",
+    "forecast": "Deep Research launched in Gemini Advanced in December 2024",
+    "locator": "One early example is Deep Research. It uses agentic capabilities to explore complex topics on your behalf and give key findings along with sources. It launched in Gemini Advanced in December",
+    "result": "Supported",
+    "assessment": "Google reported that Deep Research was available to Gemini Advanced subscribers on December 11, 2024. This checks access to the feature separately from the Gemini 2.0 model announcement.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/239197-q4-2024/"
+    ],
+    "evidence": [
+      "https://blog.google/technology/google-deepmind/google-gemini-ai-update-december-2024/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2025-02-04",
+    "kind": "Fact",
+    "forecast": "Google unveiled Gemini 2.0 in December 2024",
+    "locator": "In December, we unveiled Gemini 2.0",
+    "result": "Supported",
+    "assessment": "Google DeepMind introduced Gemini 2.0 on December 11, 2024 and made an experimental version of 2.0 Flash available that day.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/239197-q4-2024/"
+    ],
+    "evidence": [
+      "https://blog.google/technology/google-deepmind/google-gemini-ai-update-december-2024/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "satya-nadella",
+    "name": "Satya Nadella",
+    "made": "2024-10-30",
+    "kind": "Forecast",
+    "forecast": "Microsoft's AI revenue run rate will exceed $10 billion in fiscal Q2 2025",
+    "locator": "our AI business is on track to surpass an annual revenue run rate of $10 billion next quarter",
+    "result": "Hit",
+    "assessment": "For the quarter ending December 31, 2024, Microsoft reported an annual AI revenue run rate above $13 billion. This measure annualizes current revenue. It does not represent a full year of sales.",
+    "sources": [
+      "https://stockanalysis.com/stocks/msft/transcripts/217133-q1-2025/"
+    ],
+    "evidence": [
+      "https://www.microsoft.com/en-us/investor/earnings/fy-2025-q2/press-release-webcast"
+    ],
+    "batch": "AI statements",
+    "year": 2024
+  },
+  {
+    "id": "satya-nadella",
+    "name": "Satya Nadella",
+    "made": "2024-10-18",
+    "kind": "Fact",
+    "forecast": "Microsoft announced the Phi-3 family in April 2024",
+    "locator": "With Phi-3, which we announced in April, we offer a family of powerful, small language models.",
+    "result": "Supported",
+    "assessment": "Microsoft published its Phi-3 announcement on April 23, 2024. Its team submitted the technical report the day before. This check covers the date only.",
+    "sources": [
+      "https://www.microsoft.com/investor/reports/ar24/index.html"
+    ],
+    "evidence": [
+      "https://news.microsoft.com/source/features/ai/the-phi-3-small-language-models-with-big-potential/",
+      "https://arxiv.org/abs/2404.14219"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "satya-nadella",
+    "name": "Satya Nadella",
+    "made": "2024-10-18",
+    "kind": "Fact",
+    "forecast": "Microsoft introduced Copilot+ PCs in 2024",
+    "locator": "including the Copilot+ PCs we introduced this year",
+    "result": "Supported",
+    "assessment": "Microsoft's May 20, 2024 launch post introduced the Copilot+ PC category and named the first devices.",
+    "sources": [
+      "https://www.microsoft.com/investor/reports/ar24/index.html"
+    ],
+    "evidence": [
+      "https://blogs.microsoft.com/blog/2024/05/20/introducing-copilot-pcs/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "tim-cook",
+    "name": "Tim Cook",
+    "made": "2024-10-31",
+    "kind": "Fact",
+    "forecast": "Apple released its first U.S. English AI features the week of October 28, 2024",
+    "locator": "Earlier this week, we made the first set of Apple Intelligence features available in U.S. English for iPhone, iPad, and Mac users",
+    "result": "Supported",
+    "assessment": "On October 28, Apple reported that the first Apple Intelligence features were available in U.S. English on eligible devices running iOS 18.1, iPadOS 18.1 and macOS Sequoia 15.1.",
+    "sources": [
+      "https://stockanalysis.com/stocks/aapl/transcripts/218053-q4-2024/"
+    ],
+    "evidence": [
+      "https://www.apple.com/newsroom/2024/10/apple-intelligence-is-available-today-on-iphone-ipad-and-mac/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "tim-cook",
+    "name": "Tim Cook",
+    "made": "2024-10-31",
+    "kind": "Forecast",
+    "forecast": "Apple will release updated Writing Tools, visual intelligence and ChatGPT integration in December 2024",
+    "locator": "We look forward to additional intelligence features in December, with even more powerful Writing Tools, a new Visual Intelligence experience that builds on Apple Intelligence and ChatGPT integration",
+    "result": "Hit",
+    "assessment": "Apple's December 11 release included all three features. Visual intelligence initially required an iPhone 16 model with Camera Control. The update counts as one delivery.",
+    "sources": [
+      "https://stockanalysis.com/stocks/aapl/transcripts/218053-q4-2024/"
+    ],
+    "evidence": [
+      "https://www.apple.com/newsroom/2024/12/apple-intelligence-now-features-image-playground-genmoji-and-more/"
+    ],
+    "batch": "AI statements",
+    "year": 2024
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2024-04-30",
+    "kind": "Forecast",
+    "forecast": "AMD will launch its Strix mobile processors in 2024",
+    "locator": "We will also take the next major step in our AI PC roadmap later this year with the launch of our next generation Ryzen mobile processors, code-named Strix.",
+    "result": "Hit",
+    "assessment": "On July 30, 2024, AMD reported that the first notebooks with Strix processors had gone on sale the preceding weekend.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/163764-q1-2024/"
+    ],
+    "evidence": [
+      "https://stockanalysis.com/stocks/amd/transcripts/189841-q2-2024/"
+    ],
+    "batch": "AI statements",
+    "year": 2024
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2024-07-30",
+    "kind": "Forecast",
+    "forecast": "AMD will launch the Instinct MI325X accelerator in 2024",
+    "locator": "the launch of MI325X later this year",
+    "result": "Hit",
+    "assessment": "AMD reported the launch in October 2024 and later confirmed that volume production began in the fourth quarter. The forecast concerned the launch date. Customer availability could vary.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/189841-q2-2024/"
+    ],
+    "evidence": [
+      "https://stockanalysis.com/stocks/amd/transcripts/217123-q3-2024/",
+      "https://stockanalysis.com/stocks/amd/transcripts/246353-q4-2024/"
+    ],
+    "batch": "AI statements",
+    "year": 2024
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2024-08-01",
+    "kind": "Forecast",
+    "forecast": "AWS will release second-generation Trainium chips in 2024",
+    "locator": "and the second versions of those chips, with Trainium coming later this year",
+    "result": "Hit",
+    "assessment": "AWS announced general availability of EC2 Trn2 instances powered by Trainium2 on December 3, 2024. Amazon also confirmed the launch in its fourth-quarter call.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/189873-q2-2024/"
+    ],
+    "evidence": [
+      "https://aws.amazon.com/blogs/aws/amazon-ec2-trn2-instances-and-trn2-ultraservers-for-aiml-training-and-inference-is-now-available/",
+      "https://stockanalysis.com/stocks/amzn/transcripts/251273-q4-2024/"
+    ],
+    "batch": "AI statements",
+    "year": 2024
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2025-02-06",
+    "kind": "Forecast",
+    "forecast": "AWS will show Trainium3 publicly in late 2025",
+    "locator": "Trainium 3, which we expect to preview late in 2025",
+    "result": "Hit",
+    "assessment": "AWS unveiled Trainium3 UltraServers on December 2 at re:Invent 2025. This checks the timing of the public unveiling only. No performance claim is included.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/251273-q4-2024/"
+    ],
+    "evidence": [
+      "https://www.aboutamazon.com/news/aws/trainium-3-ultraserver-faster-ai-training-lower-cost",
+      "https://aws.amazon.com/blogs/aws/top-announcements-of-aws-reinvent-2025/"
+    ],
+    "batch": "AI statements",
+    "year": 2025
+  }
+]

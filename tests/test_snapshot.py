@@ -36,11 +36,24 @@ class SnapshotTests(unittest.TestCase):
                     self.assertEqual(len(list(csv.DictReader(src))), len(research[name]))
         checks = research["ai"]
         self.assertEqual(len({(r[0], r[3]) for r in checks}), len(checks))
-        self.assertEqual(len({r[0] for r in checks}), 15)
+        self.assertEqual(len({r[0] for r in checks}), 20)
         self.assertTrue(all(r[6] and r[7] for r in checks))
         promises = [r[4] for r in research["politics"] if r[0] == "USA"]
         self.assertEqual(len(set(promises)), len(promises))
         self.assertTrue(all(r[0] in ("USA", "DNK", "DEU") for r in research["business"]))
+
+    def test_additional_ai_statements(self):
+        rows = [r for r in self.db["claims"] if r["batch"] == "AI statements"]
+        self.assertEqual({r["name"] for r in rows}, {
+            "Sundar Pichai", "Satya Nadella", "Tim Cook", "Lisa Su", "Andy Jassy"
+        })
+        checks = {(r[0], r[3]): r for r in self.db["research"]["ai"]}
+        for row in rows:
+            self.assertTrue(row["locator"] and row["sources"] and row["evidence"])
+            check = checks[row["name"], row["forecast"]]
+            self.assertEqual(check[4], row["result"])
+            self.assertEqual(check[6:], row["sources"] + row["evidence"])
+            self.assertNotIn(row, self.db["data"])
 
     def test_history(self):
         history = self.db["data"]
@@ -75,7 +88,8 @@ class SnapshotTests(unittest.TestCase):
             [
                 r
                 for r in self.db["claims"]
-                if r["kind"] == "Forecast" and r["result"] in ("Hit", "Miss")
+                if r["batch"] == "AI expansion"
+                and r["kind"] == "Forecast" and r["result"] in ("Hit", "Miss")
             ],
         )
 

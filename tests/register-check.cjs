@@ -47,6 +47,10 @@ check("register", async (p) => {
       page,
     );
     assert(await p.isVisible("#reader h2"));
+    if (page === "submit") {
+      const options = p.locator('#tip select[name="person"] option');
+      assert.equal(new Set(await options.allTextContents()).size, 20);
+    }
     assert(!(await p.isVisible("dialog")));
     assert(
       await p.evaluate(() => document.body.scrollWidth <= innerWidth),

@@ -8,14 +8,16 @@ from .files import load, save
 def collect_research(db):
     result = load("research17.json")
     forecasts = [d for d in db["data"] if d["result"] in ("Hit", "Miss")]
-    facts = [
+    # The pilot already contains the resolved forecasts from its expansion.
+    supplemental = [
         d for d in db["claims"]
-        if d["kind"] == "Fact" and d["result"] in ("Supported", "Contradicted")
+        if d["result"] in ("Supported", "Contradicted")
+        or (d["result"] in ("Hit", "Miss") and d["batch"] != "AI expansion")
     ]
     earlier = [
         [d["name"], d["made"], d.get("kind", "Forecast"), d["forecast"],
          d["result"], d["assessment"], *d["sources"], *d["evidence"]]
-        for d in forecasts + facts
+        for d in forecasts + supplemental
     ]
     result["ai"] = earlier + result["ai"]
     return result

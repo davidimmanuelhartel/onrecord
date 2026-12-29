@@ -1,5 +1,12 @@
-for (const [id, name] of Object.entries(speakers)) {
-  const rows = claims.filter((r) => r.id === id);
+const claimsBySpeaker = new Map();
+for (const row of claims) {
+  if (!claimsBySpeaker.has(row.id)) claimsBySpeaker.set(row.id, []);
+  claimsBySpeaker.get(row.id).push(row);
+}
+document.getElementById("trackerCount").textContent =
+  `${claimsBySpeaker.size} speakers · ${claims.length} reviews`;
+for (const [id, rows] of claimsBySpeaker) {
+  const name = speakers[id];
   const button = document.createElement("button");
   const results = rows.filter((r) => ["Hit", "Miss"].includes(r.result));
   const facts = rows.filter((r) => r.kind === "Fact").length;
@@ -11,10 +18,10 @@ for (const [id, name] of Object.entries(speakers)) {
   ]
     .filter(Boolean)
     .join(" · ");
-  button.innerHTML = `<span>↗</span>${name}<small>${summary}</small>`;
+  button.innerHTML = `<span aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10 10 2M3 2h7v7"/></svg></span>${name}<small>${summary}</small>`;
   button.onclick = () =>
     show(
-      "<label>AI STATEMENTS · EXPANSION SAMPLE</label><h2>" +
+      "<label>AI STATEMENTS</label><h2>" +
         name +
         "</h2>" +
         rows

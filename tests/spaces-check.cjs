@@ -14,10 +14,12 @@ check("spaces", async (page) => {
   }
   await page.click("[data-page=statements]");
   await page.waitForSelector("#records summary");
-  assert.equal(await page.locator("#records summary").count(), 15);
-  assert.match(await page.locator("#guide").innerText(), /^168 checks/);
+  assert.equal(await page.locator("#records summary").count(), 20);
+  assert.match(await page.locator("#guide").innerText(), /^180 checks/);
   await page.click("#explorer button:nth-child(2)");
-  assert.match(await page.locator("#guide").innerText(), /^106 checks/);
+  assert.match(await page.locator("#guide").innerText(), /^112 checks/);
+  await page.click("#explorer button:nth-child(3)");
+  assert.match(await page.locator("#guide").innerText(), /^68 checks/);
   for (const key of ["politics", "business"]) {
     const button = page.locator(`[data-space="${key}"]`);
     assert(await button.isDisabled());
