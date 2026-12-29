@@ -12,11 +12,21 @@ check("spaces", async (page) => {
     await tab.locator('xpath=self::*[@aria-current="page"]').waitFor();
     assert(await page.evaluate(() => document.body.scrollWidth <= innerWidth));
   }
+  await page.click("[data-page=statements]");
+  await page.waitForSelector("#records summary");
+  assert.equal(await page.locator("#records summary").count(), 15);
+  assert.match(await page.locator("#guide").innerText(), /^168 checks/);
+  await page.click("#explorer button:nth-child(2)");
+  assert.match(await page.locator("#guide").innerText(), /^106 checks/);
   for (const name of ["Politics", "Business"]) {
     await page.locator(".space").filter({ hasText: name }).click();
-    assert.equal(await page.locator("dialog h2").innerText(), name);
-    await page.keyboard.press("Escape");
+    await page.waitForSelector("#explorer summary");
+    await page.locator("#explorer summary").first().click();
+    await page.waitForSelector("#records article a");
+    assert(await page.evaluate(() => document.body.scrollWidth <= innerWidth));
   }
-  await page.click(".space.active");
+  await page.click("#explorer button:nth-child(2)");
+  assert.equal(await page.locator("#records article").count(), 21);
+  await page.locator(".space").first().click();
   await page.waitForSelector("#board");
 });

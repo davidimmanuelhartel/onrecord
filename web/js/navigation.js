@@ -22,6 +22,7 @@ function routeReg() {
   rankingsPage.hidden = page !== "rankings";
   registry.hidden = page !== "forecasts";
   reader.hidden = !rankingsPage.hidden || !registry.hidden;
+  if (openResearch(key)) return;
   if (!registry.hidden) {
     const person = watch.find(
       (r) =>

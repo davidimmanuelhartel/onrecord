@@ -56,3 +56,32 @@ Run these optional commands from the repository root. Inspect generated reports 
 - `python3 -m research.review_archive` uses curl to check 460 passages against linked sources. Normalized offsets identify the first match. Repeated matches may need manual review.
 
 The collection pipeline and hosted submission service are outside this repository. No redistribution rights for third-party material are implied.
+
+## International review
+
+Open `#statements` for the combined AI sample. The original forecast-only
+pilot stays available at `#rankings`. The expanded view includes the pilot's
+hits and misses, resolved personal facts from the previous review, and the
+additional records in `data/research17.json`. Each counts once. The display
+threshold of 30 is applied after filtering and is not a statistical guarantee.
+Product announcements are overrepresented. Company publications can document
+a launch without independently validating claims about performance.
+
+At `#politics`, US promise titles and labels come from the PolitiFact archives.
+Kept share divides kept promises by all listed records, including missing
+labels. German and Danish items are selected English summaries of CORRECTIV
+and TjekDet checks. Never compare their verdict mix to promise completion.
+
+At `#business`, executive disclosures are checked against the reporting
+company's own tables or partner lists. The macroeconomic tab uses European
+Commission AMECO archives. OVGD and PCPH are annual percentage changes in
+real GDP and the private consumption deflator. ZUTN is the unemployment rate.
+Each spring or autumn observation targets the next calendar year and uses
+autumn 2025 as the revised reference. Missing archives are omitted.
+The mean absolute error weights each vintage equally.
+
+Run `python -m research.check_international` with internet access to recheck
+the recorded US archives and economic estimates. Investigate changes before
+editing the snapshot. The command does not evaluate personal statements.
+The offline build writes CSV exports under `artifacts/` and stores the same
+four collections in the SQLite table `research_records`.

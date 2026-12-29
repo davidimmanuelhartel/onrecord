@@ -1,6 +1,7 @@
 """Offline snapshot pipeline. Keep statistics scoped to their original cohort."""
 
 import json
+from .international import collect_research, export_research
 
 from .database import write_database
 from .files import OUTPUT, load, rows, save
@@ -80,6 +81,8 @@ def build():
         },
     }
 
+    db["research"] = collect_research(db)
+    export_research(db["research"])
     write_database(db, screening)
     save("new-forecasts", latest)
     save("watchlist", records)

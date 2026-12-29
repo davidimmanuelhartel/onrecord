@@ -18,6 +18,28 @@ class SnapshotTests(unittest.TestCase):
         page = (SITE / "index.html").read_text(encoding="utf-8")
         cls.db = json.loads(page.split('id="snapshot">')[1].split("</script>")[0])
 
+    def test_research(self):
+        import csv
+        research = self.db["research"]
+        files = {"ai": "ai-statements", "politics": "politics",
+                 "business": "economy", "voices": "leaders"}
+        with closing(sqlite3.connect(OUTPUT / "forecast-register.sqlite")) as con:
+            for name, file in files.items():
+                rows = con.execute(
+                    "SELECT record FROM research_records WHERE collection=? ORDER BY rowid",
+                    (name,),
+                )
+                self.assertEqual([json.loads(r[0]) for r in rows], research[name])
+                with (OUTPUT / (file + ".csv")).open(encoding="utf-8-sig") as src:
+                    self.assertEqual(len(list(csv.DictReader(src))), len(research[name]))
+        checks = research["ai"]
+        self.assertEqual(len({(r[0], r[3]) for r in checks}), len(checks))
+        self.assertEqual(len({r[0] for r in checks}), 15)
+        self.assertTrue(all(r[6] and r[7] for r in checks))
+        promises = [r[4] for r in research["politics"] if r[0] == "USA"]
+        self.assertEqual(len(set(promises)), len(promises))
+        self.assertTrue(all(r[0] in ("USA", "DNK", "DEU") for r in research["business"]))
+
     def test_history(self):
         history = self.db["data"]
         self.assertEqual(

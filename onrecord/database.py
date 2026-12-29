@@ -5,6 +5,7 @@ import sqlite3
 from contextlib import closing
 
 from .files import OUTPUT
+from .international import replace_research
 
 
 def write_database(db, audit):
@@ -18,6 +19,7 @@ def write_database(db, audit):
         replace_registry(con, records, audit)
         replace_reviews(con, claims, targeted)
         replace_history(con, history)
+        replace_research(con, db["research"])
 
 
 def persist_protocols(con, records):

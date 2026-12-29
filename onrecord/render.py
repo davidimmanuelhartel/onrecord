@@ -17,6 +17,7 @@ SCRIPTS = (
     "submission",
     "methodology",
     "registry",
+    "research",
     "navigation",
 )
 

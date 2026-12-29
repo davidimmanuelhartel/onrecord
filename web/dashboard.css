@@ -832,3 +832,74 @@ footer button:hover {
   float: right;
   color: #087e71;
 }
+#explorer {
+  max-width: 900px;
+  padding-bottom: 80px;
+}
+#explorer .filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 18px 0;
+}
+#explorer [aria-pressed="true"] {
+  color: white;
+  background: #1858b5;
+}
+#guide {
+  color: #50647e;
+  margin: 16px 0 24px;
+  line-height: 1.6;
+}
+#records details {
+  background: white;
+  border: 1px solid #dae2ec;
+  border-radius: 10px;
+  margin: 8px 0;
+  overflow: hidden;
+}
+#records summary {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 16px;
+  font-weight: 650;
+  gap: 12px;
+  padding: 15px;
+}
+#records small {
+  display: block;
+  color: #576d88;
+  font-size: 12px;
+  font-weight: 450;
+  margin-top: 3px;
+}
+#records strong {
+  color: #205abc;
+  white-space: nowrap;
+}
+#records strong:after {
+  content: " ＋";
+  font-size: 12px;
+}
+#records details[open] strong:after {
+  content: " −";
+}
+#records article {
+  border-top: 1px solid #e3eaf3;
+  padding: 16px;
+  overflow-wrap: anywhere;
+}
+#records article p {
+  margin: 5px 0;
+}
+#records a {
+  display: inline-block;
+  margin-right: 10px;
+  color: #2459a7;
+}
+#records .meter {
+  height: 3px;
+  background: #368e89;
+}

@@ -1,8 +1,3 @@
-function planned(name) {
-  show(
-    `<label>PLANNED SPACE</label><h2>${name}</h2><p>${name === "Politics" ? "Election outcomes, policy commitments and legislative votes." : "Earnings guidance, product launches and market forecasts."}</p><p>No forecasts have been scored in this space yet. The current rankings cover AI only.</p><button class=pill onclick="panel.close();goPage('rankings')">Explore AI rankings →</button>`,
-  );
-}
 for (const [id, name] of Object.entries(speakers)) {
   const rows = claims.filter((r) => r.id === id);
   const button = document.createElement("button");
