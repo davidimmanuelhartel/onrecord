@@ -3,9 +3,9 @@ const { existsSync, readFileSync } = require("node:fs");
 const { resolve } = require("node:path");
 const assert = require("node:assert/strict");
 const { test } = require("node:test");
-const html = readFileSync(resolve(__dirname, "../dist/index.html"), "utf8");
 
-function check(name, run) {
+function check(name, run, file = "../dist/index.html") {
+  const html = readFileSync(resolve(__dirname, file), "utf8");
   for (const width of [375, 1280]) {
     test(name + " at " + width + "px", async (t) => {
       const browser = await chromium.launch({

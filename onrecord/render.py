@@ -2,7 +2,7 @@
 
 import json
 
-from .files import SITE, WEB
+from .files import OUTPUT, SITE, WEB
 
 # Classic scripts share the page's global scope. Navigation starts the app last.
 SCRIPTS = (
@@ -26,7 +26,7 @@ def read(path):
     return (WEB / path).read_text(encoding="utf-8")
 
 
-def render(db):
+def bundle(db):
     styles = "\n".join(read(name + ".css") for name in ("dashboard", "register"))
     scripts = "\n;\n".join(read(f"js/{name}.js") for name in SCRIPTS)
     payload = json.dumps(db, ensure_ascii=False).replace("<", "\\u003c")
@@ -38,5 +38,12 @@ def render(db):
         "<!-- SCRIPTS -->",
         f'<script type="application/json" id="snapshot">{payload}</script>\n<script>{scripts}</script>',
     )
+    return page
+
+
+def render(db):
+    # Keep unpublished records out of the downloadable production snapshot.
+    public = {**db, "research": {"ai": db["research"]["ai"]}}
     SITE.mkdir(exist_ok=True)
-    (SITE / "index.html").write_text(page, encoding="utf-8")
+    (SITE / "index.html").write_text(bundle(public), encoding="utf-8")
+    (OUTPUT / "preview.html").write_text(bundle(db), encoding="utf-8")

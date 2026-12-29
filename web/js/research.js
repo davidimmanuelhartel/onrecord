@@ -1,12 +1,21 @@
+const spaces = [...document.querySelectorAll("[data-space]")];
+for (const button of spaces) {
+  const key = button.dataset.space;
+  if (!Object.hasOwn(research, key)) continue;
+  button.disabled = false;
+  button.querySelector("em").remove();
+  button.onclick = () => goPage(key);
+}
+
 function openResearch(key) {
   const root = document.getElementById("explorer"),
-    outside = ["politics", "business"].includes(key);
+    outside = spaces.some((el) => !el.disabled && el.dataset.space === key);
   document
     .querySelectorAll(".space")
     .forEach((el, i) =>
       el.classList.toggle(
         "active",
-        i === (outside ? (key === "politics" ? 1 : 2) : 0),
+        outside ? el.dataset.space === key : i === 0,
       ),
     );
   document.querySelector(".navbg").hidden = outside;
