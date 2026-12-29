@@ -45,7 +45,17 @@ The test command rebuilds the site, checks SQLite and JSON consistency, and runs
 
 Edit inputs in `data/` and rebuild. The numbered intake and evidence files identify original research rounds. The baseline intentionally precedes later review batches. The AI expansion uses `claims16.json`. Only forecast hits and misses enter the ranking. Keep speaker IDs stable and update the historical tests when adding a new review round.
 
-Generated CSVs, ranked JSON and the SQLite register live in `artifacts/`. Keep the database across builds to retain protocol history. Increment the protocol version when changing registered rules. Neither generated directory is committed. A Git push alone does not deploy this site.
+Generated CSVs, ranked JSON and the SQLite register live in `artifacts/`. Keep the database across builds to retain protocol history. Increment the protocol version when changing registered rules. Neither generated directory is committed.
+
+## Deploy to Vercel
+
+In the existing Vercel project for `onrecord.davidhartel.com`, connect
+`davidimmanuelhartel/onrecord` under **Settings → Git**. Use the repository root
+and set **Settings → Environments → Production** to track `main`.
+
+Once connected, pushes to `main` trigger the build and Python tests in
+`vercel.json`. Vercel serves only `dist/`. Other Git branches skip the build.
+The local preview, database and CSV exports stay outside the published directory.
 
 ## Reproduce research checks
 
