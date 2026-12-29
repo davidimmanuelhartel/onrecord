@@ -67,6 +67,10 @@ threshold of 30 is applied after filtering and is not a statistical guarantee.
 Product announcements are overrepresented. Company publications can document
 a launch without independently validating claims about performance.
 
+Politics and Business are marked “Coming soon” in `dist/index.html`.
+The public page only embeds AI research. Open `artifacts/preview.html`
+locally to review both spaces with the same build. Keep this preview out of deployments.
+
 At `#politics`, US promise titles and labels come from the PolitiFact archives.
 Kept share divides kept promises by all listed records, including missing
 labels. German and Danish items are selected English summaries of CORRECTIV

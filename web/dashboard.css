@@ -605,7 +605,10 @@ header {
   width: 18px;
   height: 18px;
 }
-.space:hover {
+.space:disabled {
+  cursor: default;
+}
+.space:enabled:hover {
   background: #293951;
 }
 .space.active {
@@ -613,6 +616,7 @@ header {
   color: #7cf1cf;
 }
 .space em {
+  white-space: nowrap;
   font-size: 10px;
   font-style: normal;
   color: #bbc8da;
@@ -735,6 +739,11 @@ footer button:hover {
   }
   nav {
     gap: 18px;
+  }
+}
+@media (max-width: 365px) {
+  .space:disabled {
+    flex-direction: column;
   }
 }
 @media (max-width: 620px) {

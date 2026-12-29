@@ -20,7 +20,9 @@ class SnapshotTests(unittest.TestCase):
 
     def test_research(self):
         import csv
-        research = self.db["research"]
+        preview = (OUTPUT / "preview.html").read_text(encoding="utf-8")
+        research = json.loads(preview.split('id="snapshot">')[1].split("</script>")[0])["research"]
+        self.assertEqual(self.db["research"], {"ai": research["ai"]})
         files = {"ai": "ai-statements", "politics": "politics",
                  "business": "economy", "voices": "leaders"}
         with closing(sqlite3.connect(OUTPUT / "forecast-register.sqlite")) as con:
