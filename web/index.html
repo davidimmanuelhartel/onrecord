@@ -9,10 +9,10 @@
   <body>
     <header>
       <div class="spaces" role="group" aria-label="Spaces">
-        <button class="brand" onclick="goPage('rankings')">
+        <button class="brand" onclick="goPage('statements')">
           <i></i>OnRecord</button
         ><span class="spaceLabel">SPACES</span
-        ><button class="space active" onclick="goPage('rankings')">
+        ><button class="space active" onclick="goPage('statements')">
           <svg
             viewBox="0 0 24 24"
             fill="none"
@@ -48,8 +48,8 @@
       </div>
       <div class="navbg">
         <nav aria-label="AI space">
-          <button data-page="rankings">Forecast pilot</button
-          ><button data-page="statements">All statements</button
+          <button data-page="statements">Rankings</button
+          ><button data-page="pilot">Forecast pilot</button
           ><button data-page="forecasts" id="regNav">Forecasts</button
           ><button data-page="history">History</button
           ><button data-page="methodology">Methodology</button
@@ -61,7 +61,7 @@
     <main id="rankingsPage">
       <div class="flex intro">
         <div>
-          <h1>AI forecast rankings</h1>
+          <h1>Forecast pilot</h1>
         </div>
         <div>
           <select id="topic" aria-label="Forecast type" onchange="draw()">

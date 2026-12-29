@@ -1,5 +1,6 @@
 const { check, assert } = require("./browser.cjs");
 check("verify", async (p) => {
+  await p.click('[data-page="pilot"]');
   assert.deepEqual(await p.locator("#vresults strong").allTextContents(), [
     "30.4%",
     "24.6%",

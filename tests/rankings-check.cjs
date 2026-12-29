@@ -1,5 +1,6 @@
 const { check, assert } = require("./browser.cjs");
 check("rankings", async (p) => {
+  await p.click('[data-page="pilot"]');
   assert(await p.evaluate(() => document.body.scrollWidth <= innerWidth));
   assert.deepStrictEqual(await p.locator(".score").allTextContents(), [
     "96.6%",

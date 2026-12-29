@@ -1,5 +1,6 @@
 const { check, assert } = require("./browser.cjs");
 check("register", async (p) => {
+  await p.click('[data-page="pilot"]');
   for (const name of [
     "Mark Zuckerberg",
     "Rodney Brooks",
@@ -9,7 +10,7 @@ check("register", async (p) => {
     await p.locator("#newPeople button").filter({ hasText: name }).click();
     await p.waitForSelector("#registerList details[open] a");
     assert.equal(await p.inputValue("#regPerson"), name);
-    await p.click("nav button:first-of-type");
+    await p.click("nav [data-page=pilot]");
     await p.waitForSelector("#board");
   }
   await p.click("#regNav");
@@ -49,7 +50,7 @@ check("register", async (p) => {
     assert(await p.isVisible("#reader h2"));
     if (page === "submit") {
       const options = p.locator('#tip select[name="person"] option');
-      assert.equal(new Set(await options.allTextContents()).size, 20);
+      assert.equal(new Set(await options.allTextContents()).size, 22);
     }
     assert(!(await p.isVisible("dialog")));
     assert(
@@ -57,7 +58,7 @@ check("register", async (p) => {
       page,
     );
   }
-  await p.click("nav button:first-of-type");
+  await p.click("nav [data-page=pilot]");
   await p.waitForSelector("#board");
   assert.equal(await p.locator(".score").count(), 5);
 });

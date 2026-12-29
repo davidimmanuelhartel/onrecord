@@ -48,7 +48,7 @@ def source_review():
 def load_expansion():
     # Only the original expansion belongs to the historical forecast pilot.
     pilot = load("claims16.json")
-    claims = pilot + load("ai-additions.json")
+    claims = pilot + load("ai-additions.json") + load("ai-reviews.json")
     speakers = {r["id"]: r["name"] for r in claims}
     assert all(speakers[r["id"]] == r["name"] for r in claims)
     added = [r for r in pilot if r["result"] in ("Hit", "Miss")]

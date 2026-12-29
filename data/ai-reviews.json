@@ -1,0 +1,1506 @@
+[
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2024-12-31",
+    "kind": "Fact",
+    "forecast": "Google previewed Gemini 1.5 Pro in February 2024",
+    "locator": "Gemini 1.5 Pro, released in February",
+    "result": "Supported",
+    "assessment": "Google announced limited developer and enterprise access on February 15.",
+    "sources": [
+      "https://simonwillison.net/2024/Dec/31/llms-in-2024/"
+    ],
+    "evidence": [
+      "https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2024-12-31",
+    "kind": "Fact",
+    "forecast": "Claude 2.1 accepted up to 200,000 tokens",
+    "locator": "Claude 2.1 which accepted 200,000",
+    "result": "Supported",
+    "assessment": "Anthropic specified a 200,000-token context window in its November 2023 release.",
+    "sources": [
+      "https://simonwillison.net/2024/Dec/31/llms-in-2024/"
+    ],
+    "evidence": [
+      "https://www.anthropic.com/news/claude-2-1"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2024-12-31",
+    "kind": "Fact",
+    "forecast": "Anthropic launched the Claude 3 family in March 2024",
+    "locator": "Claude 3 series launched in March",
+    "result": "Supported",
+    "assessment": "Anthropic announced the family on March 4 and made Opus and Sonnet available.",
+    "sources": [
+      "https://simonwillison.net/2024/Dec/31/llms-in-2024/"
+    ],
+    "evidence": [
+      "https://www.anthropic.com/news/claude-3-family"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2024-12-31",
+    "kind": "Fact",
+    "forecast": "Claude 3.5 Sonnet launched in June 2024",
+    "locator": "in June with the launch of Claude 3.5 Sonnet",
+    "result": "Supported",
+    "assessment": "Anthropic announced the initial model and availability in June.",
+    "sources": [
+      "https://simonwillison.net/2024/Dec/31/llms-in-2024/"
+    ],
+    "evidence": [
+      "https://www.anthropic.com/news/claude-3-5-sonnet"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2024-12-31",
+    "kind": "Fact",
+    "forecast": "Anthropic updated Sonnet under the same 3.5 name on October 22, 2024",
+    "locator": "a significant upgrade on October 22",
+    "result": "Supported",
+    "assessment": "The October 22 release introduced an upgraded Claude 3.5 Sonnet alongside Claude 3.5 Haiku.",
+    "sources": [
+      "https://simonwillison.net/2024/Dec/31/llms-in-2024/"
+    ],
+    "evidence": [
+      "https://www.anthropic.com/news/3-5-models-and-computer-use"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2024-12-31",
+    "kind": "Fact",
+    "forecast": "GPT-4o mini cost $0.15 per million input tokens",
+    "locator": "GPT-4o mini is $0.15/mTok",
+    "result": "Supported",
+    "assessment": "OpenAI quoted 15 cents for one million input tokens in July 2024.",
+    "sources": [
+      "https://simonwillison.net/2024/Dec/31/llms-in-2024/"
+    ],
+    "evidence": [
+      "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2024-12-31",
+    "kind": "Fact",
+    "forecast": "Claude 3 Haiku input cost $0.25 per million tokens",
+    "locator": "Claude 3 Haiku (from March, but still their cheapest model) is $0.25/mTok",
+    "result": "Supported",
+    "assessment": "The Claude 3 pricing table lists $0.25 for input and $1.25 for output per million tokens.",
+    "sources": [
+      "https://simonwillison.net/2024/Dec/31/llms-in-2024/"
+    ],
+    "evidence": [
+      "https://www.anthropic.com/news/claude-3-family"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2024-12-31",
+    "kind": "Fact",
+    "forecast": "Gemini 1.5 Flash-8B had a $0.0375 input rate per million tokens for short prompts",
+    "locator": "Gemini 1.5 Flash 8B is $0.0375/mTok",
+    "result": "Supported",
+    "assessment": "Google lists this rate for prompts below 128K, including the small requests in the example.",
+    "sources": [
+      "https://simonwillison.net/2024/Dec/31/llms-in-2024/"
+    ],
+    "evidence": [
+      "https://developers.googleblog.com/en/gemini-15-flash-8b-is-now-generally-available-for-use/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2024-12-31",
+    "kind": "Fact",
+    "forecast": "Google announced the first Gemini model on December 7, 2023",
+    "locator": "Gemini 1.0 was announced on December 7th 2023",
+    "result": "Contradicted",
+    "assessment": "Google’s original introduction is dated December 6, 2023. We use the publisher’s date for the announcement. The difference is one day.",
+    "sources": [
+      "https://simonwillison.net/2024/Dec/31/llms-in-2024/"
+    ],
+    "evidence": [
+      "https://blog.google/technology/ai/google-gemini-ai/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2024-12-31",
+    "kind": "Fact",
+    "forecast": "ChatGPT voice conversations began rolling out in September 2023",
+    "locator": "The ability to talk to ChatGPT first arrived in September 2023",
+    "result": "Supported",
+    "assessment": "OpenAI announced the start of the rollout on September 25.",
+    "sources": [
+      "https://simonwillison.net/2024/Dec/31/llms-in-2024/"
+    ],
+    "evidence": [
+      "https://openai.com/index/chatgpt-can-now-see-hear-and-speak/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2024-12-31",
+    "kind": "Fact",
+    "forecast": "OpenAI announced GPT-4o on May 13, 2024",
+    "locator": "The May 13th announcement of GPT-4o",
+    "result": "Supported",
+    "assessment": "The original Hello GPT-4o post is dated May 13.",
+    "sources": [
+      "https://simonwillison.net/2024/Dec/31/llms-in-2024/"
+    ],
+    "evidence": [
+      "https://openai.com/index/hello-gpt-4o/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2024-12-31",
+    "kind": "Fact",
+    "forecast": "Mistral introduced Canvas in Le Chat in November 2024",
+    "locator": "Mistral Chat added it as a feature called Canvas in November",
+    "result": "Supported",
+    "assessment": "Mistral listed Canvas for in-line editing and export on November 18.",
+    "sources": [
+      "https://simonwillison.net/2024/Dec/31/llms-in-2024/"
+    ],
+    "evidence": [
+      "https://mistral.ai/news/mistral-chat/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2024-12-31",
+    "kind": "Fact",
+    "forecast": "OpenAI released o1-preview and o1-mini on September 12, 2024",
+    "locator": "initially released as o1-preview and o1-mini on September 12th",
+    "result": "Supported",
+    "assessment": "The dated launch note covers the two initial o1 variants together.",
+    "sources": [
+      "https://simonwillison.net/2024/Dec/31/llms-in-2024/"
+    ],
+    "evidence": [
+      "https://openai.com/index/introducing-openai-o1-preview/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2024-12-31",
+    "kind": "Fact",
+    "forecast": "QwQ-32B-Preview was released under Apache 2.0",
+    "locator": "their QwQ model on November 28th—under an Apache 2.0 license",
+    "result": "Supported",
+    "assessment": "The Qwen model card specifies Apache 2.0. Only the license is checked here.",
+    "sources": [
+      "https://simonwillison.net/2024/Dec/31/llms-in-2024/"
+    ],
+    "evidence": [
+      "https://huggingface.co/Qwen/QwQ-32B-Preview"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2024-12-31",
+    "kind": "Fact",
+    "forecast": "DeepSeek offered R1-Lite-Preview in chat on November 20, 2024",
+    "locator": "DeepSeek-R1-Lite-Preview model available to try out through their chat interface on November 20th",
+    "result": "Supported",
+    "assessment": "The developer release log lists November 20 and directs users to the chat service.",
+    "sources": [
+      "https://simonwillison.net/2024/Dec/31/llms-in-2024/"
+    ],
+    "evidence": [
+      "https://api-docs.deepseek.com/news/news1120"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2024-12-31",
+    "kind": "Fact",
+    "forecast": "The continuous latent space reasoning paper appeared in December 2024",
+    "locator": "Training Large Language Models to Reason in a Continuous Latent Space in December",
+    "result": "Supported",
+    "assessment": "The arXiv submission history dates the first version to December 9.",
+    "sources": [
+      "https://simonwillison.net/2024/Dec/31/llms-in-2024/"
+    ],
+    "evidence": [
+      "https://arxiv.org/abs/2412.06769"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2024-12-31",
+    "kind": "Fact",
+    "forecast": "DeepSeek reported 2,788,000 H800 GPU hours to train V3",
+    "locator": "trained on 2,788,000 H800 GPU hours",
+    "result": "Supported",
+    "assessment": "The technical report gives 2.788 million hours for the training run. This checks the published figure only.",
+    "sources": [
+      "https://simonwillison.net/2024/Dec/31/llms-in-2024/"
+    ],
+    "evidence": [
+      "https://arxiv.org/abs/2412.19437"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2024-12-31",
+    "kind": "Fact",
+    "forecast": "Meta reported over 25 million synthetic examples for Llama 3.3 fine-tuning",
+    "locator": "Llama 3.3 70B fine-tuning used over 25M synthetically generated examples",
+    "result": "Supported",
+    "assessment": "The training data section of the 70B model card specifies over 25 million examples.",
+    "sources": [
+      "https://simonwillison.net/2024/Dec/31/llms-in-2024/"
+    ],
+    "evidence": [
+      "https://github.com/meta-llama/llama-models/blob/main/models/llama3_3/MODEL_CARD.md#training-data"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2025-12-31",
+    "kind": "Fact",
+    "forecast": "Anthropic first offered Claude Code in February 2025",
+    "locator": "happened in February, with the quiet release of Claude Code",
+    "result": "Supported",
+    "assessment": "The February 24 announcement offered a limited research preview.",
+    "sources": [
+      "https://simonwillison.net/2025/Dec/31/the-year-in-llms/"
+    ],
+    "evidence": [
+      "https://www.anthropic.com/news/claude-3-7-sonnet"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2025-12-31",
+    "kind": "Fact",
+    "forecast": "Anthropic launched Claude Code on the web in October 2025",
+    "locator": "In October they repurposed that container sandbox infrastructure to launch Claude Code for web",
+    "result": "Supported",
+    "assessment": "Anthropic’s web release post is dated October 20. This check covers the release month.",
+    "sources": [
+      "https://simonwillison.net/2025/Dec/31/the-year-in-llms/"
+    ],
+    "evidence": [
+      "https://www.anthropic.com/news/claude-code-on-the-web"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2025-12-31",
+    "kind": "Fact",
+    "forecast": "OpenAI released its cloud Codex agent in May 2025",
+    "locator": "launched earlier in May 2025",
+    "result": "Supported",
+    "assessment": "OpenAI launched a research preview of the cloud agent on May 16.",
+    "sources": [
+      "https://simonwillison.net/2025/Dec/31/the-year-in-llms/"
+    ],
+    "evidence": [
+      "https://openai.com/index/introducing-codex/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2025-12-31",
+    "kind": "Fact",
+    "forecast": "Google opened Jules to the public in May 2025",
+    "locator": "Jules, also launched in May",
+    "result": "Supported",
+    "assessment": "Google announced public beta access to the coding agent on May 20.",
+    "sources": [
+      "https://simonwillison.net/2025/Dec/31/the-year-in-llms/"
+    ],
+    "evidence": [
+      "https://blog.google/technology/google-labs/jules/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2025-12-31",
+    "kind": "Fact",
+    "forecast": "OpenAI offered ChatGPT Pro for $200 per month",
+    "locator": "a similar $200 plan called ChatGPT Pro",
+    "result": "Supported",
+    "assessment": "The December 2024 introduction sets the monthly price at $200.",
+    "sources": [
+      "https://simonwillison.net/2025/Dec/31/the-year-in-llms/"
+    ],
+    "evidence": [
+      "https://openai.com/index/introducing-chatgpt-pro/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2025-12-31",
+    "kind": "Fact",
+    "forecast": "GPT-4o image generation in ChatGPT could transform uploaded images",
+    "locator": "new image generation available in ChatGPT with the key feature that you could upload your own images",
+    "result": "Supported",
+    "assessment": "OpenAI described transformations of uploaded images in its March 25, 2025 release.",
+    "sources": [
+      "https://simonwillison.net/2025/Dec/31/the-year-in-llms/"
+    ],
+    "evidence": [
+      "https://openai.com/index/introducing-4o-image-generation/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2025-12-31",
+    "kind": "Fact",
+    "forecast": "Google previewed native Gemini 2.0 Flash image generation in March 2025",
+    "locator": "Google previewed an early version of this in March",
+    "result": "Supported",
+    "assessment": "The developer post invited experimentation on March 12.",
+    "sources": [
+      "https://simonwillison.net/2025/Dec/31/the-year-in-llms/"
+    ],
+    "evidence": [
+      "https://developers.googleblog.com/en/experiment-with-gemini-20-flash-native-image-generation/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2025-12-31",
+    "kind": "Fact",
+    "forecast": "The Gemini image editing upgrade known as Nano Banana landed on August 26, 2025",
+    "locator": "The really good one landed on August 26th",
+    "result": "Supported",
+    "assessment": "Google announced the Gemini image editing upgrade on August 26.",
+    "sources": [
+      "https://simonwillison.net/2025/Dec/31/the-year-in-llms/"
+    ],
+    "evidence": [
+      "https://blog.google/products/gemini/updated-image-editing-model/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2025-12-31",
+    "kind": "Fact",
+    "forecast": "Google released Nano Banana Pro in November 2025",
+    "locator": "In November Google fully embraced the “Nano Banana” name with the release of Nano Banana Pro",
+    "result": "Supported",
+    "assessment": "The product announcement uses the Nano Banana Pro name on November 20.",
+    "sources": [
+      "https://simonwillison.net/2025/Dec/31/the-year-in-llms/"
+    ],
+    "evidence": [
+      "https://blog.google/technology/ai/nano-banana-pro/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2025-12-31",
+    "kind": "Fact",
+    "forecast": "Anthropic introduced the Model Context Protocol in November 2024",
+    "locator": "Anthropic introduced their Model Context Protocol specification in November 2024",
+    "result": "Supported",
+    "assessment": "The open standard was announced on November 25.",
+    "sources": [
+      "https://simonwillison.net/2025/Dec/31/the-year-in-llms/"
+    ],
+    "evidence": [
+      "https://www.anthropic.com/news/model-context-protocol"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2025-12-31",
+    "kind": "Fact",
+    "forecast": "Anthropic donated MCP to the Agentic AI Foundation in December 2025",
+    "locator": "MCP was donated to the new Agentic AI Foundation at the start of December",
+    "result": "Supported",
+    "assessment": "Anthropic announced the donation on December 9.",
+    "sources": [
+      "https://simonwillison.net/2025/Dec/31/the-year-in-llms/"
+    ],
+    "evidence": [
+      "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2025-12-31",
+    "kind": "Fact",
+    "forecast": "OpenAI launched ChatGPT Atlas in October 2025",
+    "locator": "OpenAI launched ChatGPT Atlas in October",
+    "result": "Supported",
+    "assessment": "OpenAI introduced its browser on October 21.",
+    "sources": [
+      "https://simonwillison.net/2025/Dec/31/the-year-in-llms/"
+    ],
+    "evidence": [
+      "https://openai.com/index/introducing-chatgpt-atlas/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "simon-willison",
+    "name": "Simon Willison",
+    "made": "2025-12-31",
+    "kind": "Fact",
+    "forecast": "Mistral released the 24B Mistral Small 3 model under Apache 2.0 in January 2025",
+    "locator": "in January Mistral released Mistral Small 3, an Apache 2 licensed 24B parameter model",
+    "result": "Supported",
+    "assessment": "Mistral’s January 30 announcement confirms the size and license in one release check.",
+    "sources": [
+      "https://simonwillison.net/2025/Dec/31/the-year-in-llms/"
+    ],
+    "evidence": [
+      "https://mistral.ai/news/mistral-small-3"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-07",
+    "kind": "Fact",
+    "forecast": "Arcee AI Trinity Large 400B has 60 main layers",
+    "locator": "Layer mix 45 sliding-window + 15 global",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-07. The model configuration lists num_hidden_layers = 60. Only the main stack is counted.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/arcee-ai-trinity-large-400b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/arcee-ai/Trinity-Large-Base/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-14",
+    "kind": "Fact",
+    "forecast": "DeepSeek R1 has 61 main layers",
+    "locator": "Layer mix 61 MLA",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-14. The model configuration lists num_hidden_layers = 61. Only the main stack is counted.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/deepseek-r1/"
+    ],
+    "evidence": [
+      "https://huggingface.co/deepseek-ai/DeepSeek-R1/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-11-26",
+    "kind": "Fact",
+    "forecast": "GPT-2 XL 1.5B has 48 main layers",
+    "locator": "Layer mix 48 MHA",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-11-26. The model configuration lists n_layer = 48. Only the main stack is counted.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/gpt-2-xl-1-5b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/openai-community/gpt2-xl/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-18",
+    "kind": "Fact",
+    "forecast": "GPT-OSS 120B has 36 main layers",
+    "locator": "Layer mix 18 sliding-window + 18 global",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-18. The model configuration lists num_hidden_layers = 36. Only the main stack is counted.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/gpt-oss-120b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/openai/gpt-oss-120b/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-10",
+    "kind": "Fact",
+    "forecast": "Instella-MoE 16B-A3B has 27 main layers",
+    "locator": "Layer mix 27 gated MLA (1 dense FFN + 26 MoE)",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-10. The model configuration lists num_hidden_layers = 27. Only the main stack is counted.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/instella-moe-16b-a3b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/amd/Instella-MoE-16B-A3B-Think/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-14",
+    "kind": "Fact",
+    "forecast": "Kimi K2 has 61 main layers",
+    "locator": "Layer mix 61 MLA",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-14. The model configuration lists num_hidden_layers = 61. Only the main stack is counted.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/kimi-k2/"
+    ],
+    "evidence": [
+      "https://huggingface.co/moonshotai/Kimi-K2-Base/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-14",
+    "kind": "Fact",
+    "forecast": "Kimi Linear 48B-A3B has 27 main layers",
+    "locator": "Layer mix 7 MLA + 20 Kimi Delta Attention",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-14. The model configuration lists num_hidden_layers = 27. Only the main stack is counted.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/kimi-linear-48b-a3b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/moonshotai/Kimi-Linear-48B-A3B-Base/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-04",
+    "kind": "Fact",
+    "forecast": "LFM2.5 1.2B has 16 main layers",
+    "locator": "Layer mix 10 LIV conv + 6 GQA",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-04. The model configuration lists num_hidden_layers = 16. Only the main stack is counted.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/lfm2-5-1-2b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-14",
+    "kind": "Fact",
+    "forecast": "Ling 2.5 1T has 80 main layers",
+    "locator": "Layer mix 10 MLA + 70 Lightning Attention",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-14. The model configuration lists num_hidden_layers = 80. Only the main stack is counted.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/ling-2-5-1t/"
+    ],
+    "evidence": [
+      "https://huggingface.co/inclusionAI/Ling-2.5-1T/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-07",
+    "kind": "Fact",
+    "forecast": "Nemotron 3 Nano 30B-A3B has 52 main layers",
+    "locator": "Layer mix 6 GQA + 23 Mamba-2 + 23 MoE",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-07. The model configuration lists num_hidden_layers = 52. Only the main stack is counted.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/nemotron-3-nano-30b-a3b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-04",
+    "kind": "Fact",
+    "forecast": "Qwen3 235B-A22B has 94 main layers",
+    "locator": "Layer mix 94 GQA",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-04. The model configuration lists num_hidden_layers = 94. Only the main stack is counted.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/qwen3-235b-a22b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/Qwen/Qwen3-235B-A22B/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-11-26",
+    "kind": "Fact",
+    "forecast": "SmolLM3 3B has 36 main layers",
+    "locator": "Layer mix 36 GQA",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-11-26. The model configuration lists num_hidden_layers = 36. Only the main stack is counted.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/smollm3-3b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/HuggingFaceTB/SmolLM3-3B-Base/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-14",
+    "kind": "Fact",
+    "forecast": "DeepSeek V4-Flash lists a context window of 1,048,576 tokens",
+    "locator": "Context (tokens) 1,048,576",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-14. The configuration sets max_position_embeddings to 1,048,576. This checks the configured length only.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/deepseek-v4-flash/"
+    ],
+    "evidence": [
+      "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-10",
+    "kind": "Fact",
+    "forecast": "DR-Tulu2 4B lists a context window of 262,144 tokens",
+    "locator": "Context (tokens) 262,144",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-10. The configuration sets text_config.max_position_embeddings to 262,144. This checks the configured length only.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/dr-tulu2-4b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/allenai/DR-Tulu2-4B/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-04",
+    "kind": "Fact",
+    "forecast": "Gemma 4 12B lists a context window of 262,144 tokens",
+    "locator": "Context (tokens) 262,144",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-04. The configuration sets text_config.max_position_embeddings to 262,144. This checks the configured length only.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/gemma-4-12b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/google/gemma-4-12B-it/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-07",
+    "kind": "Fact",
+    "forecast": "GLM-4.5 355B lists a context window of 131,072 tokens",
+    "locator": "Context (tokens) 131,072",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-07. The configuration sets max_position_embeddings to 131,072. This checks the configured length only.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/glm-4-5-355b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/zai-org/GLM-4.5/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-07",
+    "kind": "Fact",
+    "forecast": "GLM-5 744B lists a context window of 202,752 tokens",
+    "locator": "Context (tokens) 202,752",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-07. The configuration sets max_position_embeddings to 202,752. This checks the configured length only.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/glm-5-744b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/zai-org/GLM-5/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-10",
+    "kind": "Fact",
+    "forecast": "INTELLECT-3 lists a context window of 131,072 tokens",
+    "locator": "Context (tokens) 131,072",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-10. The configuration sets max_position_embeddings to 131,072. This checks the configured length only.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/intellect-3/"
+    ],
+    "evidence": [
+      "https://huggingface.co/PrimeIntellect/INTELLECT-3/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-10",
+    "kind": "Fact",
+    "forecast": "MiniMax M2 230B lists a context window of 196,608 tokens",
+    "locator": "Context (tokens) 196,608",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-10. The configuration sets max_position_embeddings to 196,608. This checks the configured length only.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/minimax-m2-230b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/MiniMaxAI/MiniMax-M2/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-04",
+    "kind": "Fact",
+    "forecast": "Nanbeige 4.1 3B lists a context window of 262,144 tokens",
+    "locator": "Context (tokens) 262,144",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-04. The configuration sets max_position_embeddings to 262,144. This checks the configured length only.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/nanbeige-4-1-3b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/Nanbeige/Nanbeige4.1-3B/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-04",
+    "kind": "Fact",
+    "forecast": "OLMo 2 7B lists a context window of 4,096 tokens",
+    "locator": "Context (tokens) 4,096",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-04. The configuration sets max_position_embeddings to 4,096. This checks the configured length only.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/olmo-2-7b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/allenai/OLMo-2-1124-7B-Instruct/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-07",
+    "kind": "Fact",
+    "forecast": "Sarvam 105B lists a context window of 131,072 tokens",
+    "locator": "Context (tokens) 131,072",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-07. The configuration sets max_position_embeddings to 131,072. This checks the configured length only.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/sarvam-105b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/sarvamai/sarvam-105b/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-10",
+    "kind": "Fact",
+    "forecast": "Xiaomi MiMo-V2-Flash 309B lists a context window of 262,144 tokens",
+    "locator": "Context (tokens) 262,144",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-10. The configuration sets max_position_embeddings to 262,144. This checks the configured length only.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/xiaomi-mimo-v2-flash-309b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/XiaomiMiMo/MiMo-V2-Flash/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-11-26",
+    "kind": "Fact",
+    "forecast": "Domyn Edge 3.93B uses grouped-query attention",
+    "locator": "Attention GQA",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-11-26. The text model has 32 query heads sharing 8 key/value heads, giving 4 queries per group.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/domyn-edge-3-93b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/domyn/Domyn-Edge-Base/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-04",
+    "kind": "Fact",
+    "forecast": "Granite 4.1 30B uses grouped-query attention",
+    "locator": "Attention GQA",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-04. The text model has 32 query heads sharing 8 key/value heads, giving 4 queries per group.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/granite-4-1-30b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/ibm-granite/granite-4.1-30b/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-11-26",
+    "kind": "Fact",
+    "forecast": "Mellum2 Thinking 12B-A2.5B uses grouped-query attention",
+    "locator": "Attention GQA",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-11-26. The text model has 32 query heads sharing 4 key/value heads, giving 8 queries per group.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/jetbrains-mellum2-thinking-12b-a2-5b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-04",
+    "kind": "Fact",
+    "forecast": "Mistral Small 3.1 24B uses grouped-query attention",
+    "locator": "Attention GQA",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-04. The text model has 32 query heads sharing 8 key/value heads, giving 4 queries per group.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/mistral-small-3-1-24b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Base-2503/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-04",
+    "kind": "Fact",
+    "forecast": "OLMo 3 32B uses grouped-query attention",
+    "locator": "Attention GQA",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-04. The text model has 40 query heads sharing 8 key/value heads, giving 5 queries per group.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/olmo-3-32b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/allenai/Olmo-3-32B-Think/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-04",
+    "kind": "Fact",
+    "forecast": "Phi-4 uses grouped-query attention",
+    "locator": "Attention GQA",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-04. The text model has 40 query heads sharing 10 key/value heads, giving 4 queries per group.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/phi-4/"
+    ],
+    "evidence": [
+      "https://huggingface.co/microsoft/phi-4/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sebastian-raschka",
+    "name": "Sebastian Raschka",
+    "made": "2026-12-04",
+    "kind": "Fact",
+    "forecast": "Qwen3 32B uses grouped-query attention",
+    "locator": "Attention GQA",
+    "result": "Supported",
+    "assessment": "Fact sheet revision dated 2026-12-04. The text model has 64 query heads sharing 8 key/value heads, giving 8 queries per group.",
+    "sources": [
+      "https://sebastianraschka.com/llm-architecture-gallery/models/qwen3-32b/"
+    ],
+    "evidence": [
+      "https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2024-04-25",
+    "kind": "Fact",
+    "forecast": "Gemini 1.5 Pro entered preview in February 2024",
+    "locator": "In February, we rolled out Gemini 1.5 Pro",
+    "result": "Supported",
+    "assessment": "The February 15 announcement offered limited preview access to developers and enterprise customers.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/163749-q1-2024/"
+    ],
+    "evidence": [
+      "https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2024-04-25",
+    "kind": "Fact",
+    "forecast": "Google introduced an AI Premium subscription with Gemini Advanced in Q1 2024",
+    "locator": "In Q1, we introduced a new AI premium plan with Gemini Advanced",
+    "result": "Supported",
+    "assessment": "The February 8 release bundled Gemini Advanced with the new Google One AI Premium plan.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/163749-q1-2024/"
+    ],
+    "evidence": [
+      "https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2024-04-25",
+    "kind": "Fact",
+    "forecast": "Google Cloud offered grounding with Google Search",
+    "locator": "Customers can also now ground their GenAI with Google Search",
+    "result": "Supported",
+    "assessment": "The April 16 Cloud Next recap described connecting customer AI workloads to Google Search.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/163749-q1-2024/"
+    ],
+    "evidence": [
+      "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-2024-recap-highlights/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2024-04-25",
+    "kind": "Fact",
+    "forecast": "Google announced an AI video creation app called Vids",
+    "locator": "We also announced Google Vids",
+    "result": "Supported",
+    "assessment": "The Workspace team presented Vids on April 9, 2024.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/163749-q1-2024/"
+    ],
+    "evidence": [
+      "https://blog.google/products-and-platforms/products/workspace/workspace-cloud-next-2024/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2024-04-25",
+    "kind": "Fact",
+    "forecast": "Google introduced AI add-ons for Workspace meetings and security",
+    "locator": "we introduced Gemini for meetings and messaging and Gemini Security for Workspace",
+    "result": "Supported",
+    "assessment": "The April 9 Workspace announcement includes both AI Meetings and Messaging and AI Security. The bundle counts once.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/163749-q1-2024/"
+    ],
+    "evidence": [
+      "https://blog.google/products-and-platforms/products/workspace/workspace-cloud-next-2024/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2024-07-23",
+    "kind": "Fact",
+    "forecast": "Google reported a 67% energy efficiency gain for Trillium over the previous TPU",
+    "locator": "67% more energy-efficient compared to TPU v5e",
+    "result": "Supported",
+    "assessment": "Google repeated the 67% figure in the December release. This is a company comparison without independent testing.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/188470-q2-2024/"
+    ],
+    "evidence": [
+      "https://blog.google/feed/trillium-tpus/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2024-07-23",
+    "kind": "Fact",
+    "forecast": "Pixel 8a uses Google Tensor G3",
+    "locator": "the new Pixel 8a, powered by our latest Google Tensor G3 chip",
+    "result": "Supported",
+    "assessment": "The May 7 announcement identifies Tensor G3 as the chip powering the phone and its AI features.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/188470-q2-2024/"
+    ],
+    "evidence": [
+      "https://blog.google/products-and-platforms/devices/pixel/pixel-8a-launch/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2024-10-29",
+    "kind": "Fact",
+    "forecast": "Google unveiled Pixel 9 phones with Gemini Nano",
+    "locator": "Pixel 9 series of devices featuring advanced AI models, including Gemini Nano",
+    "result": "Supported",
+    "assessment": "The August 13, 2024 launch describes Gemini Nano with multimodality on Tensor G4.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/215117-q3-2024/"
+    ],
+    "evidence": [
+      "https://blog.google/products-and-platforms/devices/pixel/google-pixel-9-pro-xl/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2025-02-04",
+    "kind": "Forecast",
+    "forecast": "Gemini 2.0 Flash will reach general availability on February 5, 2025",
+    "locator": "tomorrow we are making 2.0 Flash generally available for developers and customers",
+    "result": "Hit",
+    "assessment": "The February 4 call specified the next day. On February 5 Google announced general availability through the Gemini API in AI Studio and Vertex AI.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/239197-q4-2024/"
+    ],
+    "evidence": [
+      "https://blog.google/technology/google-deepmind/gemini-model-updates-february-2025/"
+    ],
+    "batch": "AI statements",
+    "year": 2025
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2025-02-04",
+    "kind": "Fact",
+    "forecast": "Google introduced Agentspace in Q4 2024",
+    "locator": "In Q4, we introduced Google Agent Space",
+    "result": "Supported",
+    "assessment": "Google Cloud introduced the enterprise search and agent product on December 13 under the spelling Agentspace.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/239197-q4-2024/"
+    ],
+    "evidence": [
+      "https://blog.google/feed/google-agentspace/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2025-02-04",
+    "kind": "Fact",
+    "forecast": "Google announced deeper Gemini integration on the Galaxy S25 series in January 2025",
+    "locator": "a deeper Gemini integration coming to the new Samsung Galaxy S25 series",
+    "result": "Supported",
+    "assessment": "The January 22 announcement describes opening Gemini with the side button on Samsung devices.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/239197-q4-2024/"
+    ],
+    "evidence": [
+      "https://blog.google/products-and-platforms/platforms/android/google-ai-samsung-galaxy-s25/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2025-02-04",
+    "kind": "Fact",
+    "forecast": "Google announced Android XR as a platform built around Gemini",
+    "locator": "We also recently announced Android XR",
+    "result": "Supported",
+    "assessment": "Google presented Android XR with Samsung and Qualcomm on December 12, 2024.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/239197-q4-2024/"
+    ],
+    "evidence": [
+      "https://blog.google/products-and-platforms/platforms/android/android-xr/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2025-02-04",
+    "kind": "Forecast",
+    "forecast": "Waymo will expand service to Austin and Atlanta in 2025 and Miami in 2026",
+    "locator": "including Austin and Atlanta this year and Miami next year",
+    "result": "Hit",
+    "assessment": "Alphabet’s next two calls reported Austin service and the June Atlanta launch. Waymo opened rides in Miami on January 22, 2026. All three cities count as one forecast based on company reports.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/239197-q4-2024/"
+    ],
+    "evidence": [
+      "https://stockanalysis.com/stocks/googl/transcripts/312617-q1-2025/",
+      "https://stockanalysis.com/stocks/googl/transcripts/338340-q2-2025/",
+      "https://waymo.com/blog/2026/01/miami-your-waymo-ride-is-ready/"
+    ],
+    "batch": "AI statements",
+    "year": 2026
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2025-04-24",
+    "kind": "Fact",
+    "forecast": "Google released Gemini 2.5 Pro in March 2025",
+    "locator": "We released Gemini 2.5 Pro last month",
+    "result": "Supported",
+    "assessment": "Google introduced the experimental model on March 25.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/312617-q1-2025/"
+    ],
+    "evidence": [
+      "https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2025-04-24",
+    "kind": "Fact",
+    "forecast": "Google introduced Gemini 2.5 Flash in the week before April 24, 2025",
+    "locator": "Last week, we introduced 2.5 Flash",
+    "result": "Supported",
+    "assessment": "The early version was announced April 17, seven days before the call.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/312617-q1-2025/"
+    ],
+    "evidence": [
+      "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-flash-preview/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2025-04-24",
+    "kind": "Fact",
+    "forecast": "Google released Gemma 3 in March 2025",
+    "locator": "we launched Gemma 3 last month",
+    "result": "Supported",
+    "assessment": "Google announced its open model family on March 12.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/312617-q1-2025/"
+    ],
+    "evidence": [
+      "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-3/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2025-04-24",
+    "kind": "Fact",
+    "forecast": "Google introduced a multi-agent research assistant called AI co-scientist",
+    "locator": "we launched AI CoScientist, a multi-agent AI research system",
+    "result": "Supported",
+    "assessment": "The February 19 announcement and Google Research description document the multi-agent system and early access for researchers.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/312617-q1-2025/"
+    ],
+    "evidence": [
+      "https://blog.google/feed/google-research-ai-co-scientist/",
+      "https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2025-04-24",
+    "kind": "Fact",
+    "forecast": "Google included Gemini Live on the Pixel 9a",
+    "locator": "the best of Google's AI offerings like Gemini Live",
+    "result": "Supported",
+    "assessment": "The March 19 Pixel 9a announcement lists Gemini Live voice interactions.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/312617-q1-2025/"
+    ],
+    "evidence": [
+      "https://blog.google/products-and-platforms/devices/pixel/google-pixel-9a/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2025-04-24",
+    "kind": "Fact",
+    "forecast": "Google introduced AI Mode in Search Labs in March 2025",
+    "locator": "in March, we released AI Mode, an experiment in labs",
+    "result": "Supported",
+    "assessment": "The March 5 announcement opened an early experiment in Labs.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/312617-q1-2025/"
+    ],
+    "evidence": [
+      "https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2025-07-23",
+    "kind": "Fact",
+    "forecast": "Gemini added photo-to-video generation",
+    "locator": "a feature in the Gemini App to turn photos into videos",
+    "result": "Supported",
+    "assessment": "Google announced the ability to turn still images into videos on July 10, 2025.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/338340-q2-2025/"
+    ],
+    "evidence": [
+      "https://blog.google/products-and-platforms/products/gemini/photo-to-video/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2025-07-23",
+    "kind": "Fact",
+    "forecast": "Google made its Agent Development Kit open source",
+    "locator": "We introduced an open-source agent development kit",
+    "result": "Supported",
+    "assessment": "Google publishes the Python implementation of ADK under Apache 2.0. This check covers the license only.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/338340-q2-2025/"
+    ],
+    "evidence": [
+      "https://github.com/google/adk-python"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2025-07-23",
+    "kind": "Fact",
+    "forecast": "Waymo initially offered teen accounts for ages 14–17 in Phoenix",
+    "locator": "Waymo also launched teen accounts, starting with riders aged 14- 17 in Phoenix",
+    "result": "Supported",
+    "assessment": "Waymo’s July 8 post records the original age range and Phoenix rollout. It later expanded eligibility to age 13.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/338340-q2-2025/"
+    ],
+    "evidence": [
+      "https://waymo.com/blog/2025/07/waymo-teen-accounts/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2025-10-29",
+    "kind": "Forecast",
+    "forecast": "Google will release Gemini 3 before the end of 2025",
+    "locator": "We are looking forward to the release of Gemini 3 later this year",
+    "result": "Hit",
+    "assessment": "On November 18 Google introduced Gemini 3 and opened developer access to Gemini 3 Pro.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/366282-q3-2025/"
+    ],
+    "evidence": [
+      "https://blog.google/products-and-platforms/products/gemini/gemini-3/",
+      "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers/"
+    ],
+    "batch": "AI statements",
+    "year": 2025
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2025-10-29",
+    "kind": "Fact",
+    "forecast": "Google unveiled the Pixel 10 series in August 2025",
+    "locator": "In August, at Made by Google, we unveiled our Pixel 10 series of devices",
+    "result": "Supported",
+    "assessment": "The August 20 launch describes the new phones and their on-device AI features.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/366282-q3-2025/"
+    ],
+    "evidence": [
+      "https://blog.google/products-and-platforms/devices/pixel/google-pixel-10-ai-features-updates/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2025-10-29",
+    "kind": "Fact",
+    "forecast": "Google launched Gemini Enterprise in October 2025",
+    "locator": "Earlier this month, we launched Gemini Enterprise",
+    "result": "Supported",
+    "assessment": "The October 9 announcement predates the October 29 call.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/366282-q3-2025/"
+    ],
+    "evidence": [
+      "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-enterprise-sundar-pichai/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2026-02-04",
+    "kind": "Fact",
+    "forecast": "Personal Intelligence debuted in both the Gemini app and Search AI Mode in January 2026",
+    "locator": "In January alone, we have launched personal intelligence in AI Mode in Search and the Gemini app",
+    "result": "Supported",
+    "assessment": "Google announced the Gemini rollout on January 14 and AI Mode on January 22. These launches were limited to eligible users.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/396697-q4-2025/"
+    ],
+    "evidence": [
+      "https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence/",
+      "https://blog.google/products-and-platforms/products/search/personal-intelligence-ai-mode-search/"
+    ],
+    "batch": "AI statements"
+  },
+  {
+    "id": "sundar-pichai",
+    "name": "Sundar Pichai",
+    "made": "2026-02-04",
+    "kind": "Fact",
+    "forecast": "Google announced Project Genie for interactive, AI-generated worlds",
+    "locator": "We announced Project Genie",
+    "result": "Supported",
+    "assessment": "The January 29, 2026 prototype announcement describes real-time interactive worlds powered by Genie 3.",
+    "sources": [
+      "https://stockanalysis.com/stocks/googl/transcripts/396697-q4-2025/"
+    ],
+    "evidence": [
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/"
+    ],
+    "batch": "AI statements"
+  }
+]

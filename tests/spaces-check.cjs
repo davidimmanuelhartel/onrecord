@@ -7,6 +7,8 @@ check("spaces", async (page) => {
         document.querySelector("nav").clientHeight,
     ),
   );
+  assert(await page.locator("[data-page=statements].on").isVisible());
+  assert(await page.locator("#records summary").first().isVisible());
   for (const tab of await page.locator("nav button").all()) {
     await tab.click();
     await tab.locator('xpath=self::*[@aria-current="page"]').waitFor();
@@ -14,19 +16,61 @@ check("spaces", async (page) => {
   }
   await page.click("[data-page=statements]");
   await page.waitForSelector("#records summary");
-  assert.equal(await page.locator("#records summary").count(), 20);
-  assert.match(await page.locator("#guide").innerText(), /^180 checks/);
+  assert.equal(await page.locator("#records summary").count(), 22);
+  assert.match(await page.locator("#guide").innerText(), /^268 checks/);
   await page.click("#explorer button:nth-child(2)");
-  assert.match(await page.locator("#guide").innerText(), /^112 checks/);
+  assert.match(await page.locator("#guide").innerText(), /^115 checks/);
   await page.click("#explorer button:nth-child(3)");
-  assert.match(await page.locator("#guide").innerText(), /^68 checks/);
+  assert.match(await page.locator("#guide").innerText(), /^153 checks/);
+  await page.click("#sample30");
+  assert.equal(await page.locator("#records summary").count(), 2);
+  assert.match(await page.innerText("#guide"), /^61 checks/);
+  await page.click('#explorer [data-index="1"]');
+  assert.equal(await page.locator("#records summary").count(), 1);
+  assert.match(await page.innerText("#records"), /Elon Musk/);
+  await page.click('#explorer [data-index="0"]');
+  assert.equal(await page.locator("#records summary").count(), 7);
+  assert.equal(await page.evaluate(() => location.hash), "#statements/30");
+  const ranks = page.locator("#records .rankNumber");
+  assert.deepEqual(await ranks.allTextContents(), [
+    "1",
+    "1",
+    "1",
+    "4",
+    "4",
+    "6",
+    "7",
+  ]);
+  const simon = page
+    .locator("#records details")
+    .filter({ hasText: "Simon Willison" });
+  await simon.locator("summary").click();
+  await simon.locator("article").first().waitFor();
+  assert.equal(await simon.locator("article").count(), 31);
+  assert.equal(
+    await simon.locator("article").filter({ hasText: "Contradicted" }).count(),
+    1,
+  );
+  assert(await page.evaluate(() => document.body.scrollWidth <= innerWidth));
+  await page.fill("#minChecks", "31");
+  assert.equal(await page.locator("#records summary").count(), 3);
+  await page.fill("#minChecks", "99");
+  assert.match(await page.innerText("#records"), /No matches/);
+  await page.click("#showAll");
+  assert.equal(await page.locator("#records summary").count(), 22);
+  await page.evaluate(() => {
+    location.hash = "statements/30/facts";
+  });
+  await page.waitForSelector("#sample30[aria-pressed=true]");
+  assert.equal(await page.inputValue("#minChecks"), "30");
+  assert.equal(await page.locator("#records summary").count(), 2);
   for (const key of ["politics", "business"]) {
     const button = page.locator(`[data-space="${key}"]`);
     assert(await button.isDisabled());
     assert.equal(await button.locator("em").innerText(), "Coming soon");
     await page.evaluate((hash) => (location.hash = hash), key);
-    await page.waitForSelector("#board");
-    assert(await page.locator("#explorer").isHidden());
+    await page.waitForSelector("#records summary");
+    assert(await page.locator("#explorer").isVisible());
     assert.equal(
       (await page.locator(".space.active").innerText()).trim(),
       "AI",
@@ -50,7 +94,7 @@ check(
     await page.click("#explorer button:nth-child(2)");
     assert.equal(await page.locator("#records article").count(), 21);
     await page.locator(".space").first().click();
-    await page.waitForSelector("#board");
+    await page.waitForSelector("#records summary");
   },
   "../artifacts/preview.html",
 );

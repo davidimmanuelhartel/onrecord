@@ -904,3 +904,118 @@ nav button:last-child {
   height: 3px;
   background: #368e89;
 }
+#explorer .filters {
+  align-items: center;
+}
+.minimum {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+}
+.minimum label {
+  font-size: 13px;
+  font-weight: 550;
+  letter-spacing: 0;
+  color: #425875;
+}
+#minChecks {
+  width: 75px;
+}
+#explorer .filters [aria-pressed="true"] {
+  background: #007569;
+  border-color: #007569;
+}
+#records.standings {
+  background: white;
+  border: 1px solid #dae2ec;
+  border-radius: 12px;
+  overflow: hidden;
+}
+#records.standings details {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  border-top: 1px solid #e3eaf3;
+  padding: 0;
+}
+#records.standings .rankColumns {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr) 150px 140px;
+  gap: 10px;
+  padding: 12px 20px;
+  align-items: center;
+}
+#records.standings div.rankColumns {
+  color: #50647e;
+  font-size: 12px;
+  font-weight: 600;
+  background: #f9fbfe;
+}
+#records.standings .rankColumns > :nth-child(n + 3) {
+  text-align: right;
+}
+#records.standings div.rankColumns span:last-child {
+  padding-right: 23px;
+}
+#records.standings .rankNumber {
+  color: #60748f;
+  font-weight: 500;
+  font-size: 14px;
+}
+#records.standings .fraction {
+  font-size: 14px;
+  font-weight: 550;
+}
+#records.standings summary:hover,
+#records.standings [open] summary {
+  background: #f2faf8;
+}
+#records.standings strong {
+  color: #007569;
+}
+#records.standings strong:after {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border: solid #698099;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+  margin: 0 2px 4px 12px;
+}
+#records.standings [open] strong:after {
+  transform: rotate(225deg);
+  margin-bottom: 1px;
+}
+#records.standings > p {
+  margin: 24px;
+}
+#records.standings article {
+  padding-inline: 24px;
+  background: #fbfcfe;
+}
+@media (max-width: 720px) {
+  .minimum {
+    margin: 5px 0 0;
+  }
+  #records.standings .rankColumns {
+    grid-template-columns: 20px minmax(0, 1fr) 65px 76px;
+    gap: 4px;
+    padding: 11px 9px;
+    font-size: 14px;
+  }
+  #records.standings .fraction,
+  #records.standings .rankNumber {
+    font-size: 13px;
+  }
+  #records.standings small {
+    font-size: 11px;
+  }
+  #records.standings strong:after {
+    margin-left: 6px;
+  }
+  #records.standings div.rankColumns span:last-child {
+    padding-right: 10px;
+  }
+}

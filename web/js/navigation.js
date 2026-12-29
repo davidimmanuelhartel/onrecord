@@ -19,10 +19,10 @@ function routeReg() {
     else t.removeAttribute("aria-current");
   }
   document.title = active.textContent + " | On Record";
-  rankingsPage.hidden = page !== "rankings";
+  rankingsPage.hidden = page !== "pilot";
   registry.hidden = page !== "forecasts";
   reader.hidden = !rankingsPage.hidden || !registry.hidden;
-  if (openResearch(key)) return;
+  if (openResearch(key, page)) return;
   if (!registry.hidden) {
     const person = watch.find(
       (r) =>

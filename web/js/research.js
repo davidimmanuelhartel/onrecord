@@ -7,9 +7,10 @@ for (const button of spaces) {
   button.onclick = () => goPage(key);
 }
 
-function openResearch(key) {
+function openResearch(key, page) {
   const root = document.getElementById("explorer"),
     outside = spaces.some((el) => !el.disabled && el.dataset.space === key);
+  if (!outside) key = page;
   document
     .querySelectorAll(".space")
     .forEach((el, i) =>
@@ -91,79 +92,20 @@ function openResearch(key) {
           '<button class="pill" data-index="' + i + '">' + v + "</button>",
       )
       .join("") +
-    '</div><p id="guide"></p><div id="records"></div>';
+    '</div><p id="guide" role="status"></p><div id="records"></div>';
+  const records = root.querySelector("#records");
+  scrollTo(0, 0);
+  if (ai) {
+    showStandings(root, records, clean, item);
+    return true;
+  }
   const render = (i) => {
     root
-      .querySelectorAll("button")
+      .querySelectorAll("[data-index]")
       .forEach((el, j) => el.setAttribute("aria-pressed", j === i));
     let note,
       html = "";
-    if (ai) {
-      const all = research.ai,
-        subset = all.filter((r) => !i || r[2] === ["", "Forecast", "Fact"][i]);
-      const groups = [...new Set(all.map((r) => r[0]))]
-        .map((name) => {
-          const rows = subset.filter((r) => r[0] === name),
-            n = rows.length,
-            ok = rows.filter((r) => ["Hit", "Supported"].includes(r[4])).length;
-          return { name, rows, n, ok, rate: n ? ok / n : -1 };
-        })
-        .sort(
-          (a, b) =>
-            b.rate - a.rate || b.n - a.n || a.name.localeCompare(b.name),
-        );
-      note =
-        subset.length +
-        " checks · " +
-        groups.filter((g) => g.n).length +
-        " people";
-      for (const qualified of [true, false]) {
-        html +=
-          "<h3>" +
-          (qualified ? "Ranked · 30+ checks" : "Unranked · under 30 checks") +
-          "</h3>";
-        const list = groups.filter((g) => g.n >= 30 === qualified);
-        if (!list.length) html += "<p>No one meets this threshold yet.</p>";
-        for (const { name, n, ok, rows, rate } of list) {
-          const facts = rows.filter((r) => r[2] === "Fact").length;
-          const pilot = scored(data).filter((r) => r.name === name);
-          const comparison =
-            i === 2 || !pilot.length
-              ? ""
-              : "Pilot forecasts " +
-                hits(pilot) +
-                "/" +
-                pilot.length +
-                " (" +
-                pct((100 * hits(pilot)) / pilot.length) +
-                ")";
-          html += card(
-            name,
-            n ? pct(rate * 100) : "—",
-            [
-              n ? ok + " of " + n + " correct" : "No checks",
-              !i &&
-                n > facts &&
-                n - facts + (n - facts === 1 ? " forecast" : " forecasts"),
-              !i && facts && facts + (facts === 1 ? " fact" : " facts"),
-            ]
-              .filter(Boolean)
-              .join(" · "),
-            (comparison ? "<article>" + comparison + "</article>" : "") +
-              (rows
-                .map(([_, date, type, text, status, quote, ...urls]) =>
-                  item(
-                    text + (quote ? " • " + quote : ""),
-                    [date, type, status].join(" · "),
-                    urls,
-                  ),
-                )
-                .join("") || "<p>No resolved statements in this view.</p>"),
-            100 * Math.max(0, rate),
-          );
-        }
-      }
-    } else if (politics) {
+    if (politics) {
       const rows = research.politics.filter((r) => r[0] === options[i]);
       note =
         rows.length +
@@ -264,12 +206,11 @@ function openResearch(key) {
       }
     }
     root.querySelector("#guide").textContent = note;
-    root.querySelector("#records").innerHTML = html;
+    records.innerHTML = html;
   };
   root
-    .querySelectorAll("button")
+    .querySelectorAll("[data-index]")
     .forEach((el, i) => (el.onclick = () => render(i)));
   render(0);
-  scrollTo(0, 0);
   return true;
 }
