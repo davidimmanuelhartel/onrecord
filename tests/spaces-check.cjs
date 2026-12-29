@@ -17,29 +17,41 @@ check("spaces", async (page) => {
   await page.click("[data-page=statements]");
   await page.waitForSelector("#records summary");
   assert.equal(await page.locator("#records summary").count(), 22);
-  assert.match(await page.locator("#guide").innerText(), /^268 checks/);
+  assert.match(await page.locator("#guide").innerText(), /^425 checks/);
   await page.click("#explorer button:nth-child(2)");
-  assert.match(await page.locator("#guide").innerText(), /^115 checks/);
+  assert.match(await page.locator("#guide").innerText(), /^179 checks/);
   await page.click("#explorer button:nth-child(3)");
-  assert.match(await page.locator("#guide").innerText(), /^153 checks/);
+  assert.match(await page.locator("#guide").innerText(), /^246 checks/);
   await page.click("#sample30");
   assert.equal(await page.locator("#records summary").count(), 2);
   assert.match(await page.innerText("#guide"), /^61 checks/);
   await page.click('#explorer [data-index="1"]');
-  assert.equal(await page.locator("#records summary").count(), 1);
+  assert.equal(await page.locator("#records summary").count(), 2);
   assert.match(await page.innerText("#records"), /Elon Musk/);
+  const su = page.locator("#records details").filter({ hasText: "Lisa Su" });
+  assert.match(await su.innerText(), /29 \/ 32/);
+  await su.locator("summary").click();
+  await su.locator("article").first().waitFor();
+  assert.equal(await su.locator("article").count(), 32);
+  assert.equal(
+    await su.locator("article").filter({ hasText: "Miss" }).count(),
+    3,
+  );
   await page.click('#explorer [data-index="0"]');
-  assert.equal(await page.locator("#records summary").count(), 7);
+  assert.equal(await page.locator("#records summary").count(), 10);
   assert.equal(await page.evaluate(() => location.hash), "#statements/30");
   const ranks = page.locator("#records .rankNumber");
   assert.deepEqual(await ranks.allTextContents(), [
     "1",
     "1",
     "1",
-    "4",
-    "4",
-    "6",
+    "1",
+    "5",
+    "5",
     "7",
+    "8",
+    "9",
+    "10",
   ]);
   const simon = page
     .locator("#records details")
@@ -53,7 +65,7 @@ check("spaces", async (page) => {
   );
   assert(await page.evaluate(() => document.body.scrollWidth <= innerWidth));
   await page.fill("#minChecks", "31");
-  assert.equal(await page.locator("#records summary").count(), 3);
+  assert.equal(await page.locator("#records summary").count(), 4);
   await page.fill("#minChecks", "99");
   assert.match(await page.innerText("#records"), /No matches/);
   await page.click("#showAll");

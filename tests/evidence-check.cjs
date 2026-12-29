@@ -2,8 +2,8 @@ const { check, assert } = require("./browser.cjs");
 check("evidence", async (p) => {
   await p.click('[data-page="pilot"]');
   assert.equal(await p.innerText("#shift"), "93 → 97 resolved forecasts");
-  assert.equal(await p.locator("#people16 button").count(), 15);
-  assert.equal(await p.innerText("#trackerCount"), "15 speakers · 119 reviews");
+  assert.equal(await p.locator("#people16 button").count(), 18);
+  assert.equal(await p.innerText("#trackerCount"), "18 speakers · 276 reviews");
   for (const person of await p.locator("#people16 button").all()) {
     await person.click();
     assert(await p.locator("#panel article a").count());

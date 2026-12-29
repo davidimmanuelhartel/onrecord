@@ -43,7 +43,7 @@ The test command rebuilds the site, checks SQLite and JSON consistency, and runs
 
 ## Data changes
 
-Edit inputs in `data/` and rebuild. The numbered intake and evidence files identify original research rounds. The baseline intentionally precedes later review batches. The AI expansion uses `claims16.json`. Only forecast hits and misses enter the ranking. Keep speaker IDs stable and update the historical tests when adding a new review round.
+Edit inputs in `data/` and rebuild. The numbered intake and evidence files identify original research rounds. The baseline intentionally precedes later review batches. The AI expansion uses `claims16.json`. Only forecast hits and misses enter the historical pilot. The combined ranking also counts resolved facts. Keep speaker IDs stable and update the historical tests when adding a new review round.
 
 Generated CSVs, ranked JSON and the SQLite register live in `artifacts/`. Keep the database across builds to retain protocol history. Increment the protocol version when changing registered rules. Neither generated directory is committed.
 
@@ -66,6 +66,32 @@ Run these optional commands from the repository root. Inspect generated reports 
 - `python3 -m research.review_archive` uses curl to check 460 passages against linked sources. Normalized offsets identify the first match. Repeated matches may need manual review.
 
 The collection pipeline and hosted submission service are outside this repository. No redistribution rights for third-party material are implied.
+
+## Follow-up search for 15 AI speakers
+
+Run `python3 -m research.forecast_search` with Poppler’s `pdftotext` installed.
+Use `--cache DIR` to read raw downloads named by source key. The command
+writes a fresh inventory and candidate excerpts to `artifacts/` only.
+
+- `data/forecast-screen.csv` records 580 speaker and source pairs. 541 yielded
+  enough text for screening, with 538 distinct text hashes. Others were missing
+  or too short after extraction. Shared interviews and mirrors can recur.
+- The screen searches CEO turns on earnings calls, TED transcripts, the opening
+  5,600 characters of newsletter letters, PDFs and selected public pages.
+  It flags sentences with timing and prediction terms. It misses some forecasts
+  and includes interviewers, quotes, and page navigation. Editors also looked
+  beyond the flagged sentences. Counts are search signals, not forecasts.
+- `data/forecast-search.json` contains the selected checks. Match the exact
+  passage to its speaker, check dates, distinguish plans from predictions,
+  and look for the same event in prior reviews before adding another record.
+  Each financial period or product outcome counts once per speaker. Scope
+  includes AI infrastructure and related businesses. Annual guidance can overlap
+  quarterly guidance. Scheduled events are much easier to observe than broad
+  technology trends. The five forecast categories describe this mix without
+  changing scores. Some outcomes use company reporting or self-assessments.
+- `data/forecast-leads.csv` keeps selected unresolved or excluded statements
+  and follow-up criteria separate from the ranking and the forecast register.
+  Neither file is a census of all statements by these speakers.
 
 ## International review
 

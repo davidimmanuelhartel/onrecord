@@ -1,0 +1,2844 @@
+[
+  {
+    "id": "K",
+    "name": "Andrej Karpathy",
+    "made": "2014-09-02",
+    "kind": "Fact",
+    "forecast": "ILSVRC classification used top-five error",
+    "locator": "teams have to predict 5 (out of 1000) classes",
+    "result": "Supported",
+    "assessment": "The classification protocol counts an error when the ground truth is absent from the five predictions.",
+    "sources": [
+      "https://karpathy.github.io/2014/09/02/what-i-learned-from-competing-against-a-convnet-on-imagenet/"
+    ],
+    "evidence": [
+      "https://arxiv.org/pdf/1409.0575"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "K",
+    "name": "Andrej Karpathy",
+    "made": "2014-09-02",
+    "kind": "Fact",
+    "forecast": "The ILSVRC classification training set had about 1.2 million images",
+    "locator": "1.2 million images in the training set",
+    "result": "Supported",
+    "assessment": "The benchmark paper lists approximately 1.2 million training images across 1,000 categories, separate from the test split.",
+    "sources": [
+      "https://karpathy.github.io/2014/09/02/what-i-learned-from-competing-against-a-convnet-on-imagenet/"
+    ],
+    "evidence": [
+      "https://arxiv.org/pdf/1409.0575"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "K",
+    "name": "Andrej Karpathy",
+    "made": "2015-05-21",
+    "kind": "Fact",
+    "forecast": "Karpathy trained a recurrent model for image captions",
+    "locator": "I trained my first recurrent network for Image Captioning",
+    "result": "Supported",
+    "assessment": "The 2014 paper with Li documents a multimodal recurrent network for image descriptions. The personal ordering of experiments is excluded.",
+    "sources": [
+      "https://karpathy.github.io/2015/05/21/rnn-effectiveness/"
+    ],
+    "evidence": [
+      "https://arxiv.org/abs/1412.2306"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "K",
+    "name": "Andrej Karpathy",
+    "made": "2015-05-21",
+    "kind": "Fact",
+    "forecast": "Recurrent networks could translate English to French",
+    "locator": "an RNN reads a sentence in English and then outputs a sentence in French",
+    "result": "Supported",
+    "assessment": "The 2014 sequence-to-sequence paper reports WMT English-to-French results using LSTMs.",
+    "sources": [
+      "https://karpathy.github.io/2015/05/21/rnn-effectiveness/"
+    ],
+    "evidence": [
+      "https://arxiv.org/abs/1409.3215"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "K",
+    "name": "Andrej Karpathy",
+    "made": "2015-10-25",
+    "kind": "Forecast",
+    "forecast": "Stanford will offer CS231n again beginning in January 2016",
+    "locator": "We will also be offering the class again starting January 2016",
+    "result": "Hit",
+    "assessment": "The archived course lists January–March 2016 and names Karpathy as an instructor.",
+    "sources": [
+      "https://karpathy.github.io/2015/10/25/selfie/"
+    ],
+    "evidence": [
+      "https://cs231n.stanford.edu/2016/"
+    ],
+    "batch": "Forecast search",
+    "year": 2016,
+    "category": "Events, courses and publications"
+  },
+  {
+    "id": "K",
+    "name": "Andrej Karpathy",
+    "made": "2016-05-31",
+    "kind": "Fact",
+    "forecast": "An AI system had beaten a world champion at Go",
+    "locator": "beating world champions at Go",
+    "result": "Supported",
+    "assessment": "DeepMind records AlphaGo’s March 2016 match win against Lee Sedol, winner of 18 world titles.",
+    "sources": [
+      "https://karpathy.github.io/2016/05/31/rl/"
+    ],
+    "evidence": [
+      "https://deepmind.google/research/breakthroughs/alphago/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "K",
+    "name": "Andrej Karpathy",
+    "made": "2016-05-31",
+    "kind": "Fact",
+    "forecast": "Deep reinforcement learning enabled Atari play from raw pixels",
+    "locator": "automatically learn to play ATARI games (from raw game pixels!)",
+    "result": "Supported",
+    "assessment": "The 2013 DeepMind paper describes training a Q-network from pixel inputs on seven games.",
+    "sources": [
+      "https://karpathy.github.io/2016/05/31/rl/"
+    ],
+    "evidence": [
+      "https://arxiv.org/abs/1312.5602"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2021-06-16",
+    "kind": "Forecast",
+    "forecast": "The data-centric AI competition will close on September 4, 2021",
+    "locator": "The competition will end on September 4, 2021",
+    "result": "Hit",
+    "assessment": "The competition archive lists September 4 at 6 pm PT. The October results confirm that submissions closed in early September.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-96/"
+    ],
+    "evidence": [
+      "https://https-deeplearning-ai.github.io/data-centric-comp/",
+      "https://www.deeplearning.ai/the-batch/issue-114/"
+    ],
+    "batch": "Forecast search",
+    "year": 2021,
+    "category": "Events, courses and publications"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2021-09-08",
+    "kind": "Forecast",
+    "forecast": "The NeurIPS Data-Centric AI Workshop will take place on December 14",
+    "locator": "NeurIPS Data-Centric AI Workshop , which will be held on December 14, 2021",
+    "result": "Hit",
+    "assessment": "The 2021 conference archive lists the workshop on December 14 with Ng among the organizers.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-108/"
+    ],
+    "evidence": [
+      "https://neurips.cc/virtual/2021/events/workshop"
+    ],
+    "batch": "Forecast search",
+    "year": 2021,
+    "category": "Events, courses and publications"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2022-08-03",
+    "kind": "Fact",
+    "forecast": "The third Machine Learning Specialization course covers reinforcement learning",
+    "locator": "Course 3 of the Machine Learning Specialization , which covers reinforcement learning",
+    "result": "Supported",
+    "assessment": "The Coursera syllabus includes deep reinforcement learning in the final course.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-156/"
+    ],
+    "evidence": [
+      "https://www.deeplearning.ai/courses/machine-learning-specialization/",
+      "https://www.coursera.org/learn/unsupervised-learning-recommenders-reinforcement-learning"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2022-09-14",
+    "kind": "Fact",
+    "forecast": "Stable Diffusion was publicly released as a text-to-image model",
+    "locator": "Stable Diffusion, an image generation model that takes a text prompt and produces an image",
+    "result": "Supported",
+    "assessment": "Stability AI announced the public release on August 22, 2022 and described the text input and image output.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-162/"
+    ],
+    "evidence": [
+      "https://stability.ai/news/stable-diffusion-public-release"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2023-05-03",
+    "kind": "Fact",
+    "forecast": "DeepLearning.AI partnered with OpenAI on its prompt engineering course",
+    "locator": "ChatGPT Prompt Engineering for Developers, created in collaboration with OpenAI",
+    "result": "Supported",
+    "assessment": "The course page identifies OpenAI as collaborator and names instructors Isa Fulford and Ng.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-195/"
+    ],
+    "evidence": [
+      "https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2023-05-10",
+    "kind": "Fact",
+    "forecast": "GPT-3.5 Turbo cost $0.002 per thousand tokens in May 2023",
+    "locator": "It costs $0.002 per 1,000 tokens",
+    "result": "Supported",
+    "assessment": "OpenAI’s launch pricing specified $0.002 per thousand tokens before the June change.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-196/"
+    ],
+    "evidence": [
+      "https://openai.com/index/introducing-chatgpt-and-whisper-apis/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2023-05-31",
+    "kind": "Fact",
+    "forecast": "DALL·E 2 used diffusion to generate images",
+    "locator": "Diffusion models enable Midjourney, DALL·E 2, and Stable Diffusion",
+    "result": "Supported",
+    "assessment": "OpenAI’s unCLIP paper describes its diffusion decoder. Only the documented DALL·E 2 architecture is checked.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-199/"
+    ],
+    "evidence": [
+      "https://arxiv.org/abs/2204.06125",
+      "https://openai.com/index/hierarchical-text-conditional-image-generation-with-clip-latents/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2023-05-31",
+    "kind": "Fact",
+    "forecast": "DeepLearning.AI offered three new courses on ChatGPT systems, LangChain and diffusion",
+    "locator": "three more short courses , available today",
+    "result": "Supported",
+    "assessment": "The three course pages confirm the bundled offering and instructors. We count the announcement once.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-199/"
+    ],
+    "evidence": [
+      "https://www.deeplearning.ai/short-courses/langchain-for-llm-application-development/",
+      "https://www.deeplearning.ai/short-courses/how-diffusion-models-work/",
+      "https://www.deeplearning.ai/short-courses/building-systems-with-chatgpt/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2023-06-21",
+    "kind": "Fact",
+    "forecast": "The Vision Transformer paper first appeared in 2020",
+    "locator": "The vision transformer paper was published in 2020",
+    "result": "Supported",
+    "assessment": "The first public preprint of An Image is Worth 16x16 Words was posted on October 22, 2020, before the ICLR 2021 proceedings.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-202/"
+    ],
+    "evidence": [
+      "https://arxiv.org/abs/2010.11929"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2023-08-30",
+    "kind": "Fact",
+    "forecast": "The original Transformer paper demonstrated machine translation",
+    "locator": "introduced a technique for mapping a sentence in one language to a translation in another",
+    "result": "Supported",
+    "assessment": "The paper reports English–German and English–French results on WMT 2014.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-212/"
+    ],
+    "evidence": [
+      "https://arxiv.org/abs/1706.03762"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2023-09-06",
+    "kind": "Fact",
+    "forecast": "Google Cloud co-developed a text embeddings course with DeepLearning.AI",
+    "locator": "developed in collaboration with Google Cloud and taught by Nikita Namjoshi and me",
+    "result": "Supported",
+    "assessment": "The catalog names Google Cloud and both instructors for Understanding and Applying Text Embeddings.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-213/"
+    ],
+    "evidence": [
+      "https://www.deeplearning.ai/short-courses/google-cloud-vertex-ai/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2023-09-27",
+    "kind": "Fact",
+    "forecast": "Ng had publicly described GPT-3 as a new direction for language applications in September 2020",
+    "locator": "GPT-3 is setting a new direction for building language models and applications",
+    "result": "Supported",
+    "assessment": "The September 23, 2020 letter in issue 58 contains these words. This checks the dated prior statement only.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-216/"
+    ],
+    "evidence": [
+      "https://www.deeplearning.ai/the-batch/issue-58/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2023-11-01",
+    "kind": "Fact",
+    "forecast": "Coursera offered Ng’s Generative AI for Everyone",
+    "locator": "launched “Generative AI for Everyone” on Coursera",
+    "result": "Supported",
+    "assessment": "The Coursera listing names Ng as instructor and DeepLearning.AI as provider.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-221/"
+    ],
+    "evidence": [
+      "https://www.coursera.org/learn/generative-ai-for-everyone"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2023-11-08",
+    "kind": "Fact",
+    "forecast": "OpenAI announced developer tools at DevDay",
+    "locator": "OpenAI held a developer day in which it announced numerous tools",
+    "result": "Supported",
+    "assessment": "The November 6 release lists the Assistants API, new API modalities and GPT-4 Turbo.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-222/"
+    ],
+    "evidence": [
+      "https://openai.com/index/new-models-and-developer-products-announced-at-devday/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2024-08-07",
+    "kind": "Forecast",
+    "forecast": "The last two AI Python for Beginners courses will be released in September 2024",
+    "locator": "the remaining two will be released in September",
+    "result": "Hit",
+    "assessment": "The early September newsletter reported both releases. The course catalog lists all four courses.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-261/"
+    ],
+    "evidence": [
+      "https://www.deeplearning.ai/the-batch/issue-265/",
+      "https://www.deeplearning.ai/short-courses/ai-python-for-beginners/"
+    ],
+    "batch": "Forecast search",
+    "year": 2024,
+    "category": "Events, courses and publications"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2024-08-28",
+    "kind": "Fact",
+    "forecast": "At an 80/20 input/output mix GPT-4o cost $4 per million tokens",
+    "locator": "GPT-4o tokens now cost $4 per million tokens",
+    "result": "Supported",
+    "assessment": "For the August 6 snapshot, 0.8 × $2.50 plus 0.2 × $10 gives $4 at standard rates.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-264/"
+    ],
+    "evidence": [
+      "https://openai.com/index/introducing-structured-outputs-in-the-api/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2024-10-09",
+    "kind": "Fact",
+    "forecast": "Baker, Hassabis and Jumper won the 2024 Chemistry Nobel",
+    "locator": "Demis Hassabis, John Jumper, and David Baker won the Chemistry Nobel Prize",
+    "result": "Supported",
+    "assessment": "The Nobel announcement credits computational protein design and protein structure prediction.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-270/"
+    ],
+    "evidence": [
+      "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2024-10-09",
+    "kind": "Fact",
+    "forecast": "Hinton and Hopfield won the 2024 Nobel Prize in Physics",
+    "locator": "Geoff Hinton and John Hopfield for winning the 2024 Physics Nobel Prize",
+    "result": "Supported",
+    "assessment": "The October 8 announcement credits both for discoveries and inventions enabling machine learning with artificial neural networks.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-270/"
+    ],
+    "evidence": [
+      "https://www.nobelprize.org/prizes/physics/2024/press-release/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2024-11-13",
+    "kind": "Fact",
+    "forecast": "Anthropic released a computer-use model supporting mouse clicks and keystrokes",
+    "locator": "using mouse-clicks and keystrokes to operate a computer",
+    "result": "Supported",
+    "assessment": "The October 2024 computer-use beta for Claude 3.5 Sonnet documents both interactions.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-275/"
+    ],
+    "evidence": [
+      "https://www.anthropic.com/news/3-5-models-and-computer-use"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2024-12-25",
+    "kind": "Fact",
+    "forecast": "GPT-4 was released in March 2023",
+    "locator": "GPT-4 was released March 2023",
+    "result": "Supported",
+    "assessment": "OpenAI’s initial GPT-4 release is dated March 14.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-281/"
+    ],
+    "evidence": [
+      "https://openai.com/index/gpt-4/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2025-01-29",
+    "kind": "Fact",
+    "forecast": "ChatGPT launched in November 2022",
+    "locator": "ChatGPT was launched in November 2022",
+    "result": "Supported",
+    "assessment": "OpenAI published its initial research preview on November 30.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-286/"
+    ],
+    "evidence": [
+      "https://openai.com/index/chatgpt/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2025-01-29",
+    "kind": "Fact",
+    "forecast": "DeepSeek released R1 weights under the MIT license",
+    "locator": "released as an open weight model with a permissive MIT license",
+    "result": "Supported",
+    "assessment": "The DeepSeek-R1 model card explicitly licenses the original R1 weights under MIT. Distilled variants have separate terms.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-286/"
+    ],
+    "evidence": [
+      "https://huggingface.co/deepseek-ai/DeepSeek-R1"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "N",
+    "name": "Andrew Ng",
+    "made": "2025-07-23",
+    "kind": "Forecast",
+    "forecast": "The AI coding Buildathon will take place on August 16, 2025",
+    "locator": "to be held in the San Francisco Bay Area on Saturday, August 16, 2025",
+    "result": "Hit",
+    "assessment": "On Wednesday August 20 Ng reported over 100 developers competed the preceding Saturday. This verifies the event date.",
+    "sources": [
+      "https://www.deeplearning.ai/the-batch/issue-311/"
+    ],
+    "evidence": [
+      "https://www.deeplearning.ai/the-batch/issue-315/"
+    ],
+    "batch": "Forecast search",
+    "year": 2025,
+    "category": "Events, courses and publications"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2023-04-27",
+    "kind": "Fact",
+    "forecast": "Amazon had already released second-generation Trainium by April 2023",
+    "locator": "we just released our second versions of both Trainium and Inferentia",
+    "result": "Contradicted",
+    "assessment": "Two transcripts record the claim that both chips had been released. Jassy still described Trainium2 as forthcoming in August 2024. AWS opened Trn2 instances on December 3, 2024. This checks public release as transcribed.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/51959-q1-2023/"
+    ],
+    "evidence": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/189873-q2-2024/",
+      "https://aws.amazon.com/blogs/aws/amazon-ec2-trn2-instances-and-trn2-ultraservers-for-aiml-training-and-inference-is-now-available/",
+      "https://www.fool.com/earnings/call-transcripts/2023/04/28/amazoncom-amzn-q1-2023-earnings-call-transcript/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2023-08-03",
+    "kind": "Fact",
+    "forecast": "Amazon announced Bedrock support for Cohere models and Claude 2",
+    "locator": "new models from Cohere, Anthropic's Claude 2",
+    "result": "Supported",
+    "assessment": "The AWS Summit update identifies Cohere and Anthropic’s Claude 2 among the additions.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/65572-q2-2023/"
+    ],
+    "evidence": [
+      "https://www.aboutamazon.com/news/aws/aws-summit-new-york-generative-ai"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2023-10-26",
+    "kind": "Forecast",
+    "forecast": "AWS will add Llama 2 to Bedrock in the weeks after its October 2023 call",
+    "locator": "imminent addition of Meta's Llama 2 model to Bedrock",
+    "result": "Hit",
+    "assessment": "AWS described the rollout as weeks away. It made Llama 2 Chat 13B available November 13, 18 days after the call.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/87106-q3-2023/"
+    ],
+    "evidence": [
+      "https://www.aboutamazon.com/news/aws/aws-amazon-bedrock-general-availability-generative-ai-innovations",
+      "https://aws.amazon.com/blogs/aws/amazon-bedrock-now-provides-access-to-llama-2-chat-13b-model/"
+    ],
+    "batch": "Forecast search",
+    "year": 2023,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2023-10-26",
+    "kind": "Forecast",
+    "forecast": "AWS will add subsequent Anthropic models to Bedrock",
+    "locator": "customers will gain access to future Anthropic models through Bedrock",
+    "result": "Hit",
+    "assessment": "After the October 2023 call AWS added Claude 3 in March 2024. This verifies model availability alone.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/87106-q3-2023/"
+    ],
+    "evidence": [
+      "https://www.aboutamazon.com/news/aws/amazon-bedrock-anthropic-ai-claude-3"
+    ],
+    "batch": "Forecast search",
+    "year": 2024,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2023-10-26",
+    "kind": "Fact",
+    "forecast": "Amazon Bedrock entered general availability in Q3 2023",
+    "locator": "general availability for Amazon Bedrock",
+    "result": "Supported",
+    "assessment": "AWS announced general availability September 28, after the earlier preview.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/87106-q3-2023/"
+    ],
+    "evidence": [
+      "https://www.aboutamazon.com/news/aws/aws-amazon-bedrock-general-availability-generative-ai-innovations"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2023-10-26",
+    "kind": "Fact",
+    "forecast": "Anthropic selected AWS as its primary cloud provider",
+    "locator": "Anthropic, chose AWS as its primary cloud provider",
+    "result": "Supported",
+    "assessment": "Anthropic’s September 25 announcement specifies AWS as the primary cloud for mission-critical workloads.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/87106-q3-2023/"
+    ],
+    "evidence": [
+      "https://www.anthropic.com/news/anthropic-amazon"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2024-02-01",
+    "kind": "Fact",
+    "forecast": "AWS unveiled Amazon Q at re:Invent 2023",
+    "locator": "At re:Invent, we launched Amazon Q",
+    "result": "Supported",
+    "assessment": "AWS introduced the generative assistant in preview on November 28.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/126592-q4-2023/"
+    ],
+    "evidence": [
+      "https://aws.amazon.com/blogs/aws/introducing-amazon-q-a-new-generative-ai-powered-assistant-preview/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2024-02-01",
+    "kind": "Fact",
+    "forecast": "Amazon opened a Rufus shopping assistant beta on February 1, 2024",
+    "locator": "This morning, we launched Rufus",
+    "result": "Supported",
+    "assessment": "Amazon’s same-day announcement specifies a limited mobile beta in the US.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/126592-q4-2023/"
+    ],
+    "evidence": [
+      "https://www.aboutamazon.com/news/retail/amazon-rufus"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2024-04-30",
+    "kind": "Fact",
+    "forecast": "AWS introduced Q Apps in preview on April 30, 2024",
+    "locator": "introduced today a powerful new capability called Q Apps",
+    "result": "Supported",
+    "assessment": "The launch post describes generating applications from natural-language instructions.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/164432-q1-2024/"
+    ],
+    "evidence": [
+      "https://www.aboutamazon.com/news/aws/amazon-q-generative-ai-assistant-aws"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2024-04-30",
+    "kind": "Forecast",
+    "forecast": "Amazon’s capital spending will rise significantly in 2024 amid demand for AWS and generative AI",
+    "locator": "meaningfully increase year-over-year capital expenditures in 2024",
+    "result": "Hit",
+    "assessment": "The 10-K reports cash capital expenditures of $77.7B versus $48.1B, up 62%. Amazon cites technology infrastructure mainly supporting AWS and fulfillment capacity. This checks total spending, without attributing the full change to AI.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/164432-q1-2024/"
+    ],
+    "evidence": [
+      "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm"
+    ],
+    "batch": "Forecast search",
+    "year": 2024,
+    "category": "Financial guidance"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2024-04-30",
+    "kind": "Fact",
+    "forecast": "Bedrock Custom Model Import supported SageMaker models",
+    "locator": "Custom Model Import makes it simple to import models from SageMaker",
+    "result": "Supported",
+    "assessment": "AWS describes bringing models customized in SageMaker into Bedrock. Ease of use is excluded.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/164432-q1-2024/"
+    ],
+    "evidence": [
+      "https://www.aboutamazon.com/news/aws/amazon-bedrock-new-innovations-generative-ai-applications"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2024-08-01",
+    "kind": "Fact",
+    "forecast": "AWS released SageMaker HyperPod for distributed training",
+    "locator": "most recently launched feature called HyperPods",
+    "result": "Supported",
+    "assessment": "The re:Invent 2023 archive lists SageMaker HyperPod as purpose-built infrastructure for distributed training.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/189873-q2-2024/"
+    ],
+    "evidence": [
+      "https://aws.amazon.com/blogs/aws/top-announcements-of-aws-reinvent-2023/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2024-10-31",
+    "kind": "Fact",
+    "forecast": "Amazon introduced AI Shopping Guides",
+    "locator": "recently debuted AI shopping guides",
+    "result": "Supported",
+    "assessment": "The October 9, 2024 release describes using generative AI in shopping guides for product research.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/218057-q3-2024/"
+    ],
+    "evidence": [
+      "https://www.aboutamazon.com/news/retail/amazon-ai-shopping-guides-product-research-recommendations"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2024-10-31",
+    "kind": "Fact",
+    "forecast": "Amazon introduced Project Amelia for sellers",
+    "locator": "launched Project Amelia, an AI assistant",
+    "result": "Supported",
+    "assessment": "The September 19, 2024 launch describes a generative AI assistant for sellers.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/218057-q3-2024/"
+    ],
+    "evidence": [
+      "https://www.aboutamazon.com/news/innovation-at-amazon/amazon-project-amelia"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2025-02-06",
+    "kind": "Fact",
+    "forecast": "Amazon launched the Nova model family on Bedrock",
+    "locator": "family of frontier models in Bedrock called Nova",
+    "result": "Supported",
+    "assessment": "The re:Invent announcement lists the original Nova foundation models offered on Bedrock.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/251273-q4-2024/"
+    ],
+    "evidence": [
+      "https://www.aboutamazon.com/news/aws/amazon-nova-artificial-intelligence-bedrock-aws"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2025-02-06",
+    "kind": "Forecast",
+    "forecast": "Project Rainier will deliver at least five times the compute of Anthropic’s previous training cluster",
+    "locator": "five times the number of exaflops",
+    "result": "Hit",
+    "assessment": "At deployment Amazon reported more than five times the compute used to train Anthropic’s prior models. This uses the company’s comparison, without an independent performance benchmark.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/251273-q4-2024/"
+    ],
+    "evidence": [
+      "https://www.aboutamazon.com/news/aws/aws-project-rainier-ai-trainium-chips-compute-cluster"
+    ],
+    "batch": "Forecast search",
+    "year": 2025,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2025-05-01",
+    "kind": "Fact",
+    "forecast": "AWS added Claude 3.7 Sonnet to Bedrock",
+    "locator": "adding Anthropic's Claude 3.7 Sonnet hybrid reasoning model",
+    "result": "Supported",
+    "assessment": "The model release lists Bedrock access for Anthropic’s hybrid reasoning model.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/313773-q1-2025/"
+    ],
+    "evidence": [
+      "https://www.aboutamazon.com/news/aws/claude-3-7-sonnet-anthropic-amazon-bedrock"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2025-05-01",
+    "kind": "Fact",
+    "forecast": "Amazon introduced Alexa+ in Q1 2025",
+    "locator": "in Q1, we introduced Alexa Plus",
+    "result": "Supported",
+    "assessment": "The February 26 post introduces the new generative AI assistant. This checks the unveiling only.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/313773-q1-2025/"
+    ],
+    "evidence": [
+      "https://www.aboutamazon.com/news/devices/new-alexa-tech-generative-artificial-intelligence"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2025-05-01",
+    "kind": "Fact",
+    "forecast": "Amazon previewed a browser agent called Nova Act",
+    "locator": "research preview of Amazon Nova Act",
+    "result": "Supported",
+    "assessment": "Amazon’s March 31, 2025 post describes the research preview and SDK for browser actions.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/313773-q1-2025/"
+    ],
+    "evidence": [
+      "https://www.aboutamazon.com/news/innovation-at-amazon/amazon-nova-website-sdk"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2025-07-31",
+    "kind": "Fact",
+    "forecast": "AWS released the Bedrock AgentCore preview",
+    "locator": "Bedrock just released Agent Core",
+    "result": "Supported",
+    "assessment": "AWS published the first preview on July 16, 2025 for deploying and operating agents.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/341150-q2-2025/"
+    ],
+    "evidence": [
+      "https://aws.amazon.com/blogs/aws/introducing-amazon-bedrock-agentcore-securely-deploy-and-operate-ai-agents-at-any-scale/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2025-07-31",
+    "kind": "Fact",
+    "forecast": "Amazon deployed DeepFleet for robot navigation",
+    "locator": "We rolled out Deep Fleet",
+    "result": "Supported",
+    "assessment": "Amazon’s operations overview documents integration of the fleet coordination model. The projected efficiency gain is excluded.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/341150-q2-2025/"
+    ],
+    "evidence": [
+      "https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model",
+      "https://www.aboutamazon.com/news/operations/amazon-robotics-robots-fulfillment-center"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2025-07-31",
+    "kind": "Fact",
+    "forecast": "Amazon deployed its millionth fulfillment robot",
+    "locator": "deployed our one millionth robot",
+    "result": "Supported",
+    "assessment": "Amazon Robotics reported the milestone on June 30, 2025. This is a company count.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/341150-q2-2025/"
+    ],
+    "evidence": [
+      "https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2025-10-30",
+    "kind": "Fact",
+    "forecast": "AWS introduced the open-source Strands Agents SDK",
+    "locator": "we launched Strands",
+    "result": "Supported",
+    "assessment": "The May 16 release documents the SDK and its model-driven approach.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/369430-q3-2025/"
+    ],
+    "evidence": [
+      "https://aws.amazon.com/blogs/opensource/introducing-strands-agents-an-open-source-ai-agents-sdk/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2025-10-30",
+    "kind": "Fact",
+    "forecast": "Amazon launched Quick Suite for workplace AI tasks",
+    "locator": "recently launched Quick Suite",
+    "result": "Supported",
+    "assessment": "The product announcement describes enterprise research, automation and visualization functions.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/369430-q3-2025/"
+    ],
+    "evidence": [
+      "https://www.aboutamazon.com/news/aws/amazon-quick-suite-agentic-ai-aws-work"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2026-02-05",
+    "kind": "Fact",
+    "forecast": "AWS and OpenAI announced an agreement in November 2025",
+    "locator": "announced an agreement with OpenAI in November",
+    "result": "Supported",
+    "assessment": "OpenAI’s November 3 announcement describes a multiyear strategic partnership with AWS.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/406163-q4-2025/"
+    ],
+    "evidence": [
+      "https://openai.com/index/aws-and-openai-partnership/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2026-02-05",
+    "kind": "Fact",
+    "forecast": "AWS introduced Nova Forge for customized models",
+    "locator": "we just launched Nova Forge",
+    "result": "Supported",
+    "assessment": "The re:Invent 2025 archive lists the program for building new models from Nova checkpoints.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/406163-q4-2025/"
+    ],
+    "evidence": [
+      "https://aws.amazon.com/blogs/aws/top-announcements-of-aws-reinvent-2025/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2026-02-05",
+    "kind": "Fact",
+    "forecast": "AWS introduced frontier agents at re:Invent 2025",
+    "locator": "we launched Frontier Agents",
+    "result": "Supported",
+    "assessment": "The December 2 announcement describes Kiro autonomous agent and other agents for long-running tasks.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/406163-q4-2025/"
+    ],
+    "evidence": [
+      "https://www.aboutamazon.com/news/aws/amazon-ai-frontier-agents-autonomous-kiro"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "andy-jassy",
+    "name": "Andy Jassy",
+    "made": "2026-04-29",
+    "kind": "Fact",
+    "forecast": "Amazon launched a Health AI assistant backed by One Medical",
+    "locator": "We launched Health AI",
+    "result": "Supported",
+    "assessment": "The One Medical announcement describes clinical support and access to the agent in the US.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amzn/transcripts/552741-q1-2026/"
+    ],
+    "evidence": [
+      "https://www.aboutamazon.com/news/retail/amazon-health-ai-agent-one-medical"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "D",
+    "name": "Dario Amodei",
+    "made": "2023-08-08",
+    "kind": "Fact",
+    "forecast": "OpenAI research on debate and amplification appeared in 2018",
+    "locator": "Back in 2018 when we wrote papers about those at OpenAI",
+    "result": "Supported",
+    "assessment": "AI Safety via Debate appeared in May and the supervised amplification paper in October. This checks publication chronology, not individual authorship.",
+    "sources": [
+      "https://www.dwarkesh.com/p/dario-amodei"
+    ],
+    "evidence": [
+      "https://arxiv.org/abs/1805.00899",
+      "https://arxiv.org/abs/1810.08575"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "D",
+    "name": "Dario Amodei",
+    "made": "2025-01",
+    "kind": "Fact",
+    "forecast": "A 2020 paper estimated roughly 1.68× annual progress on an image benchmark",
+    "locator": "algorithmic progress is ~1.68x/year",
+    "result": "Supported",
+    "assessment": "The AlexNet-level ImageNet study reports a doubling of compute efficiency every 16 months. Annualizing gives 2^(12/16) ≈ 1.68. This is a historical estimate for that benchmark.",
+    "sources": [
+      "https://www.darioamodei.com/post/on-deepseek-and-export-controls"
+    ],
+    "evidence": [
+      "https://arxiv.org/abs/2005.04305"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "D",
+    "name": "Dario Amodei",
+    "made": "2025-01",
+    "kind": "Fact",
+    "forecast": "DeepSeek followed V3 with R1 in January 2025",
+    "locator": "Then last week, they released “ R1 ”",
+    "result": "Supported",
+    "assessment": "DeepSeek’s original R1 repository dates from January 20. The essay provides month-level dating, so this checks release order and month.",
+    "sources": [
+      "https://www.darioamodei.com/post/on-deepseek-and-export-controls"
+    ],
+    "evidence": [
+      "https://huggingface.co/deepseek-ai/DeepSeek-R1"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "D",
+    "name": "Dario Amodei",
+    "made": "2025-01",
+    "kind": "Fact",
+    "forecast": "DeepSeek released V3 in December 2024",
+    "locator": "About a month ago, DeepSeek released a model called “ DeepSeek-V3",
+    "result": "Supported",
+    "assessment": "DeepSeek’s model repository dates from December 2024, the month before the essay.",
+    "sources": [
+      "https://www.darioamodei.com/post/on-deepseek-and-export-controls"
+    ],
+    "evidence": [
+      "https://huggingface.co/deepseek-ai/DeepSeek-V3"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "D",
+    "name": "Dario Amodei",
+    "made": "2025-01",
+    "kind": "Fact",
+    "forecast": "OpenAI released o1-preview in September 2024",
+    "locator": "OpenAI who released their o1-preview model in September",
+    "result": "Supported",
+    "assessment": "OpenAI dated the research preview September 12, 2024.",
+    "sources": [
+      "https://www.darioamodei.com/post/on-deepseek-and-export-controls"
+    ],
+    "evidence": [
+      "https://openai.com/index/introducing-openai-o1-preview/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "D",
+    "name": "Dario Amodei",
+    "made": "2025-04",
+    "kind": "Fact",
+    "forecast": "Anthropic extracted over 30 million features from Claude 3 Sonnet",
+    "locator": "over 30 million features in a medium-sized commercial model",
+    "result": "Supported",
+    "assessment": "Scaling Monosemanticity reports a 33,554,432-feature sparse autoencoder. This measures dictionary size, not the number of human-validated concepts.",
+    "sources": [
+      "https://www.darioamodei.com/post/the-urgency-of-interpretability"
+    ],
+    "evidence": [
+      "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "H",
+    "name": "Demis Hassabis",
+    "made": "2024-02-28",
+    "kind": "Fact",
+    "forecast": "AlphaZero played both Go and chess",
+    "locator": "AlphaZero, our system to play Go and chess",
+    "result": "Supported",
+    "assessment": "The team reported results on both games as well as shogi. This does not test the wider generality of the method.",
+    "sources": [
+      "https://www.dwarkesh.com/p/demis-hassabis"
+    ],
+    "evidence": [
+      "https://arxiv.org/abs/1712.01815",
+      "https://deepmind.google/blog/alphazero-shedding-new-light-on-chess-shogi-and-go/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "H",
+    "name": "Demis Hassabis",
+    "made": "2024-02-28",
+    "kind": "Fact",
+    "forecast": "DeepMind started in 2010",
+    "locator": "when we started DeepMind back in 2010",
+    "result": "Supported",
+    "assessment": "Google DeepMind’s history dates the original research lab to 2010.",
+    "sources": [
+      "https://www.dwarkesh.com/p/demis-hassabis"
+    ],
+    "evidence": [
+      "https://deepmind.google/about/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "H",
+    "name": "Demis Hassabis",
+    "made": "2024-02-28",
+    "kind": "Fact",
+    "forecast": "DeepMind trained an agent on raw Atari pixels",
+    "locator": "playing Atari games just from the pixels",
+    "result": "Supported",
+    "assessment": "The 2013 DQN paper describes pixel inputs and evaluation on seven Atari games.",
+    "sources": [
+      "https://www.dwarkesh.com/p/demis-hassabis"
+    ],
+    "evidence": [
+      "https://arxiv.org/abs/1312.5602"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "H",
+    "name": "Demis Hassabis",
+    "made": "2024-02-28",
+    "kind": "Forecast",
+    "forecast": "DeepMind will publish technical work on responsible scaling within months",
+    "locator": "technical papers that we’ll be putting out in the next few months",
+    "result": "Hit",
+    "assessment": "On May 17, 79 days later, DeepMind published its Frontier Safety Framework with a technical report on capability evaluations and mitigation thresholds.",
+    "sources": [
+      "https://www.dwarkesh.com/p/demis-hassabis"
+    ],
+    "evidence": [
+      "https://deepmind.google/blog/introducing-the-frontier-safety-framework/"
+    ],
+    "batch": "Forecast search",
+    "year": 2024,
+    "category": "Events, courses and publications"
+  },
+  {
+    "id": "F",
+    "name": "Fei-Fei Li",
+    "made": "2015-03-23",
+    "kind": "Fact",
+    "forecast": "Li’s group applied computer vision to millions of US street images",
+    "locator": "millions of Google Street View images across hundreds of American cities",
+    "result": "Supported",
+    "assessment": "The published research reports 50 million Google Street View images covering 200 American cities. This verifies the scale of the project.",
+    "sources": [
+      "https://www.ted.com/talks/fei_fei_li_how_we_re_teaching_computers_to_understand_pictures/transcript"
+    ],
+    "evidence": [
+      "https://arxiv.org/abs/1702.06683"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "F",
+    "name": "Fei-Fei Li",
+    "made": "2015-03-23",
+    "kind": "Fact",
+    "forecast": "Li’s team generated natural-language descriptions from images",
+    "locator": "tell us a simple story when seeing a picture",
+    "result": "Supported",
+    "assessment": "Karpathy and Li’s paper describes a multimodal recurrent network that produced image descriptions.",
+    "sources": [
+      "https://www.ted.com/talks/fei_fei_li_how_we_re_teaching_computers_to_understand_pictures/transcript"
+    ],
+    "evidence": [
+      "https://arxiv.org/abs/1412.2306"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "F",
+    "name": "Fei-Fei Li",
+    "made": "2024-05-15",
+    "kind": "Fact",
+    "forecast": "Diffusion models can generate images and videos from text",
+    "locator": "take human-prompted sentences and turn them into photos and videos",
+    "result": "Supported",
+    "assessment": "Imagen and Imagen Video document text-conditioned diffusion for still images and video respectively.",
+    "sources": [
+      "https://www.ted.com/talks/fei_fei_li_with_spatial_intelligence_ai_will_understand_the_real_world/transcript"
+    ],
+    "evidence": [
+      "https://arxiv.org/abs/2210.02303",
+      "https://arxiv.org/abs/2205.11487"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "F",
+    "name": "Fei-Fei Li",
+    "made": "2024-05-15",
+    "kind": "Fact",
+    "forecast": "Google researchers reconstructed scenes from multiple photographs",
+    "locator": "take a bunch of photos and translate that into 3D space",
+    "result": "Supported",
+    "assessment": "Mip-NeRF 360 describes reconstructing unbounded scenes from posed images and synthesizing new views.",
+    "sources": [
+      "https://www.ted.com/talks/fei_fei_li_with_spatial_intelligence_ai_will_understand_the_real_world/transcript"
+    ],
+    "evidence": [
+      "https://arxiv.org/abs/2111.12077"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "F",
+    "name": "Fei-Fei Li",
+    "made": "2024-05-15",
+    "kind": "Fact",
+    "forecast": "Li and collaborators developed single-image 3D reconstruction",
+    "locator": "takes one input image and turn that into 3D shape",
+    "result": "Supported",
+    "assessment": "The 3D-R2N2 paper by Choy and colleagues including Li reports voxel reconstruction from one or multiple images.",
+    "sources": [
+      "https://www.ted.com/talks/fei_fei_li_with_spatial_intelligence_ai_will_understand_the_real_world/transcript"
+    ],
+    "evidence": [
+      "https://arxiv.org/abs/1604.00449"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "T",
+    "name": "Geoffrey Hinton",
+    "made": "2024-12-08",
+    "kind": "Fact",
+    "forecast": "An RBM can update hidden units in parallel given the visible layer",
+    "locator": "hidden neurons in parallel",
+    "result": "Supported",
+    "assessment": "The practical guide describes parallel hidden updates conditional on the visible vector, followed by parallel visible updates.",
+    "sources": [
+      "https://www.nobelprize.org/uploads/2024/12/hinton-lecture.pdf"
+    ],
+    "evidence": [
+      "https://www.cs.toronto.edu/~hinton/absps/guideTR.pdf"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "T",
+    "name": "Geoffrey Hinton",
+    "made": "2024-12-08",
+    "kind": "Fact",
+    "forecast": "Boltzmann machines can generate images with stochastic binary units",
+    "locator": "Generating a binary image with stochastic binary neurons",
+    "result": "Supported",
+    "assessment": "The Boltzmann model uses stochastic updates. The practical RBM guide describes binary image data and sampling.",
+    "sources": [
+      "https://www.nobelprize.org/uploads/2024/12/hinton-lecture.pdf"
+    ],
+    "evidence": [
+      "https://en.wikipedia.org/wiki/Boltzmann_machine",
+      "https://www.cs.toronto.edu/~hinton/absps/guideTR.pdf"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "T",
+    "name": "Geoffrey Hinton",
+    "made": "2024-12-08",
+    "kind": "Fact",
+    "forecast": "Contrastive divergence shortens RBM training",
+    "locator": "Contrastive divergence: A very surprising short-cut",
+    "result": "Supported",
+    "assessment": "The practical guide explains using a short Gibbs chain beginning at the data instead of waiting for equilibrium.",
+    "sources": [
+      "https://www.nobelprize.org/uploads/2024/12/hinton-lecture.pdf"
+    ],
+    "evidence": [
+      "https://www.cs.toronto.edu/~hinton/absps/guideTR.pdf"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "T",
+    "name": "Geoffrey Hinton",
+    "made": "2024-12-08",
+    "kind": "Fact",
+    "forecast": "Stacked RBMs can be trained one layer at a time",
+    "locator": "Then treat the states of the hidden neurons as data",
+    "result": "Supported",
+    "assessment": "The 2006 deep belief network paper describes greedy layerwise training using the preceding layer’s representation.",
+    "sources": [
+      "https://www.nobelprize.org/uploads/2024/12/hinton-lecture.pdf"
+    ],
+    "evidence": [
+      "https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "T",
+    "name": "Geoffrey Hinton",
+    "made": "2024-12-08",
+    "kind": "Fact",
+    "forecast": "The discrete Hopfield network has binary neurons and symmetric weights",
+    "locator": "The neurons are binary and the weighted connections are symmetric",
+    "result": "Supported",
+    "assessment": "The discrete network description specifies two states per unit and equal weights in both directions.",
+    "sources": [
+      "https://www.nobelprize.org/uploads/2024/12/hinton-lecture.pdf"
+    ],
+    "evidence": [
+      "https://en.wikipedia.org/wiki/Hopfield_network"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "Y",
+    "name": "Jensen Huang",
+    "made": "2021-08-18",
+    "kind": "Fact",
+    "forecast": "NVIDIA announced Base Command and Fleet Command in fiscal Q2 2022",
+    "locator": "announced NVIDIA Base Command and Fleet Command",
+    "result": "Supported",
+    "assessment": "The quarterly release lists both the training platform and the edge AI management service.",
+    "sources": [
+      "https://stockanalysis.com/stocks/nvda/transcripts/8301-q2-2022/"
+    ],
+    "evidence": [
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2022"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "Y",
+    "name": "Jensen Huang",
+    "made": "2021-11-17",
+    "kind": "Fact",
+    "forecast": "Triton added distributed inference across multiple GPUs",
+    "locator": "Triton now also supports multi-GPU",
+    "result": "Supported",
+    "assessment": "The Q3 FY2022 product update documents multi-GPU and multinode distributed inference.",
+    "sources": [
+      "https://stockanalysis.com/stocks/nvda/transcripts/10921-q3-2022/"
+    ],
+    "evidence": [
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2022"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "Y",
+    "name": "Jensen Huang",
+    "made": "2022-02-16",
+    "kind": "Forecast",
+    "forecast": "NVIDIA will launch Grace CPU technology in H1 2023",
+    "locator": "launch our Arm-based Grace CPU, targeting giant AI and HPC workloads in the first half of next year",
+    "result": "Hit",
+    "assessment": "NVIDIA announced full production of Grace in the GH200 superchip on May 28. This measures the CPU reaching production in an AI system, not standalone retail availability.",
+    "sources": [
+      "https://stockanalysis.com/stocks/nvda/transcripts/14719-q4-2022/"
+    ],
+    "evidence": [
+      "https://nvidianews.nvidia.com/news/nvidia-grace-hopper-superchips-designed-for-accelerated-generative-ai-enter-full-production",
+      "https://stockanalysis.com/stocks/nvda/transcripts/71056-q2-2024/"
+    ],
+    "batch": "Forecast search",
+    "year": 2023,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "Y",
+    "name": "Jensen Huang",
+    "made": "2022-05-25",
+    "kind": "Forecast",
+    "forecast": "NVIDIA Data Center will set another revenue record in fiscal Q2 2023",
+    "locator": "We expect to have another record quarter this quarter",
+    "result": "Hit",
+    "assessment": "The preceding sentence identifies Data Center. Revenue grew from the prior record of $3.75B to $3.81B, confirmed as a record on the next call.",
+    "sources": [
+      "https://stockanalysis.com/stocks/nvda/transcripts/22390-q1-2023/"
+    ],
+    "evidence": [
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2023",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2023",
+      "https://stockanalysis.com/stocks/nvda/transcripts/27429-q2-2023/"
+    ],
+    "batch": "Forecast search",
+    "year": 2022,
+    "category": "Financial guidance"
+  },
+  {
+    "id": "Y",
+    "name": "Jensen Huang",
+    "made": "2022-11-16",
+    "kind": "Fact",
+    "forecast": "NVIDIA and Microsoft announced an AI infrastructure collaboration",
+    "locator": "we announced that Microsoft and ourselves",
+    "result": "Supported",
+    "assessment": "The Q3 FY2023 release documents the multiyear agreement to train, deploy and scale AI.",
+    "sources": [
+      "https://stockanalysis.com/stocks/nvda/transcripts/27430-q3-2023/"
+    ],
+    "evidence": [
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2023"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "Y",
+    "name": "Jensen Huang",
+    "made": "2022-11-16",
+    "kind": "Fact",
+    "forecast": "NVIDIA announced NeMo and BioNeMo cloud services",
+    "locator": "NeMo large language model and BioNeMo",
+    "result": "Supported",
+    "assessment": "The quarterly product update names both services for adapting and deploying language models.",
+    "sources": [
+      "https://stockanalysis.com/stocks/nvda/transcripts/27430-q3-2023/"
+    ],
+    "evidence": [
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2023"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "Y",
+    "name": "Jensen Huang",
+    "made": "2022-11-16",
+    "kind": "Fact",
+    "forecast": "NVIDIA offered Omniverse Cloud for simulation",
+    "locator": "Omniverse is now available in the cloud",
+    "result": "Supported",
+    "assessment": "The fiscal Q3 update includes Omniverse Cloud among the new services.",
+    "sources": [
+      "https://stockanalysis.com/stocks/nvda/transcripts/27430-q3-2023/"
+    ],
+    "evidence": [
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2023"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "Y",
+    "name": "Jensen Huang",
+    "made": "2023-02-22",
+    "kind": "Forecast",
+    "forecast": "NVIDIA will detail its AI cloud service at GTC in March 2023",
+    "locator": "share more details about NVIDIA AI cloud services at our upcoming GTC",
+    "result": "Hit",
+    "assessment": "The March 21 GTC announcement detailed DGX Cloud, its pricing, hardware and hosting partners.",
+    "sources": [
+      "https://stockanalysis.com/stocks/nvda/transcripts/45330-q4-2023/"
+    ],
+    "evidence": [
+      "https://nvidianews.nvidia.com/news/nvidia-launches-dgx-cloud-giving-every-enterprise-instant-access-to-ai-supercomputer-from-a-browser"
+    ],
+    "batch": "Forecast search",
+    "year": 2023,
+    "category": "Events, courses and publications"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2020-04-28",
+    "kind": "Forecast",
+    "forecast": "El Capitan will be deployed in early 2023",
+    "locator": "when it is deployed in early 2023",
+    "result": "Miss",
+    "assessment": "Lawrence Livermore dates deployment to 2024. AMD only began shipping MI300A units for this machine in October 2023. This checks timing only.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/24539-q1-2020/"
+    ],
+    "evidence": [
+      "https://asc.llnl.gov/exascale/el-capitan",
+      "https://stockanalysis.com/stocks/amd/transcripts/86254-q3-2023/"
+    ],
+    "batch": "Forecast search",
+    "year": 2023,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2020-07-28",
+    "kind": "Forecast",
+    "forecast": "AMD will begin Milan server CPU shipments in late 2020",
+    "locator": "begin shipping our next-generation Milan server processor featuring Zen 3 late this year",
+    "result": "Hit",
+    "assessment": "AMD reported initial shipments to cloud and high-performance computing customers in Q4. The later public launch is a separate milestone and is not scored.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/24538-q2-2020/"
+    ],
+    "evidence": [
+      "https://stockanalysis.com/stocks/amd/transcripts/24536-q4-2020/"
+    ],
+    "batch": "Forecast search",
+    "year": 2020,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2020-07-28",
+    "kind": "Forecast",
+    "forecast": "AMD will launch CDNA in the second half of 2020",
+    "locator": "we launch our new CDNA data center GPU architecture",
+    "result": "Hit",
+    "assessment": "AMD introduced the MI100 on November 16 as its first CDNA accelerator for compute and machine learning.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/24538-q2-2020/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/980/amd-epyc-processors-and-new-amd-instinct-mi100-accelerator-redefine-performance-for-hpc-and-scientific-research"
+    ],
+    "batch": "Forecast search",
+    "year": 2020,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2021-01-26",
+    "kind": "Forecast",
+    "forecast": "AMD will close the Xilinx acquisition by the end of 2021",
+    "locator": "remain on track to close the transaction by the end of 2021",
+    "result": "Miss",
+    "assessment": "AMD closed on February 14, 2022, after the deadline. The acquisition supplied the AI engine AMD integrated into Ryzen. Later revised guidance is not counted again.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/24536-q4-2020/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1047/amd-completes-acquisition-of-xilinx",
+      "https://stockanalysis.com/stocks/amd/transcripts/42551-q4-2022/"
+    ],
+    "batch": "Forecast search",
+    "year": 2021,
+    "category": "Acquisitions"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2021-04-27",
+    "kind": "Forecast",
+    "forecast": "Frontier will pair AMD CPUs with AMD GPUs",
+    "locator": "Frontier will use next generation AMD CPUs, GPUs, and software",
+    "result": "Hit",
+    "assessment": "The June 2022 TOP500 entry records EPYC processors and Instinct MI250X accelerators. This checks the hardware configuration at deployment.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/1781-q1-2021/"
+    ],
+    "evidence": [
+      "https://www.top500.org/lists/top500/2022/06/"
+    ],
+    "batch": "Forecast search",
+    "year": 2022,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2021-07-27",
+    "kind": "Forecast",
+    "forecast": "AMD data center sales will outgrow company sales in 2021",
+    "locator": "data center revenue to continue growing faster than overall revenue",
+    "result": "Hit",
+    "assessment": "The year-end call reported data center revenue more than doubled, versus 68% corporate growth. The comparison uses the business definition in the 2021 call.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/1540-q2-2021/"
+    ],
+    "evidence": [
+      "https://stockanalysis.com/stocks/amd/transcripts/13671-q4-2021/",
+      "https://ir.amd.com/news-events/press-releases/detail/1044/amd-reports-fourth-quarter-and-full-year-2021-financial-results"
+    ],
+    "batch": "Forecast search",
+    "year": 2021,
+    "category": "Financial guidance"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2022-02-01",
+    "kind": "Forecast",
+    "forecast": "AMD Data Center sales will grow significantly in 2022",
+    "locator": "we expect 2022 to be another year of significant growth",
+    "result": "Hit",
+    "assessment": "The full-year results show $6.043B versus $3.694B under the comparable segment definition, an increase of 64%.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/13671-q4-2021/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1115/amd-reports-fourth-quarter-and-full-year-2022-financial-results"
+    ],
+    "batch": "Forecast search",
+    "year": 2022,
+    "category": "Financial guidance"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2022-02-01",
+    "kind": "Fact",
+    "forecast": "AMD launched the MI200 accelerator family in 2021",
+    "locator": "we launched the MI200 family",
+    "result": "Supported",
+    "assessment": "AMD introduced the CDNA 2 family including MI250X in November 2021.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/13671-q4-2021/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1032/new-amd-instinct-mi200-series-accelerators-bring-leadership-hpc-and-ai-performance-to-power-exascale-systems-and-more"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2022-05-03",
+    "kind": "Fact",
+    "forecast": "AMD launched Instinct MI210 in Q1 2022",
+    "locator": "we launched our Instinct MI210 accelerators",
+    "result": "Supported",
+    "assessment": "AMD’s March 2022 announcement documents the MI210 release.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/20647-q1-2022/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1056/amd-instinct-expands-ecosystem-and-delivers-exascale-class-technologyfor-hpc-and-ai-applications"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2022-05-03",
+    "kind": "Fact",
+    "forecast": "AMD offered ROCm 5 for AI and HPC in Q1 2022",
+    "locator": "launched our ROCm 5 software suite",
+    "result": "Supported",
+    "assessment": "The March release pairs the new accelerators with ROCm 5.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/20647-q1-2022/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1056/amd-instinct-expands-ecosystem-and-delivers-exascale-class-technologyfor-hpc-and-ai-applications"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2022-05-03",
+    "kind": "Forecast",
+    "forecast": "AMD will introduce CPUs integrating the Xilinx AI engine in 2023",
+    "locator": "with the first products expected in 2023",
+    "result": "Hit",
+    "assessment": "AMD announced Ryzen 7040 with Ryzen AI in January 2023. Su identified XDNA as the first integration of Xilinx IP.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/20647-q1-2022/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1109/amd-highlights-future-of-high-performance-and-adaptive-computing-during-opening-keynote-of-ces-2023",
+      "https://stockanalysis.com/stocks/amd/transcripts/42551-q4-2022/"
+    ],
+    "batch": "Forecast search",
+    "year": 2023,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2022-05-03",
+    "kind": "Forecast",
+    "forecast": "AMD will launch EPYC Genoa in H2 2022",
+    "locator": "launch Genoa in the second half of the year",
+    "result": "Hit",
+    "assessment": "AMD introduced the fourth-generation EPYC server family November 10. The results call identifies the launch as Genoa.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/20647-q1-2022/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1100/offering-unmatched-performance-leadership-energy-efficiency-and-next-generation-architecture-amd-brings-4th-gen-amd-epyc-processors-to-the-modern-data-center",
+      "https://stockanalysis.com/stocks/amd/transcripts/42551-q4-2022/"
+    ],
+    "batch": "Forecast search",
+    "year": 2022,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2022-05-03",
+    "kind": "Forecast",
+    "forecast": "AMD will make EPYC Bergamo available in H1 2023",
+    "locator": "shipments on track to begin in the first half of 2023",
+    "result": "Hit",
+    "assessment": "On June 13 AMD identified the cloud processors as EPYC 97X4 and confirmed immediate availability. This uses commercial availability as the shipping milestone.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/20647-q1-2022/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1136/amd-expands-leadership-data-center-portfolio-with-new-epyc-cpus-and-shares-details-on-next-generation-amd-instinct-accelerator-and-software-enablement-for-generative-ai",
+      "https://ir.amd.com/news-events/press-releases/detail/1138/amd-expands-4th-gen-epyc-cpu-portfolio-with-leadership-processors-for-cloud-native-and-technical-computing-workloads"
+    ],
+    "batch": "Forecast search",
+    "year": 2023,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2022-08-02",
+    "kind": "Forecast",
+    "forecast": "AMD Data Center sales will rise from H1 to H2 2022",
+    "locator": "data center to grow second half to first half",
+    "result": "Hit",
+    "assessment": "The segment reported $2.779B in H1, followed by roughly $1.6B and $1.7B in Q3 and Q4. The segment includes CPUs and accelerators.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/27325-q2-2022/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1146/amd-reports-second-quarter-2023-financial-results",
+      "https://ir.amd.com/news-events/press-releases/detail/1098/amd-reports-third-quarter-2022-financial-results",
+      "https://ir.amd.com/news-events/press-releases/detail/1115/amd-reports-fourth-quarter-and-full-year-2022-financial-results"
+    ],
+    "batch": "Forecast search",
+    "year": 2022,
+    "category": "Financial guidance"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2023-01-31",
+    "kind": "Forecast",
+    "forecast": "AMD Data Center growth will be stronger in H2 than H1 2023",
+    "locator": "data center growth in, you know, the second half versus first half",
+    "result": "Hit",
+    "assessment": "H1 sales fell from $2.779B to $2.616B year over year. H2 sales rose from $3.264B to $3.880B, derived by subtracting H1 from annual totals.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/42551-q4-2022/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1146/amd-reports-second-quarter-2023-financial-results",
+      "https://ir.amd.com/news-events/press-releases/detail/1180/amd-reports-fourth-quarter-and-full-year-2023-financial-results"
+    ],
+    "batch": "Forecast search",
+    "year": 2023,
+    "category": "Financial guidance"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2023-01-31",
+    "kind": "Forecast",
+    "forecast": "AMD will launch Instinct MI300 in H2 2023",
+    "locator": "launch in the H2 of 2023",
+    "result": "Hit",
+    "assessment": "The MI300 family launched December 6. Subsequent guidance about the same launch is counted once.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/42551-q4-2022/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1173/amd-delivers-leadership-portfolio-of-data-center-ai-solutions-with-amd-instinct-mi300-series"
+    ],
+    "batch": "Forecast search",
+    "year": 2023,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2023-05-02",
+    "kind": "Forecast",
+    "forecast": "AMD Data Center sales will grow sequentially in Q2 2023",
+    "locator": "growth in our client and data center segments",
+    "result": "Hit",
+    "assessment": "The disclosed segment figures rose from $1,295M to $1,321M. This checks the data center component, including CPUs.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/51569-q1-2023/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1146/amd-reports-second-quarter-2023-financial-results"
+    ],
+    "batch": "Forecast search",
+    "year": 2023,
+    "category": "Financial guidance"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2023-08-01",
+    "kind": "Forecast",
+    "forecast": "AMD Data Center sales will grow at least 10% sequentially in Q3 2023",
+    "locator": "we expect double-digit sequential growth in data center",
+    "result": "Hit",
+    "assessment": "AMD reported $1,598M after $1,321M, about 21% growth for the full segment.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/66447-q2-2023/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1163/amd-reports-third-quarter-2023-financial-results",
+      "https://ir.amd.com/news-events/press-releases/detail/1146/amd-reports-second-quarter-2023-financial-results"
+    ],
+    "batch": "Forecast search",
+    "year": 2023,
+    "category": "Financial guidance"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2023-10-31",
+    "kind": "Forecast",
+    "forecast": "AMD data center GPU sales will exceed $2B in 2024",
+    "locator": "exceed $2 billion in 2024 as revenue ramps",
+    "result": "Hit",
+    "assessment": "The 2024 earnings release reports over $5B in AMD Instinct accelerator revenue. Only the original annual threshold counts, including later upward revisions as one prediction.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/86254-q3-2023/"
+    ],
+    "evidence": [
+      "https://stockanalysis.com/stocks/amd/transcripts/217123-q3-2024/",
+      "https://stockanalysis.com/stocks/amd/transcripts/246353-q4-2024/",
+      "https://ir.amd.com/news-events/press-releases/detail/1236/amd-reports-fourth-quarter-and-full-year-2024-financial-results"
+    ],
+    "batch": "Forecast search",
+    "year": 2024,
+    "category": "Financial guidance"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2023-10-31",
+    "kind": "Forecast",
+    "forecast": "MI300 will become AMD’s fastest product to $1B in sales",
+    "locator": "MI300 the fastest product to ramp to $1 billion in sales in AMD history",
+    "result": "Hit",
+    "assessment": "In the Q1 2024 call, AMD reported crossing $1B in under two quarters and described it as its fastest ramp. The historical comparison is company-reported.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/86254-q3-2023/"
+    ],
+    "evidence": [
+      "https://stockanalysis.com/stocks/amd/transcripts/163764-q1-2024/"
+    ],
+    "batch": "Forecast search",
+    "year": 2024,
+    "category": "Financial guidance"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2024-01-30",
+    "kind": "Forecast",
+    "forecast": "AMD data center GPU revenue will grow sequentially in Q1 2024",
+    "locator": "data center GPU revenue to grow sequentially in the first quarter",
+    "result": "Hit",
+    "assessment": "The next earnings call reported a second consecutive record quarter for data center GPUs.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/119535-q4-2023/"
+    ],
+    "evidence": [
+      "https://stockanalysis.com/stocks/amd/transcripts/163764-q1-2024/"
+    ],
+    "batch": "Forecast search",
+    "year": 2024,
+    "category": "Financial guidance"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2024-01-30",
+    "kind": "Forecast",
+    "forecast": "In 2024 AMD Data Center and Client revenue will rise while Embedded and Gaming fall",
+    "locator": "strong growth in our data center and client segments, offset by declines in our embedded and gaming segments",
+    "result": "Hit",
+    "assessment": "The full-year release shows Data Center up 94%, Client up 52%, Embedded down 33% and Gaming down 58%. All four directions must match.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/119535-q4-2023/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1236/amd-reports-fourth-quarter-and-full-year-2024-financial-results"
+    ],
+    "batch": "Forecast search",
+    "year": 2024,
+    "category": "Financial guidance"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2024-04-30",
+    "kind": "Forecast",
+    "forecast": "AMD Data Center will grow by double digits in Q2 2024",
+    "locator": "we expect overall data center to be up, you know, strong double digits",
+    "result": "Hit",
+    "assessment": "Sales grew from $2.337B to $2.834B sequentially, up 21%. They also grew 115% year over year.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/163764-q1-2024/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1209/amd-reports-second-quarter-2024-financial-results"
+    ],
+    "batch": "Forecast search",
+    "year": 2024,
+    "category": "Financial guidance"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2024-04-30",
+    "kind": "Forecast",
+    "forecast": "AMD will launch EPYC Turin in 2024",
+    "locator": "Turin remains on track to launch later this year",
+    "result": "Hit",
+    "assessment": "The fifth-generation EPYC launch for enterprise, AI and cloud workloads took place October 10. The subsequent call identifies the family as Turin.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/163764-q1-2024/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1219/amd-launches-5th-gen-amd-epyc-cpus-maintaining-leadership-performance-and-features-for-the-modern-data-center",
+      "https://stockanalysis.com/stocks/amd/transcripts/217123-q3-2024/"
+    ],
+    "batch": "Forecast search",
+    "year": 2024,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2024-07-30",
+    "kind": "Fact",
+    "forecast": "AMD announced a Silo AI acquisition agreement in July 2024",
+    "locator": "we announced our agreement to acquire Silo AI",
+    "result": "Supported",
+    "assessment": "The purchase agreement was announced on July 10.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/189841-q2-2024/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1206/amd-to-acquire-silo-ai-to-expand-enterprise-ai-solutions-globally"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2024-07-30",
+    "kind": "Forecast",
+    "forecast": "AMD will launch Instinct MI350 in 2025",
+    "locator": "follow MI325X with the MI350 series in 2025",
+    "result": "Hit",
+    "assessment": "AMD presented the series at Advancing AI in June and confirmed the launch in Q2 results.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/189841-q2-2024/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1255/amd-unveils-vision-for-an-open-ai-ecosystem-detailing-new-silicon-software-and-systems-at-advancing-ai-2025",
+      "https://stockanalysis.com/stocks/amd/transcripts/343098-q2-2025/"
+    ],
+    "batch": "Forecast search",
+    "year": 2025,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2024-07-30",
+    "kind": "Fact",
+    "forecast": "Microsoft made Azure MI300X instances generally available in Q2 2024",
+    "locator": "general availability of public MI300X instances",
+    "result": "Supported",
+    "assessment": "The May release identifies Azure ND MI300X v5. The comparison with other cloud providers is excluded.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/189841-q2-2024/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1198/amd-instinct-mi300x-accelerators-power-microsoft-azure-openai-service-workloads-and-new-azure-nd-mi300x-v5-vms"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2024-10-29",
+    "kind": "Fact",
+    "forecast": "AMD launched Ryzen AI PRO 300",
+    "locator": "launched our Ryzen AI Pro 300 Series family",
+    "result": "Supported",
+    "assessment": "The October 2024 announcement covers the commercial AI PC processors.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/217123-q3-2024/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1218/amd-unveils-leadership-ai-solutions-at-advancing-ai-2024"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2024-10-29",
+    "kind": "Forecast",
+    "forecast": "AMD revenue will rise significantly year over year in Q4 2024",
+    "locator": "another quarter of significant year-over-year growth",
+    "result": "Hit",
+    "assessment": "Su cited demand for Instinct, EPYC and Ryzen. Total sales grew 24% from $6.168B to $7.658B.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/217123-q3-2024/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1236/amd-reports-fourth-quarter-and-full-year-2024-financial-results"
+    ],
+    "batch": "Forecast search",
+    "year": 2024,
+    "category": "Financial guidance"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2024-10-29",
+    "kind": "Forecast",
+    "forecast": "AMD will close the ZT Systems acquisition in H1 2025",
+    "locator": "close the acquisition in the first half of 2025",
+    "result": "Hit",
+    "assessment": "The acquisition of the AI server and rack designer closed on March 31.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/217123-q3-2024/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1240/amd-completes-acquisition-of-zt-systems"
+    ],
+    "batch": "Forecast search",
+    "year": 2025,
+    "category": "Acquisitions"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2025-02-04",
+    "kind": "Forecast",
+    "forecast": "AMD sales will grow in all four businesses in 2025",
+    "locator": "strong growth in our data center and client businesses and modest increases in our gaming and embedded businesses",
+    "result": "Miss",
+    "assessment": "AMD reported Data Center up 32%, Client up 51% and Gaming up 51%, but Embedded fell 3%. The joint outlook misses because one of the four directions was wrong.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/246353-q4-2024/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1276/amd-reports-fourth-quarter-and-full-year-2025-financial-results"
+    ],
+    "batch": "Forecast search",
+    "year": 2025,
+    "category": "Financial guidance"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2025-08-05",
+    "kind": "Forecast",
+    "forecast": "AMD Instinct sales will rise year over year in Q3 2025",
+    "locator": "Instinct revenue to grow year over year in the third quarter",
+    "result": "Hit",
+    "assessment": "In the next call AMD specifically reported year-over-year Instinct GPU revenue growth from MI350 and MI300 deployments.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/343098-q2-2025/"
+    ],
+    "evidence": [
+      "https://stockanalysis.com/stocks/amd/transcripts/370771-q3-2025/"
+    ],
+    "batch": "Forecast search",
+    "year": 2025,
+    "category": "Financial guidance"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2025-08-05",
+    "kind": "Forecast",
+    "forecast": "AMD will resume MI308 GPU sales to China following export licensing",
+    "locator": "we expect to resume Instinct MI-308 shipments as licenses are approved",
+    "result": "Hit",
+    "assessment": "The condition was met when AMD reported receiving licenses on the Q3 call. The Q4 call confirmed MI308 revenue from China. This checks the resumption event, with no deadline inferred.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/343098-q2-2025/"
+    ],
+    "evidence": [
+      "https://stockanalysis.com/stocks/amd/transcripts/370771-q3-2025/",
+      "https://stockanalysis.com/stocks/amd/transcripts/395057-q4-2025/"
+    ],
+    "batch": "Forecast search",
+    "year": 2025,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2025-08-05",
+    "kind": "Fact",
+    "forecast": "El Capitan and Frontier ranked first and second on the June 2025 TOP500 list",
+    "locator": "El Capitan and Frontier, which retain the number one and number two spots",
+    "result": "Supported",
+    "assessment": "TOP500 confirms both positions in one ranking. This checks the ordering only.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/343098-q2-2025/"
+    ],
+    "evidence": [
+      "https://www.top500.org/lists/top500/2025/06/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2025-08-05",
+    "kind": "Fact",
+    "forecast": "Sanmina agreed to buy ZT’s manufacturing business",
+    "locator": "Sanmina intends to acquire ZT Systems",
+    "result": "Supported",
+    "assessment": "AMD announced a divestiture agreement covering manufacturing in May 2025. AMD retained design capabilities.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/343098-q2-2025/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1252/amd-announces-agreement-to-divest-zt-systems-data-center-infrastructure-manufacturing-business-to-sanmina"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2025-11-04",
+    "kind": "Fact",
+    "forecast": "AMD announced a 6 GW partnership with OpenAI",
+    "locator": "agreement with OpenAI to deploy 6 GW of Instinct GPUs",
+    "result": "Supported",
+    "assessment": "The joint announcement specifies six gigawatts across multiple generations. Only the agreement is verified.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/370771-q3-2025/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1260/amd-and-openai-announce-strategic-partnership-to-deploy-6-gigawatts-of-amd-gpus"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2025-11-04",
+    "kind": "Fact",
+    "forecast": "AMD released ROCm 7 in Q3 2025",
+    "locator": "We launched ROCm 7",
+    "result": "Supported",
+    "assessment": "AMD’s product highlights for the quarter list the new software release.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/370771-q3-2025/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1265/amd-reports-third-quarter-2025-financial-results"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2026-02-03",
+    "kind": "Fact",
+    "forecast": "AMD introduced the Ryzen AI Halo development system",
+    "locator": "introduced our Ryzen AI Halo platform",
+    "result": "Supported",
+    "assessment": "The CES 2026 release describes the AI development mini-PC.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/395057-q4-2025/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1270/amd-expands-ai-leadership-across-client-graphics-and-software-with-new-ryzen-ryzen-ai-and-amd-rocm-announcements-at-ces-2026"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2026-05-05",
+    "kind": "Fact",
+    "forecast": "AMD and Meta announced a GPU agreement for up to 6 GW",
+    "locator": "expanded strategic partnership with Meta to deploy up to 6 GW",
+    "result": "Supported",
+    "assessment": "The announced agreement describes planned deployment across generations. Actual delivery remains separate.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/551290-q1-2026/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1279/amd-and-meta-announce-expanded-strategic-partnership-to-deploy-6-gigawatts-of-amd-gpus"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2026-05-05",
+    "kind": "Fact",
+    "forecast": "AMD introduced Ryzen AI 400 and PRO 400 desktop processors",
+    "locator": "Ryzen AI 400 series and Ryzen AI Pro 400 series desktop CPUs",
+    "result": "Supported",
+    "assessment": "The announcement on March 2, 2026 covers both desktop lines.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/551290-q1-2026/"
+    ],
+    "evidence": [
+      "https://ir.amd.com/news-events/press-releases/detail/1281/amd-gives-consumers-and-businesses-more-ai-pc-options-with-expanded-ryzen-ai-400-series-portfolio"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2026-05-05",
+    "kind": "Forecast",
+    "forecast": "AMD server CPU sales will rise over 70% year over year in Q2 2026",
+    "locator": "server CPU revenue to grow by more than 70% year-over-year in the second quarter",
+    "result": "Hit",
+    "assessment": "The Q2 call reported record server CPU revenue and growth above 70% in both cloud and enterprise, explicitly exceeding the prior outlook. Company-reported product line.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/551290-q1-2026/"
+    ],
+    "evidence": [
+      "https://stockanalysis.com/stocks/amd/transcripts/660937-q2-2026/"
+    ],
+    "batch": "Forecast search",
+    "year": 2026,
+    "category": "Financial guidance"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2026-05-05",
+    "kind": "Forecast",
+    "forecast": "AMD will launch EPYC Venice in 2026",
+    "locator": "we remain on track to launch Venice later this year",
+    "result": "Hit",
+    "assessment": "The Q3 report records the first revenue shipments of the server processor. This checks CPU availability separately from complete Helios systems.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/551290-q1-2026/"
+    ],
+    "evidence": [
+      "https://stockanalysis.com/stocks/amd/transcripts/724028-q3-2026/"
+    ],
+    "batch": "Forecast search",
+    "year": 2026,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "lisa-su",
+    "name": "Lisa Su",
+    "made": "2026-05-05",
+    "kind": "Forecast",
+    "forecast": "AMD will ship production Helios systems in H2 2026",
+    "locator": "ramp Helios production shipments in the second half",
+    "result": "Hit",
+    "assessment": "AMD identified Q3 as the first quarter with revenue shipments of Helios racks and reported customers bringing racks online.",
+    "sources": [
+      "https://stockanalysis.com/stocks/amd/transcripts/551290-q1-2026/"
+    ],
+    "evidence": [
+      "https://stockanalysis.com/stocks/amd/transcripts/724028-q3-2026/"
+    ],
+    "batch": "Forecast search",
+    "year": 2026,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "mitchell-kapor",
+    "name": "Mitchell Kapor",
+    "made": "2002",
+    "kind": "Fact",
+    "forecast": "Programs for geometry theorem proving existed in the 1950s",
+    "locator": "proving theorems in geometry",
+    "result": "Supported",
+    "assessment": "The history of AI dates Gelernter’s Geometry Theorem Prover to 1958. This is separate from Samuel’s checkers program.",
+    "sources": [
+      "https://longbets.org/1/"
+    ],
+    "evidence": [
+      "https://en.wikipedia.org/wiki/History_of_artificial_intelligence",
+      "https://en.wikipedia.org/wiki/Herbert_Gelernter"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "mitchell-kapor",
+    "name": "Mitchell Kapor",
+    "made": "2002",
+    "kind": "Fact",
+    "forecast": "The 1980s commercial AI boom was followed by a downturn",
+    "locator": "a boom in investment in AI-based startups in the 1980's, followed by a bust",
+    "result": "Supported",
+    "assessment": "Histories of the second AI winter document the rise of expert-system businesses, the collapse in Lisp hardware and the subsequent slowdown. This checks chronology only.",
+    "sources": [
+      "https://longbets.org/1/"
+    ],
+    "evidence": [
+      "https://en.wikipedia.org/wiki/AI_winter",
+      "https://en.wikipedia.org/wiki/History_of_artificial_intelligence"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "mitchell-kapor",
+    "name": "Mitchell Kapor",
+    "made": "2002",
+    "kind": "Fact",
+    "forecast": "Turing’s proposed imitation game uses written communication",
+    "locator": "the only information which will pass between the parties is text",
+    "result": "Supported",
+    "assessment": "The 1950 paper specifies written or typewritten answers and proposes a teleprinter to exclude voice cues.",
+    "sources": [
+      "https://longbets.org/1/"
+    ],
+    "evidence": [
+      "https://courses.cs.umbc.edu/471/papers/turing.pdf",
+      "https://plato.stanford.edu/entries/turing-test/"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "ray-kurzweil",
+    "name": "Ray Kurzweil",
+    "made": "1999",
+    "kind": "Forecast",
+    "forecast": "A supercomputer will reach 20 petaflops by 2009",
+    "locator": "20 million billion calculations per second (20 petaflops)",
+    "result": "Miss",
+    "assessment": "1999 prediction reprinted in Kurzweil’s 2010 retrospective. Page 29. November 2009 TOP500 leader Jaguar achieved 1.75 PF on LINPACK. Even November 2012 leader Titan measured 17.59 PF. We use measured performance, excluding planned machines and the brain comparison.",
+    "sources": [
+      "https://www.kurzweilai.net/images/How-My-Predictions-Are-Faring.pdf"
+    ],
+    "evidence": [
+      "https://www.top500.org/lists/top500/2009/11/",
+      "https://www.top500.org/lists/top500/2012/11/"
+    ],
+    "batch": "Forecast search",
+    "year": 2009,
+    "category": "Technology and adoption"
+  },
+  {
+    "id": "ray-kurzweil",
+    "name": "Ray Kurzweil",
+    "made": "1999",
+    "kind": "Forecast",
+    "forecast": "By 2009 intelligent highways will let drivers hand off control on long trips",
+    "locator": "Once your car’s computer guidance system locks onto the control sensors",
+    "result": "Miss",
+    "assessment": "1999 prediction reprinted in Kurzweil’s 2010 retrospective. On page 82 Kurzweil acknowledges the deadline was missed. Demonstrations at competitions did not provide the described service on public highways. The evidence link mirrors his retrospective.",
+    "sources": [
+      "https://www.kurzweilai.net/images/How-My-Predictions-Are-Faring.pdf"
+    ],
+    "evidence": [
+      "https://www.thekurzweillibrary.com/images/How-My-Predictions-Are-Faring.pdf"
+    ],
+    "batch": "Forecast search",
+    "year": 2009,
+    "category": "Technology and adoption"
+  },
+  {
+    "id": "ray-kurzweil",
+    "name": "Ray Kurzweil",
+    "made": "1999",
+    "kind": "Forecast",
+    "forecast": "Computer-controlled walking aids for paraplegic users will be demonstrated by 2009",
+    "locator": "Computer-controlled orthotic devices have been introduced",
+    "result": "Hit",
+    "assessment": "1999 prediction reprinted in Kurzweil’s 2010 retrospective. Page 48. In May 2008 the Washington Post described ReWalk’s electronic control, walking and stair assistance. Engadget showed the device that July. This checks functional introduction, not regulatory approval.",
+    "sources": [
+      "https://www.kurzweilai.net/images/How-My-Predictions-Are-Faring.pdf"
+    ],
+    "evidence": [
+      "https://www.washingtonpost.com/wp-dyn/content/article/2008/05/02/AR2008050203382.html",
+      "https://www.engadget.com/2008/07/22/video-rewalk-exoskeleton-helps-paraplegics-walk/"
+    ],
+    "batch": "Forecast search",
+    "year": 2009,
+    "category": "Technology and adoption"
+  },
+  {
+    "id": "ray-kurzweil",
+    "name": "Ray Kurzweil",
+    "made": "1999",
+    "kind": "Forecast",
+    "forecast": "Household robots will reach consumers by 2009",
+    "locator": "Household robots have emerged",
+    "result": "Hit",
+    "assessment": "1999 prediction reprinted in Kurzweil’s 2010 retrospective. Page 81. iRobot introduced the autonomous Roomba vacuum in 2002. This tests consumer availability, excluding general acceptance.",
+    "sources": [
+      "https://www.kurzweilai.net/images/How-My-Predictions-Are-Faring.pdf"
+    ],
+    "evidence": [
+      "https://en.wikipedia.org/wiki/Roomba",
+      "https://en.wikipedia.org/wiki/IRobot"
+    ],
+    "batch": "Forecast search",
+    "year": 2009,
+    "category": "Technology and adoption"
+  },
+  {
+    "id": "ray-kurzweil",
+    "name": "Ray Kurzweil",
+    "made": "1999",
+    "kind": "Forecast",
+    "forecast": "Most text will be created by speaking by 2009",
+    "locator": "most textual language is created by speaking",
+    "result": "Miss",
+    "assessment": "1999 prediction reprinted in Kurzweil’s 2010 retrospective. On page 38 of his 2010 retrospective Kurzweil explicitly withdrew the majority claim. This is a self-reported miss, counted once with the related dictation prediction on page 22.",
+    "sources": [
+      "https://www.kurzweilai.net/images/How-My-Predictions-Are-Faring.pdf"
+    ],
+    "evidence": [
+      "https://www.thekurzweillibrary.com/images/How-My-Predictions-Are-Faring.pdf"
+    ],
+    "batch": "Forecast search",
+    "year": 2009,
+    "category": "Technology and adoption"
+  },
+  {
+    "id": "ray-kurzweil",
+    "name": "Ray Kurzweil",
+    "made": "1999",
+    "kind": "Forecast",
+    "forecast": "Palm-sized devices will read printed pages aloud to blind users by 2009",
+    "locator": "Print-to-speech reading machines for the blind are now very small",
+    "result": "Hit",
+    "assessment": "1999 prediction reprinted in Kurzweil’s 2010 retrospective. Page 46. AccessWorld tested the KNFB Reader Mobile in March 2008 on a four-ounce Nokia N82. This checks portable OCR and speech, excluding the subjective price description.",
+    "sources": [
+      "https://www.kurzweilai.net/images/How-My-Predictions-Are-Faring.pdf"
+    ],
+    "evidence": [
+      "https://www.afb.org/aw/9/2/14263"
+    ],
+    "batch": "Forecast search",
+    "year": 2009,
+    "category": "Technology and adoption"
+  },
+  {
+    "id": "ray-kurzweil",
+    "name": "Ray Kurzweil",
+    "made": "1999",
+    "kind": "Forecast",
+    "forecast": "Portable speech-to-speech translation will be possible by 2009",
+    "locator": "Listening machines can also translate what is being said into another language in real time",
+    "result": "Hit",
+    "assessment": "1999 prediction reprinted in Kurzweil’s 2010 retrospective. Page 47. Spanish–English Jibbigo was released in September 2009. A user spoke a phrase and heard the translation on the device. This counts interactive phrase translation, without requiring simultaneous interpreting or mass adoption.",
+    "sources": [
+      "https://www.kurzweilai.net/images/How-My-Predictions-Are-Faring.pdf"
+    ],
+    "evidence": [
+      "https://en.wikipedia.org/wiki/Jibbigo"
+    ],
+    "batch": "Forecast search",
+    "year": 2009,
+    "category": "Technology and adoption"
+  },
+  {
+    "id": "rodney-brooks",
+    "name": "Rodney Brooks",
+    "made": "2018-01-01",
+    "kind": "Forecast",
+    "forecast": "Dual-use driverless taxi fleets will not serve ten major US cities before 2025",
+    "locator": "drivers at other times and with extended geography, in 10 major US cities NET 2025",
+    "result": "Hit",
+    "assessment": "Brooks’s market review still counted only five Waymo cities and two Zoox cities with one overlap at the end of 2025, even without the dual-use restriction. The 2024 cutoff is assessed from his scorecards.",
+    "sources": [
+      "https://rodneybrooks.com/my-dated-predictions/"
+    ],
+    "evidence": [
+      "https://rodneybrooks.com/predictions-scorecard-2026-january-01/",
+      "https://rodneybrooks.com/house-cleaning-my-january-1-2018-predictions/"
+    ],
+    "batch": "Forecast search",
+    "year": 2024,
+    "category": "Technology and adoption"
+  },
+  {
+    "id": "rodney-brooks",
+    "name": "Rodney Brooks",
+    "made": "2018-01-01",
+    "kind": "Forecast",
+    "forecast": "No high-speed platooning lane for autonomous cars on public freeways before 2024",
+    "locator": "drive with reduced spacing at higher speed than people are allowed to drive NET 2024",
+    "result": "Hit",
+    "assessment": "Brooks explicitly reported on January 1, 2024 that the restricted lane had not appeared by the end of 2023. This lower bound relies on his retrospective review.",
+    "sources": [
+      "https://rodneybrooks.com/my-dated-predictions/"
+    ],
+    "evidence": [
+      "https://rodneybrooks.com/predictions-scorecard-2026-january-01/",
+      "https://rodneybrooks.com/house-cleaning-my-january-1-2018-predictions/"
+    ],
+    "batch": "Forecast search",
+    "year": 2023,
+    "category": "Technology and adoption"
+  },
+  {
+    "id": "satya-nadella",
+    "name": "Satya Nadella",
+    "made": "2023-01-24",
+    "kind": "Forecast",
+    "forecast": "Teams Premium will become generally available in February 2023",
+    "locator": "we will make it broadly available next month",
+    "result": "Hit",
+    "assessment": "The preceding sentence identifies Teams Premium. Microsoft announced general availability February 1. Some AI recap functions were scheduled for later.",
+    "sources": [
+      "https://stockanalysis.com/stocks/msft/transcripts/39282-q2-2023/"
+    ],
+    "evidence": [
+      "https://www.microsoft.com/en-us/microsoft-365/blog/2023/02/01/microsoft-teams-premium-cut-costs-and-add-ai-powered-productivity/"
+    ],
+    "batch": "Forecast search",
+    "year": 2023,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "satya-nadella",
+    "name": "Satya Nadella",
+    "made": "2023-07-25",
+    "kind": "Forecast",
+    "forecast": "Windows Copilot will expand access in the months after July 2023",
+    "locator": "put it in the hands of more people in the coming months",
+    "result": "Hit",
+    "assessment": "Microsoft scheduled rollout in its September 26 Windows 11 update and described the wider launch in the subsequent earnings call.",
+    "sources": [
+      "https://stockanalysis.com/stocks/msft/transcripts/64721-q4-2023/"
+    ],
+    "evidence": [
+      "https://blogs.microsoft.com/blog/2023/09/21/announcing-microsoft-copilot-your-everyday-ai-companion/",
+      "https://stockanalysis.com/stocks/msft/transcripts/84958-q1-2024/"
+    ],
+    "batch": "Forecast search",
+    "year": 2023,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "satya-nadella",
+    "name": "Satya Nadella",
+    "made": "2023-10-24",
+    "kind": "Forecast",
+    "forecast": "Ignite 2023 will feature over 100 announcements including new AI capabilities",
+    "locator": "introduce more than 100 new products and capabilities",
+    "result": "Hit",
+    "assessment": "The November 15–17 Book of News reports over 100 announcements and details new Copilot and Azure AI features. The count is Microsoft’s.",
+    "sources": [
+      "https://stockanalysis.com/stocks/msft/transcripts/84958-q1-2024/"
+    ],
+    "evidence": [
+      "https://news.microsoft.com/ignite-2023-book-of-news/"
+    ],
+    "batch": "Forecast search",
+    "year": 2023,
+    "category": "Events, courses and publications"
+  },
+  {
+    "id": "satya-nadella",
+    "name": "Satya Nadella",
+    "made": "2023-10-24",
+    "kind": "Forecast",
+    "forecast": "Security Copilot early access will reach hundreds of organizations",
+    "locator": "bringing Copilot to hundreds of organizations in the coming months",
+    "result": "Hit",
+    "assessment": "The January 2024 call reports hundreds of early-access customers and identifies several by name, three months after the forecast.",
+    "sources": [
+      "https://stockanalysis.com/stocks/msft/transcripts/84958-q1-2024/"
+    ],
+    "evidence": [
+      "https://stockanalysis.com/stocks/msft/transcripts/126220-q2-2024/"
+    ],
+    "batch": "Forecast search",
+    "year": 2024,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "satya-nadella",
+    "name": "Satya Nadella",
+    "made": "2025-10-29",
+    "kind": "Forecast",
+    "forecast": "The Wisconsin Fairwater AI data center will come online in 2026",
+    "locator": "Fairwater in Wisconsin, which will go online next year",
+    "result": "Hit",
+    "assessment": "In April 2026 Microsoft reported that the site had come online earlier that month. We check the opening, not its eventual capacity.",
+    "sources": [
+      "https://stockanalysis.com/stocks/msft/transcripts/368945-q1-2026/"
+    ],
+    "evidence": [
+      "https://stockanalysis.com/stocks/msft/transcripts/547930-q3-2026/"
+    ],
+    "batch": "Forecast search",
+    "year": 2026,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "tim-cook",
+    "name": "Tim Cook",
+    "made": "2023-08-03",
+    "kind": "Forecast",
+    "forecast": "Apple will deliver Assistive Access and Personal Voice in 2023",
+    "locator": "will be available later this year, including Assistive Access",
+    "result": "Hit",
+    "assessment": "The September 18 release of iOS 17 lists both accessibility features including synthesized personal voices.",
+    "sources": [
+      "https://stockanalysis.com/stocks/aapl/transcripts/66748-q3-2023/"
+    ],
+    "evidence": [
+      "https://www.apple.com/newsroom/2023/09/ios-17-is-available-today/"
+    ],
+    "batch": "Forecast search",
+    "year": 2023,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "tim-cook",
+    "name": "Tim Cook",
+    "made": "2024-02-01",
+    "kind": "Forecast",
+    "forecast": "Apple will expand Vision Pro beyond the US in 2024",
+    "locator": "with expansion to other countries later this year",
+    "result": "Hit",
+    "assessment": "The headset went on sale in the US on February 2. Apple documented the June rollout in China, Hong Kong, Japan and Singapore. The check concerns the spatial computing platform.",
+    "sources": [
+      "https://stockanalysis.com/stocks/aapl/transcripts/128301-q1-2024/"
+    ],
+    "evidence": [
+      "https://www.apple.com/newsroom/2024/02/apple-vision-pro-arrives-in-apple-store-locations-across-the-us/",
+      "https://www.apple.com/newsroom/2024/06/apple-vision-pro-arrives-in-china-mainland-hong-kong-japan-and-singapore/"
+    ],
+    "batch": "Forecast search",
+    "year": 2024,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "tim-cook",
+    "name": "Tim Cook",
+    "made": "2024-08-01",
+    "kind": "Forecast",
+    "forecast": "Apple Intelligence will run on M-series iPad Pro and Air",
+    "locator": "iPad Pro and iPad Air models powered by the M -series",
+    "result": "Hit",
+    "assessment": "Apple’s October 2024 release specifies iPads with M1 or newer chips. This tests iPad support separately from iPhone eligibility.",
+    "sources": [
+      "https://stockanalysis.com/stocks/aapl/transcripts/190138-q3-2024/"
+    ],
+    "evidence": [
+      "https://www.apple.com/newsroom/2024/10/apple-intelligence-is-available-today-on-iphone-ipad-and-mac/"
+    ],
+    "batch": "Forecast search",
+    "year": 2024,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "tim-cook",
+    "name": "Tim Cook",
+    "made": "2024-08-01",
+    "kind": "Forecast",
+    "forecast": "Apple Intelligence will support both iPhone 15 Pro models",
+    "locator": "iPhone 15 Pro and Pro Max will run Apple Intelligence",
+    "result": "Hit",
+    "assessment": "The October 2024 public release lists iPhone 15 Pro and Pro Max as eligible devices.",
+    "sources": [
+      "https://stockanalysis.com/stocks/aapl/transcripts/190138-q3-2024/"
+    ],
+    "evidence": [
+      "https://www.apple.com/newsroom/2024/10/apple-intelligence-is-available-today-on-iphone-ipad-and-mac/"
+    ],
+    "batch": "Forecast search",
+    "year": 2024,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "tim-cook",
+    "name": "Tim Cook",
+    "made": "2025-07-31",
+    "kind": "Forecast",
+    "forecast": "Apple will release Live Translation and Workout Buddy in 2025",
+    "locator": "coming later this year, including live translation and Workout Buddy",
+    "result": "Hit",
+    "assessment": "Apple’s September 15 release covers both features as one bundled delivery.",
+    "sources": [
+      "https://stockanalysis.com/stocks/aapl/transcripts/341149-q3-2025/"
+    ],
+    "evidence": [
+      "https://www.apple.com/newsroom/2025/09/new-apple-intelligence-features-are-available-today/"
+    ],
+    "batch": "Forecast search",
+    "year": 2025,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "tim-cook",
+    "name": "Tim Cook",
+    "made": "2025-07-31",
+    "kind": "Forecast",
+    "forecast": "Apple will release personalized Siri features during 2026",
+    "locator": "we expect to release these features next year",
+    "result": "Hit",
+    "assessment": "The September 14 user beta introduced personal context and onscreen awareness in English. Apple expanded languages in October. This counts public beta access rather than universal availability.",
+    "sources": [
+      "https://stockanalysis.com/stocks/aapl/transcripts/341149-q3-2025/"
+    ],
+    "evidence": [
+      "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+      "https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/"
+    ],
+    "batch": "Forecast search",
+    "year": 2026,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "tim-cook",
+    "name": "Tim Cook",
+    "made": "2025-07-31",
+    "kind": "Forecast",
+    "forecast": "visionOS 26 will bring widgets and updated Personas to Vision Pro",
+    "locator": "introducing spatial widgets that let users customize their digital space, more lifelike personas",
+    "result": "Hit",
+    "assessment": "The released operating system was documented on the October 2025 Vision Pro with widgets and new Personas. The check covers feature delivery only.",
+    "sources": [
+      "https://stockanalysis.com/stocks/aapl/transcripts/341149-q3-2025/"
+    ],
+    "evidence": [
+      "https://www.apple.com/newsroom/2025/10/apple-vision-pro-upgraded-with-the-m5-chip-and-dual-knit-band/",
+      "https://www.apple.com/newsroom/2025/09/new-apple-intelligence-features-are-available-today/"
+    ],
+    "batch": "Forecast search",
+    "year": 2025,
+    "category": "Products and infrastructure"
+  },
+  {
+    "id": "L",
+    "name": "Yann LeCun",
+    "made": "2024-03-07",
+    "kind": "Fact",
+    "forecast": "DINO training uses geometric transforms and blurring",
+    "locator": "geometry transformation and blurring",
+    "result": "Supported",
+    "assessment": "The reference training code uses random resized crops, flips and Gaussian blur in DataAugmentationDINO.",
+    "sources": [
+      "https://lexfridman.com/yann-lecun-3-transcript/"
+    ],
+    "evidence": [
+      "https://raw.githubusercontent.com/facebookresearch/dino/main/main_dino.py"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "L",
+    "name": "Yann LeCun",
+    "made": "2024-03-07",
+    "kind": "Fact",
+    "forecast": "DeepMind developed BYOL",
+    "locator": "one by DeepMind called BYOL",
+    "result": "Supported",
+    "assessment": "The Bootstrap Your Own Latent paper identifies the authors’ DeepMind affiliation.",
+    "sources": [
+      "https://lexfridman.com/yann-lecun-3-transcript/"
+    ],
+    "evidence": [
+      "https://arxiv.org/pdf/2006.07733"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "L",
+    "name": "Yann LeCun",
+    "made": "2024-03-07",
+    "kind": "Fact",
+    "forecast": "FAIR researchers co-developed DINO",
+    "locator": "DINO also produced from at FAIR",
+    "result": "Supported",
+    "assessment": "The DINO paper lists Facebook AI Research and Inria affiliations. The implementation is in the Facebook Research repository.",
+    "sources": [
+      "https://lexfridman.com/yann-lecun-3-transcript/"
+    ],
+    "evidence": [
+      "https://arxiv.org/pdf/2104.14294",
+      "https://github.com/facebookresearch/dino"
+    ],
+    "batch": "Forecast search"
+  },
+  {
+    "id": "L",
+    "name": "Yann LeCun",
+    "made": "2024-03-07",
+    "kind": "Fact",
+    "forecast": "I-JEPA learns by predicting representations of masked image regions",
+    "locator": "in the case of I-JEPA, you don’t need to do any of this, you just mask some parts",
+    "result": "Supported",
+    "assessment": "The original paper describes target blocks predicted from a context block in the same image.",
+    "sources": [
+      "https://lexfridman.com/yann-lecun-3-transcript/"
+    ],
+    "evidence": [
+      "https://arxiv.org/abs/2301.08243"
+    ],
+    "batch": "Forecast search"
+  }
+]
