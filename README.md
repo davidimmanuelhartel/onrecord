@@ -85,3 +85,25 @@ the recorded US archives and economic estimates. Investigate changes before
 editing the snapshot. The command does not evaluate personal statements.
 The offline build writes CSV exports under `artifacts/` and stores the same
 four collections in the SQLite table `research_records`.
+
+## Marcus on AI public RSS review
+
+Run `python3 build.py` first for the current watchlist and then run
+`python3 -m research.marcus_feed`. The latter reads the public Feedly
+streams for both historical feed identifiers over HTTPS. This is a rolling
+window. Neither the number of items returned nor the absence of a truncation
+marker proves full coverage. The two streams represent the same publisher.
+
+Retain `artifacts/marcus/archive.json` between runs. The collector stores
+metadata, fingerprints and short candidate passages, and exports a post
+index, signal CSV and status report beside the archive. For the existing
+monitor at `/workspace/monitor.py`, use the same command with
+`--project /workspace --out /workspace/marcus`. That monitor invokes the
+collector automatically. Generated files stay local.
+
+Review changes to the article hash even when there are no new sentences.
+Check speaker, surrounding text, time, conditions and semantic overlap.
+A lexical signal can be someone else's words. The paragraph numbers refer
+to extracted text, and a clipped passage needs the source for context.
+Treat the annual list as incomplete if the public excerpt stops before it.
+No signals are automatically registered, published or scored.
