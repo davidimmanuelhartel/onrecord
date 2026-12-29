@@ -7,8 +7,6 @@ function order(k) {
   draw();
 }
 function draw() {
-  document.getElementById("sampleNote").hidden =
-    +stage.value !== latestStage || !!topic.value || +period.value !== 2015;
   let a = chosen(),
     b = scored(a),
     rows = rankIds().map((k) => ({
@@ -22,6 +20,12 @@ function draw() {
     (r) =>
       (r.rank = r.n ? 1 + rows.filter((s) => s.rate > r.rate).length : "—"),
   );
+  document.getElementById("periodHeading").textContent =
+    +period.value === 2025
+      ? "2025"
+      : +stage.value >= batches.indexOf("Q3 2026")
+        ? "Through Sep 2026"
+        : "Forecast accuracy";
   const initial = comparisonRecords(b, Number(stage.value));
   shift.textContent = initial.length + " → " + b.length + " resolved forecasts";
   count.textContent =
@@ -56,9 +60,10 @@ function draw() {
         let top = Object.keys(types).sort((a, b) => types[b] - types[a])[0];
         let prev = initial.filter((d) => d.id === k),
           delta = rate - rateOf(prev),
-          diff = isFinite(delta)
-            ? (delta > 0 ? "+" : "") + Number(delta.toFixed(1)) + " pp"
-            : "—";
+          diff =
+            isFinite(delta) && Number(delta.toFixed(1)) !== 0
+              ? (delta > 0 ? "+" : "") + Number(delta.toFixed(1)) + " pp"
+              : "";
         return `<tr onclick="historyView('${k}')"><td>${rank}</td><td><button class=person><span class=avatar style="--c:${colors[k]}">${names(
           k,
         )
@@ -66,7 +71,7 @@ function draw() {
           .map((s) => s[0])
           .join(
             "",
-          )}</span><span>${names(k)}${n > 0 && n <= 3 ? "<small>Small sample</small>" : ""}</span></button></td><td class=mid>${pct(rateOf(prev))}<small>${diff}</small></td><td class=score>${pct(rate)}<div class=bar><div style="background:${colors[k]};width:${rate || 0}%"></div></div></td><td>${hit} / ${n}</td><td class=mid>${views === null ? "—" : num(views)}</td><td class=optional>${top ? top + " · " + types[top] : "—"}</td><td>›</td></tr>`;
+          )}</span><span>${names(k)}</span></button></td><td class=mid>${pct(rateOf(prev))}${diff ? `<small>${diff}</small>` : ""}</td><td class=score>${pct(rate)}<div class=bar><div style="background:${colors[k]};width:${rate || 0}%"></div></div></td><td>${hit} / ${n}</td><td class=mid>${views === null ? "—" : num(views)}</td><td class=optional>${top ? top + " · " + types[top] : "—"}</td><td>›</td></tr>`;
       })
       .join("") +
     "</tbody>";

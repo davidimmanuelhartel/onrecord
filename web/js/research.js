@@ -114,11 +114,13 @@ function openResearch(key) {
         );
       note =
         subset.length +
-        " checks · Each resolved personal statement counts once. The ranking requires 30 checks in the selected view. The sample includes company reports and retrospective accounts. Product facts can lift the combined rate. Open a row for sources.";
+        " checks · " +
+        groups.filter((g) => g.n).length +
+        " people";
       for (const qualified of [true, false]) {
         html +=
           "<h3>" +
-          (qualified ? "Ranked · 30+ checks" : "Smaller samples · unranked") +
+          (qualified ? "Ranked · 30+ checks" : "Unranked · under 30 checks") +
           "</h3>";
         const list = groups.filter((g) => g.n >= 30 === qualified);
         if (!list.length) html += "<p>No one meets this threshold yet.</p>";
@@ -128,7 +130,7 @@ function openResearch(key) {
           const comparison =
             i === 2 || !pilot.length
               ? ""
-              : " · Pilot forecasts " +
+              : "Pilot forecasts " +
                 hits(pilot) +
                 "/" +
                 pilot.length +
@@ -138,24 +140,25 @@ function openResearch(key) {
           html += card(
             name,
             n ? pct(rate * 100) : "—",
-            ok +
-              " of " +
-              n +
-              " correct · " +
-              (n - facts) +
-              " forecasts · " +
-              facts +
-              " facts" +
-              comparison,
-            rows
-              .map(([_, date, type, text, status, quote, ...urls]) =>
-                item(
-                  text + (quote ? " • " + quote : ""),
-                  [date, type, status].join(" · "),
-                  urls,
-                ),
-              )
-              .join("") || "<p>No resolved statements in this view.</p>",
+            [
+              n ? ok + " of " + n + " correct" : "No checks",
+              !i &&
+                n > facts &&
+                n - facts + (n - facts === 1 ? " forecast" : " forecasts"),
+              !i && facts && facts + (facts === 1 ? " fact" : " facts"),
+            ]
+              .filter(Boolean)
+              .join(" · "),
+            (comparison ? "<article>" + comparison + "</article>" : "") +
+              (rows
+                .map(([_, date, type, text, status, quote, ...urls]) =>
+                  item(
+                    text + (quote ? " • " + quote : ""),
+                    [date, type, status].join(" · "),
+                    urls,
+                  ),
+                )
+                .join("") || "<p>No resolved statements in this view.</p>"),
             100 * Math.max(0, rate),
           );
         }

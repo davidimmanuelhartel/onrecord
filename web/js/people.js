@@ -3,16 +3,15 @@ for (const [id, name] of Object.entries(speakers)) {
   const button = document.createElement("button");
   const results = rows.filter((r) => ["Hit", "Miss"].includes(r.result));
   const facts = rows.filter((r) => r.kind === "Fact").length;
-  button.innerHTML =
-    "<span>↗</span>" +
-    name +
-    "<small>" +
-    results.length +
-    " scored · " +
-    facts +
-    " facts · " +
-    (rows.length - results.length - facts) +
-    " other</small>";
+  const other = rows.length - results.length - facts;
+  const summary = [
+    results.length && results.length + " scored",
+    facts && facts + (facts === 1 ? " fact" : " facts"),
+    other && other + " other",
+  ]
+    .filter(Boolean)
+    .join(" · ");
+  button.innerHTML = `<span>↗</span>${name}<small>${summary}</small>`;
   button.onclick = () =>
     show(
       "<label>AI STATEMENTS · EXPANSION SAMPLE</label><h2>" +

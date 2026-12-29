@@ -83,8 +83,7 @@ label {
 }
 p,
 small,
-th,
-footer {
+th {
   color: #556883;
 }
 p {
@@ -267,9 +266,6 @@ h2 {
 .Excluded {
   color: #5d708c;
 }
-footer {
-  font-size: 12px;
-}
 .badge {
   background: #e5edfc;
   color: #204e97;
@@ -435,19 +431,20 @@ nav button:last-child {
   margin-left: auto;
 }
 @media (max-width: 680px) {
-  nav {
-    display: grid;
+  .navbg nav {
+    display: flex;
+    flex-wrap: wrap;
     height: auto;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 4px;
-    padding-block: 8px;
+    gap: 0;
+    padding: 4px 10px;
   }
-  nav b {
-    grid-column: 1/-1;
+  .navbg nav button {
+    height: 36px;
+    flex: 1 0 auto;
+    font-size: 12px;
   }
-  nav button {
-    height: 32px;
-    width: 100%;
+  .navbg nav button:nth-child(-n + 3) {
+    flex-basis: 33.333%;
   }
 }
 #verify {
@@ -714,8 +711,7 @@ nav button:last-child {
 .nextUp button:last-child {
   margin-left: auto;
 }
-.nextUp button:hover,
-footer button:hover {
+.nextUp button:hover {
   text-decoration: underline;
 }
 @media (max-width: 850px) {
@@ -765,14 +761,6 @@ footer button:hover {
     font-size: 9px;
     padding: 0 3px;
   }
-  .navbg nav {
-    gap: 0;
-    height: auto;
-    padding-block: 4px;
-  }
-  .navbg nav button {
-    height: 34px;
-  }
   .intro select {
     max-width: 49%;
   }
@@ -818,6 +806,10 @@ footer button:hover {
   .intro {
     margin-bottom: 12px;
   }
+}
+#people16,
+#newPeople {
+  margin-top: 12px;
 }
 #people16 {
   display: grid;

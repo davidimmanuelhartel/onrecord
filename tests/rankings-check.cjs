@@ -9,6 +9,14 @@ check("rankings", async (p) => {
     "0%",
   ]);
 
+  assert.deepEqual(
+    await p.locator("#board tbody td:nth-child(5)").allTextContents(),
+    ["28 / 29", "21 / 25", "2 / 3", "12 / 39", "0 / 1"],
+  );
+  assert.doesNotMatch(
+    await p.innerText("#rankingsPage"),
+    /early rates are unstable|Small sample/i,
+  );
   for (const [stage, rates] of [
     ["7", ["100%", "83.3%", "34.3%"]],
     ["6", ["100%", "82.6%", "30%"]],
@@ -41,6 +49,7 @@ check("rankings", async (p) => {
     await p.selectOption("#topic", t);
     await p.selectOption("#period", "2025");
     assert.match(await p.innerText("#count"), /scored/);
+    assert.equal(await p.innerText("#periodHeading"), "2025");
   }
   await p.click("text=Methodology");
 });

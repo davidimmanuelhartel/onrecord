@@ -43,12 +43,13 @@ function setView(m) {
     el.setAttribute("aria-pressed", +el.dataset.view === m);
   });
   regHint.textContent = [
-    "Six deadlines fall on 31 December 2026. A missed deadline needs positive evidence before scoring.",
-    "These entries need a clearer test or a firmer commitment before scoring.",
-    "Original 1,154 excerpts. Screening labels are provisional.",
-    "Four new speakers. Three scheduled forecasts include two sides of the same wager. One claim needs clearer criteria.",
-    "All 36 records, including the unconfirmed IPO report.",
+    "",
+    "Awaiting a test or a firm commitment",
+    "Provisional screening",
+    "Includes both sides of one wager",
+    "",
   ][m];
+  regHint.hidden = !regHint.textContent;
   renderReg();
 }
 function renderReg() {

@@ -62,10 +62,6 @@
       <div class="flex intro">
         <div>
           <h1>AI forecast rankings</h1>
-          <p>
-            Original sample through September 2026.
-            <a href="#statements">Explore the expanded rankings →</a>
-          </p>
         </div>
         <div>
           <select id="topic" aria-label="Forecast type" onchange="draw()">
@@ -86,15 +82,11 @@
 
       <section>
         <div class="flex pad">
-          <h3>Forecast accuracy</h3>
+          <h3 id="periodHeading"></h3>
           <span id="count" class="badge"></span
           ><button class="pill" onclick="historyView()">View history →</button>
         </div>
         <div class="scroll"><table id="board"></table></div>
-        <div class="pad caption" id="sampleNote">
-          Huang and Amodei have only 3 and 1 scored forecasts respectively.
-          These early rates are unstable.
-        </div>
         <div class="nextUp">
           <button onclick="goPage('forecasts')">
             <b>17 scheduled</b> · 6 due Dec 31, 2026</button
@@ -106,20 +98,12 @@
       <section class="pad" style="margin-top: 18px" id="expanded">
         <div class="flex">
           <h3>AI statement tracker</h3>
-          <span class="badge">8 new speakers</span>
+          <span class="badge">8 speakers · 19 reviews</span>
         </div>
-        <p>
-          19 statements reviewed · 4 forecasts scored · 6 facts supported · 1
-          team pledge kept. Select a speaker for sources and decisions.
-        </p>
         <div id="people16"></div>
       </section>
       <section class="pad" style="margin-top: 18px">
         <h3>Upcoming forecasts</h3>
-        <p>
-          Four additional speakers · No scored outcomes yet. Open a name to see
-          the source and scoring rule.
-        </p>
         <div
           id="newPeople"
           style="display: flex; gap: 10px; flex-wrap: wrap"
@@ -128,17 +112,13 @@
       <div class="plots">
         <section class="pad">
           <h3>Accuracy over time</h3>
-          <p class="caption">
-            Cumulative hit rate by outcome year · dots mark new results
-          </p>
+          <p class="caption">Cumulative hit rate by outcome year</p>
           <div id="trend"></div>
           <div class="legend" id="keyline"></div>
         </section>
         <section class="pad">
           <h3>Attention vs. accuracy</h3>
-          <p class="caption">
-            2025 Wikipedia views · original three only · log scale
-          </p>
+          <p class="caption">2025 Wikipedia views · log scale</p>
           <div id="quad"></div>
           <div class="legend">
             <button onclick="attention()">Explore monthly pageviews →</button>
@@ -167,8 +147,7 @@
         <p id="vdefinition"></p>
         <div id="vresults" aria-live="polite"></div>
         <p class="caption">
-          Pre-review snapshot · Independent of ranking filters and scores.
-          Sources and sample sizes differ.
+          Separate from the ranking ·
           <button onclick="goPage('methodology')">How we count →</button>
         </p>
       </section>
@@ -199,12 +178,6 @@
           </button>
         </div>
       </section>
-      <footer>
-        Ranked by hit rate. Small samples and repeated projects can distort the
-        order. The sample covers different topics and time horizons. Wikipedia
-        views include interest unrelated to AI.
-        <button onclick="method()"><u>How to read these numbers</u></button>
-      </footer>
     </main>
     <!-- REGISTER -->
     <main id="explorer" hidden></main>
